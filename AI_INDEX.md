@@ -192,7 +192,7 @@
   - 일상의 약속과 배의 매듭, 서면 계약과 맹약소, 관념 맹약을 구별하는 사례 모음
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/promises-and-threads/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/promises-and-threads.md)
 - **[사람마다의 능력 셋 — 빈손·첫불·반달·보름](wiki/three-gifts.md)** · 별칭: 능력 셋, 빈손, 첫불, 반달, 보름 · 수정: 2026-12-17 · 상태: 정본 · 2026-12-17 ORPG에서 정함
-  - 사이는 세계의 법칙, 능력은 사람마다 타고나는 것. 보통 셋, 낱말로 이름 붙지만 찾기 어렵고 같은 것이 거의 없으며 물려줄 수 없다. 빈손·첫불·반달·보름, 아직 아무도 모르는 섞어 쓰기.
+  - 사이는 세계의 법칙, 능력은 사람마다 타고나는 것. 보통 셋, 낱말로 이름 붙지만 찾기 어렵고 같은 것이 거의 없으며 물려줄 수 없다. 빈손·첫불·반달·보름, 대신할 수 없는 사람들의 사회와 속담, 아직 아무도 모르는 섞어 쓰기.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/three-gifts/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/three-gifts.md)
 
 ## 마법 공예·항행
