@@ -464,7 +464,7 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 
 분량만으로 나누거나 합치지 않는다. 내용상 이유가 있을 때만 보고서에 제안한다. 기준: 10,000자 초과 / 1,500자 미만.
 
-- 긴 문서 (17): `rival-gc-t09-world` 19,396자, `rulebook` 16,619자, `rival-gc-t06-world` 15,310자, `mulsae-archivist-08` 13,925자, `hostile-beings` 13,425자, `rival-gc-retrospective` 13,071자, `rival-gc-finale-fiction` 12,998자, `mulsae-archivist-11` 12,539자, `rival-play` 12,302자, `archmage-maren` 11,953자, `mulsae-archivist-10` 11,825자, `regional-life` 11,338자, `mulsae-archivist-01` 11,206자, `mulsae-archivist-13` 10,566자, `rival-gc-t03-world` 10,529자, `open-routes-era` 10,129자, `magic-senses` 10,122자
+- 긴 문서 (16): `rival-gc-t09-world` 19,396자, `rulebook` 16,619자, `rival-gc-t06-world` 15,310자, `mulsae-archivist-08` 14,033자, `hostile-beings` 13,425자, `rival-gc-retrospective` 13,071자, `rival-gc-finale-fiction` 12,998자, `rival-play` 12,302자, `mulsae-archivist-10` 12,274자, `archmage-maren` 11,953자, `regional-life` 11,338자, `mulsae-archivist-01` 11,206자, `mulsae-archivist-13` 10,751자, `rival-gc-t03-world` 10,529자, `open-routes-era` 10,197자, `magic-senses` 10,122자
 - 짧은 문서 (12): `editing-guide` 763자, `fracture-resonance` 1,107자, `fracture-branching` 1,130자, `fracture-shedding` 1,133자, `fracture-harmony` 1,215자, `fracture-hospitality` 1,233자, `fracture-dream` 1,240자, `fracture-oath` 1,276자, `bright-open-knowledge` 1,391자, `bright-living-harvest` 1,410자, `bright-many-neighbors` 1,447자, `bright-hero` 1,467자
 
 ## 9. 분류 참고
