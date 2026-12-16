@@ -185,12 +185,15 @@
 - **[마법의 말과 감각](wiki/magic-senses.md)** · 별칭: 사이와 결, 마법의 낱말, 마법 묘사 · 수정: 2026-11-05 · 상태: 임시 정본
   - 마법을 사이·알아봄·울림·결·매듭·값·엮음으로 설명하는 열두 여울과 낮은곶의 말. 받는 자리로 드러나는 재능, 바깥에서 보이는 모습, 공통마법의 예, 마법이 듣지 않을 때 원인을 가르는 법, 묘사 점검표.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/magic-senses/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/magic-senses.md)
-- **[관념과의 사이 — 모든 사람에게 있는 또 하나의 관계](wiki/conceptual-relations.md)** · 별칭: 관념과의 관계, 개념 마법, 속담 마법 · 수정: 2026-11-05 · 상태: 정본 · 범세계적 원칙, 세부 작용 미정
+- **[관념과의 사이 — 모든 사람에게 있는 또 하나의 관계](wiki/conceptual-relations.md)** · 별칭: 관념과의 관계, 개념 마법, 속담 마법 · 수정: 2026-11-05 · 상태: 개정 대기 · 사람마다의 능력 셋이 우선
   - 물질과 장소뿐 아니라 속담·무게·시간 등 관념과도 관계를 맺는 보편적인 마법. 모든 사람의 약한 재능, 개인별 깊이와 편차, 현실 개변의 소급성과 대가, 관계적 마법과의 연속성.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/conceptual-relations/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/conceptual-relations.md)
 - **[약속의 결 — 이름의 매듭, 서면 계약, 회색 증인](wiki/promises-and-threads.md)** · 수정: 2026-11-07 · 상태: 확인 사례와 미정 구분
   - 일상의 약속과 배의 매듭, 서면 계약과 맹약소, 관념 맹약을 구별하는 사례 모음
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/promises-and-threads/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/promises-and-threads.md)
+- **[사람마다의 능력 셋 — 빈손·첫불·반달·보름](wiki/three-gifts.md)** · 별칭: 능력 셋, 빈손, 첫불, 반달, 보름 · 수정: 2026-12-17 · 상태: 정본 · 2026-12-17 ORPG에서 정함
+  - 사이는 세계의 법칙, 능력은 사람마다 타고나는 것. 보통 셋, 낱말로 이름 붙지만 찾기 어렵고 같은 것이 거의 없으며 물려줄 수 없다. 빈손·첫불·반달·보름, 아직 아무도 모르는 섞어 쓰기.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/three-gifts/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/three-gifts.md)
 
 ## 마법 공예·항행
 

@@ -7,7 +7,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 136,
+  "document_count": 137,
   "documents": [
     {
       "id": "welcome",
@@ -398,7 +398,8 @@
         "variable-rules-and-life",
         "magic-senses",
         "conceptual-relations",
-        "archmage-maren"
+        "archmage-maren",
+        "three-gifts"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/magic-as-practice.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/magic-as-practice.md",
@@ -1002,7 +1003,7 @@
       ],
       "summary": "물질과 장소뿐 아니라 속담·무게·시간 등 관념과도 관계를 맺는 보편적인 마법. 모든 사람의 약한 재능, 개인별 깊이와 편차, 현실 개변의 소급성과 대가, 관계적 마법과의 연속성.",
       "review_state": "unassessed",
-      "review_label": "정본 · 범세계적 원칙, 세부 작용 미정",
+      "review_label": "개정 대기 · 사람마다의 능력 셋이 우선",
       "last_updated_on": "2026-11-05",
       "last_enriched_on": "2026-11-05",
       "related_ids": [
@@ -1012,7 +1013,8 @@
         "exceptional-generations",
         "start-here",
         "demon-epoch-oath",
-        "promises-and-threads"
+        "promises-and-threads",
+        "three-gifts"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/conceptual-relations.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/conceptual-relations.md",
@@ -4580,6 +4582,45 @@
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/mulsae-archivist-15.md",
       "page_url": "https://belorin.github.io/binary-arcana/notes/mulsae-archivist-15/",
       "app_url": "https://belorin.github.io/binary-arcana/#mulsae-archivist-15"
+    },
+    {
+      "id": "three-gifts",
+      "title": "사람마다의 능력 셋 — 빈손·첫불·반달·보름",
+      "aliases": [
+        "능력 셋",
+        "빈손",
+        "첫불",
+        "반달",
+        "보름"
+      ],
+      "category": "마법",
+      "tags": [
+        "마법",
+        "능력",
+        "관념",
+        "사이",
+        "재능",
+        "빈손",
+        "첫불",
+        "반달",
+        "보름"
+      ],
+      "summary": "사이는 세계의 법칙, 능력은 사람마다 타고나는 것. 보통 셋, 낱말로 이름 붙지만 찾기 어렵고 같은 것이 거의 없으며 물려줄 수 없다. 빈손·첫불·반달·보름, 아직 아무도 모르는 섞어 쓰기.",
+      "review_state": "unassessed",
+      "review_label": "정본 · 2026-12-17 ORPG에서 정함",
+      "last_updated_on": "2026-12-17",
+      "last_enriched_on": null,
+      "related_ids": [
+        "magic-as-practice",
+        "conceptual-relations",
+        "exceptional-generations",
+        "kyeol-society-and-research",
+        "open-routes-era"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/three-gifts.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/three-gifts.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/three-gifts/",
+      "app_url": "https://belorin.github.io/binary-arcana/#three-gifts"
     }
   ]
 }

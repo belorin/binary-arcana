@@ -4,9 +4,9 @@
 
 마지막 정비: **M003** (2026-11-06) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 136개 · 변경 문서 76 · 고립 0 · 한쪽 연결 386 · 보류 9 · 열린 교차 제안 0
+원고 137개 · 변경 문서 77 · 고립 0 · 한쪽 연결 389 · 보류 9 · 열린 교차 제안 0
 
-## 1. 지난 정비 이후 변경된 문서 (76)
+## 1. 지난 정비 이후 변경된 문서 (77)
 
 manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
@@ -16,8 +16,8 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - **인물** (6): `archmage-maren`, `lian`, `doha`, `kai`, `baram-end-people`, `first-crowns-people`
 - **롤플레잉** (4): `route-era-compound-scenarios`, `first-crowns-play`, `first-crowns-missions`, `first-crowns-fronts`
 - **세력** (4): `seven-demon-lords`, `route-era-organizations`, `gori-transport`, `kyeol-society-and-research`
+- **마법** (2): `promises-and-threads`, `three-gifts`
 - **장소** (2): `route-era-places`, `first-crowns-region`
-- **마법** (1): `promises-and-threads`
 - **마법 공예·항행** (1): `doors-and-passages`
 - **사건** (1): `first-crowns-era`
 - **사물·개념** (1): `records-and-mediums`
@@ -29,7 +29,7 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 다른 문서의 관련 문서·본문 링크·확인된 관계 어디에도 등장하지 않는다. 직접 관련 문서가 있는지 본문을 읽고 확인한다.
 
 
-## 3. 한쪽에서만 건 관련 문서 (386)
+## 3. 한쪽에서만 건 관련 문서 (389)
 
 `A → B`는 A의 관련 문서에 B가 있으나 B에는 A가 없다는 뜻이다. 반대 방향도 직접 관련일 때만 맞춘다.
 
@@ -419,6 +419,9 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - `mulsae-archivist-13` → `mulsae-archivist`
 - `mulsae-archivist-14` → `mulsae-archivist`
 - `mulsae-archivist-15` → `mulsae-archivist`
+- `three-gifts` → `exceptional-generations`
+- `three-gifts` → `kyeol-society-and-research`
+- `three-gifts` → `open-routes-era`
 
 ## 4. 관련 문서가 없는 문서 (0)
 
@@ -469,5 +472,5 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 
 ## 9. 분류 참고
 
-분류 17개: 시대의 흐름 27, 소설 20, 탐사대 16, 인물 13, 롤플레잉 11, 대국 기록 10, 운영 원칙 6, 사물·개념 5, 세력 4, 마법 4, 사건 4, 시작하기 3, 개요 3, 장소 3, 천체 3, 안내 2, 마법 공예·항행 2
+분류 17개: 시대의 흐름 27, 소설 20, 탐사대 16, 인물 13, 롤플레잉 11, 대국 기록 10, 운영 원칙 6, 마법 5, 사물·개념 5, 세력 4, 사건 4, 시작하기 3, 개요 3, 장소 3, 천체 3, 안내 2, 마법 공예·항행 2
 문서가 하나뿐인 분류 0개. 분류 체계 변경은 제안만 한다.

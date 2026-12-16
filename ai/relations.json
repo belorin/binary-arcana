@@ -11,7 +11,7 @@
     "challenges": "반론 제기",
     "supports": "논거 제공"
   },
-  "edge_count": 1005,
+  "edge_count": 1012,
   "edges": [
     {
       "from": "welcome",
@@ -778,6 +778,12 @@
     {
       "from": "magic-as-practice",
       "to": "archmage-maren",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "magic-as-practice",
+      "to": "three-gifts",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -1648,6 +1654,12 @@
     {
       "from": "conceptual-relations",
       "to": "promises-and-threads",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "conceptual-relations",
+      "to": "three-gifts",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -5866,6 +5878,36 @@
     {
       "from": "mulsae-archivist-15",
       "to": "soel-session-06",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "three-gifts",
+      "to": "magic-as-practice",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "three-gifts",
+      "to": "conceptual-relations",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "three-gifts",
+      "to": "exceptional-generations",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "three-gifts",
+      "to": "kyeol-society-and-research",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "three-gifts",
+      "to": "open-routes-era",
       "type": "related_to",
       "basis": "manifest.related"
     },
