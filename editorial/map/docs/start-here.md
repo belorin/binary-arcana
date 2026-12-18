@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `start-here` · 분류: 개요 · 공개 · 원고: [wiki/start-here.md](../../../wiki/start-here.md) · 6,607자 · 절 16개
+- id: `start-here` · 분류: 개요 · 공개 · 원고: [wiki/start-here.md](../../../wiki/start-here.md) · 6,647자 · 절 16개
 - 별칭: 세계 개요
 - 요약: 쌍성계의 마법적 우주와 소규모 인류 인구, 기술·제도 수준과 독립적인 인구 규모, 비인간 행위자 및 행성 진출에 관한 세계 원칙.
 - 태그: 개요, 쌍성계, 마법, 우주
-- 수정일: 2026-11-05 · 실제 증보일: 2026-11-05 · 검토: reviewed
-- 관련 문서: `grand-questions`, `editing-guide`, `open-setting-questions`, `worldbuilding-guide`, `seven-demon-lords`, `magic-as-practice`, `magical-distance-and-passage`, `exceptional-generations`, `causal-roleplay`, `knowledge-horizons`, `variable-rules-and-life`, `binary-system`, `reshaping`, `welcome`, `open-routes-era`, `conceptual-relations`, `archmage-maren`, `regional-life`, `regional-threats`
+- 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: reviewed
+- 관련 문서: `grand-questions`, `editing-guide`, `open-setting-questions`, `worldbuilding-guide`, `seven-demon-lords`, `magic-as-practice`, `magical-distance-and-passage`, `exceptional-generations`, `causal-roleplay`, `knowledge-horizons`, `variable-rules-and-life`, `binary-system`, `reshaping`, `welcome`, `open-routes-era`, `conceptual-relations`, `archmage-maren`, `regional-life`, `regional-threats`, `three-gifts`, `nonhuman-histories`
 
 ## 절 목차
 
@@ -15,11 +15,11 @@
 
 - (도입부) · L2–5 · 417자 · `1ae0be63` — 처음이라면 처음 오셨나요부터 읽는다.
 - 우주는 처음부터 마법적이다 · L7–13 · 434자 · `3eb830cc` — 이 우주에서 마법은 자연법칙 바깥의 예외가 아니다.
-- 개인의 재능과 공통마법 · L15–21 · 616자 · `175a3409` — 마법적 실천은 대부분 또는 모든 개인에게 어느 정도 가능할 수 있지만, 그것이 동일한 능력의 평등한 분배를 뜻하지는 않는다.
+- 개인의 재능과 공통마법 · L15–21 · 591자 · `3d60f2ce` — 마법적 실천은 대부분 또는 모든 개인에게 어느 정도 가능할 수 있지만, 그것이 동일한 능력의 평등한 분배를 뜻하지는 않는다.
 - 세계는 전부 규명되지 않는다 · L23–29 · 472자 · `34ff733f` — 마법적인 우주라 하여 모든 현상이 설명되는 것은 아니다.
 - 인간만이 행위자는 아니다 · L31–35 · 220자 · `7a3b0df0` — 행위하는 것은 인간이나 지성을 지닌 생명만이 아니다.
 - 넓은 세계와 얽힌 행위자들 · L37–43 · 522자 · `c29e1a23` — 세계의 넓이는 알려진 항구와 지역의 이미지를 반복해서 채우는 방식으로 표현하지 않는다.
-- 작은 인구와 다양하게 겹치는 삶의 방식 · L45–53 · 631자 · `6d8d0e1f` — 인류는 인구의 급격한 팽창 이전에 있다.
+- 작은 인구와 다양하게 겹치는 삶의 방식 · L45–53 · 696자 · `8bbde4ad` — 인류는 인구의 급격한 팽창 이전에 있다.
 - 두 태양, 여러 행성, 각기 복잡한 세계 · L55–59 · 220자 · `6bca08b2` — 세계의 중심 무대는 두 태양이 서로를 도는 쌍성계이며, 그 주변에 여러 행성이 있다.
 - 마법적 거리와 물리적 장애 · L61–65 · 450자 · `9197c26c` — 두 장소가 가깝다는 것은 물리적으로 가깝다는 뜻만은 아니다.
 - 도달했으나 지배하지 못한 우주 · L67–75 · 491자 · `ce3fdb3c` — 인류는 마법을 통해 다른 행성에 진출했지만, 그 사실이 곧 그곳을 지배하거나 대규모로 정착할 수 있음을 의미하지는 않는다.

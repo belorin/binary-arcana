@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `regional-life` · 분류: 사물·개념 · 공개 · 원고: [wiki/regional-life.md](../../../wiki/regional-life.md) · 11,338자 · 절 29개
+- id: `regional-life` · 분류: 사물·개념 · 공개 · 원고: [wiki/regional-life.md](../../../wiki/regional-life.md) · 11,531자 · 절 30개
 - 별칭: 기본종, 지역 생태, 지역의 기본 종, 지역 행위자, 동쪽 바람골, 남쪽 얕은 여울, 둥근갈대, 판등짐승, 마루쥐
 - 요약: 특정 지역·시대의 기본종 스물네 종류와 생물·지성체·사물·시설·집단의 얽힌 생활. 여섯 관찰 범위와 역사적 변화를 정하며 국소 목록을 세계 전체로 확대하지 않는다.
 - 태그: 지역, 기본종, 행위자, 생태, 역사
-- 수정일: 2026-11-05 · 실제 증보일: 2026-11-05 · 검토: unassessed
-- 관련 문서: `start-here`, `binary-system`, `space-codes`, `variable-rules-and-life`, `hostile-beings`, `regional-threats`, `open-routes-era`, `low-cape`, `demon-epoch-chronicle`, `mission-breathing-forest`, `mission-seeds`, `route-era-places`
+- 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: unassessed
+- 관련 문서: `start-here`, `binary-system`, `space-codes`, `variable-rules-and-life`, `hostile-beings`, `regional-threats`, `open-routes-era`, `low-cape`, `demon-epoch-chronicle`, `mission-breathing-forest`, `mission-seeds`, `route-era-places`, `nonhuman-histories`
 
 ## 절 목차
 
@@ -43,6 +43,7 @@
   - 서른 해의 항행으로 알 수 없는 것 · L163–167 · 295자 · `2ca5b09d` — 돌아온 별에 첫 항로가 열린 것은 항로력 182년이다.
 - 기록을 더할 때 · L169–173 · 283자 · `b0029599` — 새 지역에서는 행성 이름부터 동물을 고르지 않는다.
 - 모순과 미정 · L175–180 · 385자 · `8b100393` — 스물네 생활종과 여기 적힌 국소 관계는 정본이다.
+- 다른 존재들의 독립된 역사 · L182–184 · 172자 · `54a22e7f` — 지역 생물과 지성체는 인간의 관찰 이전에도 살아왔고 접촉이 그들의 유일한 역사적 사건은 아니다.
 
 ## 장부에 기록된 반영 지식
 

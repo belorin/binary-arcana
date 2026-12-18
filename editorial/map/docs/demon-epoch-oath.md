@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `demon-epoch-oath` · 분류: 인물 · 공개 · 원고: [wiki/demon-epoch-oath.md](../../../wiki/demon-epoch-oath.md) · 1,716자 · 절 8개
+- id: `demon-epoch-oath` · 분류: 인물 · 공개 · 원고: [wiki/demon-epoch-oath.md](../../../wiki/demon-epoch-oath.md) · 1,981자 · 절 9개
 - 별칭: 서약의 마왕
 - 요약: 서약의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.
 - 태그: 마왕, 일곱 마왕, 대턴, 거시 서사, 시대 스케치, 초안
-- 수정일: 2026-11-03 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `demon-epoch-framework`, `demon-epoch-s00`, `seven-demon-lords`, `demon-epoch-chronicle`
+- 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: unassessed
+- 관련 문서: `demon-epoch-framework`, `demon-epoch-s00`, `seven-demon-lords`, `demon-epoch-chronicle`, `demon-lords-other-histories`
 
 ## 절 목차
 
@@ -22,6 +22,7 @@
 - 이 시대에 이미 진행되거나 관측되는 움직임 · L27–29 · 102자 · `b273b99b` — 기록의 층이 오래 쌓인 통행권에서 서로 양립할 수 없는 두 서약의 해석이 드러난다.
 - 다른 존재들과의 마찰 · L31–33 · 132자 · `44efff54` — 환대가 맞아들이려는 낯선 이들이 오래된 서약의 경계에서 멈출 수 있다.
 - 대턴의 질문과 대가 · L35–39 · 254자 · `105d5e9e` — 서약을 수호하려고 일족이 지키려던 사람을 내쫓게 된다면, 본체는 약속을 곧장 풀어버릴 수 있는가?
+- 다른 행위자가 남기는 역사 (개고 가안) · L41–45 · 236자 · `933d32a1` — 고스와 맺은 이들의 말은 기둥에 실제로 남았다.
 
 ## 장부에 기록된 반영 지식
 

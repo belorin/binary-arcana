@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `demon-epoch-framework` · 분류: 롤플레잉 · 공개 · 원고: [wiki/demon-epoch-framework.md](../../../wiki/demon-epoch-framework.md) · 5,299자 · 절 8개
+- id: `demon-epoch-framework` · 분류: 롤플레잉 · 공개 · 원고: [wiki/demon-epoch-framework.md](../../../wiki/demon-epoch-framework.md) · 5,565자 · 절 9개
 - 별칭: 마왕 시대 설계
 - 요약: 일곱 마왕의 시대를 2·2·3 구도로 세 AI와 세계 진행자가 두세 대턴에 걸쳐 겹쳐 그리는 거시 서사 설계. 승패 대신 재사용 가능한 시대 단면을 만든다.
 - 태그: 마왕, 일곱 마왕, 대턴, 거시 서사, 시대 스케치, 초안
-- 수정일: 2026-11-03 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `seven-demon-lords`, `multi-ai-roleplay`, `causal-roleplay`, `scene-fiction-principles`, `demon-epoch-s00`, `demon-epoch-harmony`, `demon-epoch-oath`, `demon-epoch-resonance`, `demon-epoch-shedding`, `demon-epoch-branching`, `demon-epoch-hospitality`, `demon-epoch-dream`, `space-codes`, `demon-epoch-chronicle`
+- 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: unassessed
+- 관련 문서: `seven-demon-lords`, `multi-ai-roleplay`, `causal-roleplay`, `scene-fiction-principles`, `demon-epoch-s00`, `demon-epoch-harmony`, `demon-epoch-oath`, `demon-epoch-resonance`, `demon-epoch-shedding`, `demon-epoch-branching`, `demon-epoch-hospitality`, `demon-epoch-dream`, `space-codes`, `demon-epoch-chronicle`, `demon-lords-other-histories`
 
 ## 절 목차
 
@@ -22,10 +22,12 @@
 - 세 AI의 배치와 후반 진행자 · L54–60 · 543자 · `681e6c85` — 참가 AI 세 명에게 오래된 둘 / 중간의 둘 / 모호한 셋을 맡기는 것을 권한다.
 - 결과물은 판정표보다 시대의 초상이다 · L62–71 · 601자 · `69299517` — 대턴 기록은 짧게 인과 판정과 세계 상태 변화를 정리한다.
 - 사용 전 확인할 경계 · L73–75 · 258자 · `3b9fdc97` — 이번 페이지와 일곱 시트의 배치는 대국 개시 전 설계 초안이다.
+- 마왕만이 시대를 만드는 것은 아니다 · L77–79 · 240자 · `2febf44b` — 대턴마다 실제 생활권의 주민 중 몇 사람이나 무리가 스스로 원하는 일과 이미 가진 수단을 기록한다.
 
 ## 장부에 기록된 반영 지식
 
-- 없음 (장부 도입 이전 원고이거나 아직 기록이 없다. 기록이 없다는 것은 내용이 없다는 뜻이 아니다.)
+- **마왕만이 시대를 만드는 것은 아니다**
+  - 마왕 대턴의 주민 독립 행위 · `ing-20261218-other-histories`
 
 ## 확인된 의미 관계
 

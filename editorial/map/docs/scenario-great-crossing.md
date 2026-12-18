@@ -2,19 +2,19 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `scenario-great-crossing` · 분류: 롤플레잉 · 공개 · 원고: [wiki/scenario-great-crossing.md](../../../wiki/scenario-great-crossing.md) · 5,950자 · 절 10개
+- id: `scenario-great-crossing` · 분류: 롤플레잉 · 공개 · 원고: [wiki/scenario-great-crossing.md](../../../wiki/scenario-great-crossing.md) · 6,006자 · 절 10개
 - 별칭: 큰 건넘, 맞섬, 열두 여울
 - 요약: 다른 행성으로 가는 드문 큰 길의 지기가 죽은 뒤, 세력들이 대리인의 겨룸(맞섬)과 맹약의 문구를 두고 다투는 결투·암투 시나리오. 세력과 시작 위치를 골라 진행한다.
 - 태그: 시나리오, 결투, 암투, 큰 건넘, 맞섬, 맹약
-- 수정일: 2026-11-03 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `causal-roleplay`, `seven-demon-lords`, `magical-distance-and-passage`, `knowledge-horizons`, `magic-as-practice`, `rival-play`, `rival-gc-state`, `space-codes`
+- 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: unassessed
+- 관련 문서: `causal-roleplay`, `seven-demon-lords`, `magical-distance-and-passage`, `knowledge-horizons`, `magic-as-practice`, `rival-play`, `rival-gc-state`, `space-codes`, `three-gifts`
 
 ## 절 목차
 
 들여쓰기가 소제목 경로(상위 절 아래의 하위 절)다. `L시작–끝`은 원고 파일에서 그 절 고유 부분(하위 절 제외)의 줄 범위, 글자 수는 그 본문 분량, 8자리 해시는 그 줄들의 내용 지문으로 원고가 바뀌면 달라진다. 첫 문장은 위치 확인용이며 절의 내용을 대표하지 않는다.
 
 - (도입부) · L2–3 · 180자 · `ad97da4a` — 시나리오 초안. 세력과 시대를 골라 한 인물 아래에서 시작하는 롤플레잉·소설용 무대다.
-- 왜 이 세계에서는 결투로 다투는가 · L5–11 · 590자 · `5a4ba5b3` — 이 세계의 인류는 수가 적다.
+- 왜 이 세계에서는 결투로 다투는가 · L5–11 · 646자 · `22c4a7b2` — 이 세계의 인류는 수가 적다.
 - 무대: 열두 여울과 큰 건넘 · L13–23 · 761자 · `1b8f6d27` — 공간 코드: 열두 여울 P3-A1 · 검은모래 연안 P3-A2 · 숲길과 가뮌의 돌밭 P3-A3 · 큰 건넘 L01 · 건너간 이들의 거점 P4-A1.
 - 시나리오 시작: 하란의 죽음 · L25–29 · 236자 · `119b6957` — 늙은 지기 하란이 죽었다.
 - 세력 · L31–41 · 770자 · `51530d63` — (표)
@@ -29,6 +29,7 @@
 
 - **왜 이 세계에서는 결투로 다투는가**
   - 적은 인구 때문에 큰 다툼을 대리인의 겨룸과 맹약으로 좁히는 관습 · `ing-20261103-great-crossing-scenario`
+  - 열두 여울의 국소적 맞섬 · `ing-20261218-other-histories`
 - **맞섬의 방식**
   - 맞섬: 관계의 힘으로 겨루며 장소·날·건 것이 승패를 가름 · `ing-20261103-great-crossing-scenario`
 - **무대: 열두 여울과 큰 건넘**

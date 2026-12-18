@@ -23,7 +23,7 @@
 - **[대의문](wiki/grand-questions.md)** · 별칭: 거대한 의문, 세계의 큰 수수께끼 · 수정: 2026-11-04 · 상태: 미정
   - 인류의 기원, 마법적 우주의 토대, 비인간 행위자의 역할, 다른 행성으로의 진출 한계 등 세계를 관통하는 거대한 수수께끼의 후보.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/grand-questions/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/grand-questions.md)
-- **[세계 개요](wiki/start-here.md)** · 별칭: 세계 개요 · 수정: 2026-11-05 · 상태: 정본
+- **[세계 개요](wiki/start-here.md)** · 별칭: 세계 개요 · 수정: 2026-12-18 · 상태: 정본
   - 쌍성계의 마법적 우주와 소규모 인류 인구, 기술·제도 수준과 독립적인 인구 규모, 비인간 행위자 및 행성 진출에 관한 세계 원칙.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/start-here/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/start-here.md)
 - **[정해야 할 설정](wiki/open-setting-questions.md)** · 별칭: 미정 설정 목록 · 수정: 2026-11-03 · 상태: 미정
@@ -179,14 +179,14 @@
 
 ## 마법
 
-- **[개인의 재능과 관계적 마법](wiki/magic-as-practice.md)** · 별칭: 개인 마법, 공통마법과 지역 마법 · 수정: 2026-11-05 · 상태: 초안
+- **[개인의 재능과 관계적 마법](wiki/magic-as-practice.md)** · 별칭: 개인 마법, 공통마법과 지역 마법 · 수정: 2026-12-18 · 상태: 초안
   - 마법의 폭넓은 가능성, 개인의 발견과 성장, 정형화되지 않은 전승과 공통마법의 조건, 나무와 돌 등의 관계적 참여.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/magic-as-practice/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/magic-as-practice.md)
-- **[마법의 말과 감각](wiki/magic-senses.md)** · 별칭: 사이와 결, 마법의 낱말, 마법 묘사 · 수정: 2026-11-05 · 상태: 임시 정본
+- **[마법의 말과 감각](wiki/magic-senses.md)** · 별칭: 사이와 결, 마법의 낱말, 마법 묘사 · 수정: 2026-12-18 · 상태: 임시 정본
   - 마법을 사이·알아봄·울림·결·매듭·값·엮음으로 설명하는 열두 여울과 낮은곶의 말. 받는 자리로 드러나는 재능, 바깥에서 보이는 모습, 공통마법의 예, 마법이 듣지 않을 때 원인을 가르는 법, 묘사 점검표.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/magic-senses/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/magic-senses.md)
-- **[관념과의 사이 — 모든 사람에게 있는 또 하나의 관계](wiki/conceptual-relations.md)** · 별칭: 관념과의 관계, 개념 마법, 속담 마법 · 수정: 2026-11-05 · 상태: 개정 대기 · 사람마다의 능력 셋이 우선
-  - 물질과 장소뿐 아니라 속담·무게·시간 등 관념과도 관계를 맺는 보편적인 마법. 모든 사람의 약한 재능, 개인별 깊이와 편차, 현실 개변의 소급성과 대가, 관계적 마법과의 연속성.
+- **[관념과 개인 능력 — 옛 이론의 개정](wiki/conceptual-relations.md)** · 별칭: 관념과의 관계, 개념 마법, 속담 마법, 관념과의 사이, 관념과의 사이 — 모든 사람에게 있는 또 하나의 관계 · 수정: 2026-12-18 · 상태: 개정본 · 사람마다의 능력 셋 우선
+  - 옛 관념 관계 이론을 개정하고 고유 능력의 사례와 미해결 문제를 정리한다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/conceptual-relations/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/conceptual-relations.md)
 - **[약속의 결 — 이름의 매듭, 서면 계약, 회색 증인](wiki/promises-and-threads.md)** · 수정: 2026-11-07 · 상태: 확인 사례와 미정 구분
   - 일상의 약속과 배의 매듭, 서면 계약과 맹약소, 관념 맹약을 구별하는 사례 모음
@@ -206,7 +206,7 @@
 
 ## 세력
 
-- **[일곱 마왕과 그 일족](wiki/seven-demon-lords.md)** · 별칭: 칠마왕, 마왕 일족 · 수정: 2026-11-06 · 상태: 초안
+- **[일곱 마왕과 그 일족](wiki/seven-demon-lords.md)** · 별칭: 칠마왕, 마왕 일족 · 수정: 2026-12-18 · 상태: 초안
   - 기원을 알 수 없는 마왕과 일족의 철학적 행동양식 초안. 일곱 호칭은 저자용이며 세계 내부 인물들의 지식이 아니다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/seven-demon-lords/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/seven-demon-lords.md)
 - **[항로 시대의 기관과 모임 — 서로 다른 권한이 만나는 곳](wiki/route-era-organizations.md)** · 수정: 2026-11-07 · 상태: 설정 증보 · 확인된 사실과 묘사·미정 구분
@@ -236,25 +236,25 @@
 - **[바람 끝의 사람들 — 돌아가려는 사람과 남으려는 사람](wiki/baram-end-people.md)** · 수정: 2026-11-08 · 상태: 진행자·기존 독자용 · 스포일러 포함
   - 마델·네아·오르 반·하멜·토비·이든·사라의 선택을 사건 요약이 아닌 인물 서사로 정리
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/baram-end-people/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/baram-end-people.md)
-- **[조화의 마왕 — 거시 대턴 인물 시트](wiki/demon-epoch-harmony.md)** · 별칭: 조화의 마왕 · 수정: 2026-11-03 · 상태: 마왕 시트 초안 · 미채택
+- **[조화의 마왕 — 거시 대턴 인물 시트](wiki/demon-epoch-harmony.md)** · 별칭: 조화의 마왕 · 수정: 2026-12-18 · 상태: 마왕 시트 초안 · 미채택
   - 조화의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-epoch-harmony/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-harmony.md)
-- **[서약의 마왕 — 거시 대턴 인물 시트](wiki/demon-epoch-oath.md)** · 별칭: 서약의 마왕 · 수정: 2026-11-03 · 상태: 마왕 시트 초안 · 미채택
+- **[서약의 마왕 — 거시 대턴 인물 시트](wiki/demon-epoch-oath.md)** · 별칭: 서약의 마왕 · 수정: 2026-12-18 · 상태: 마왕 시트 초안 · 미채택
   - 서약의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-epoch-oath/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-oath.md)
-- **[공명의 마왕 — 거시 대턴 인물 시트](wiki/demon-epoch-resonance.md)** · 별칭: 공명의 마왕 · 수정: 2026-11-03 · 상태: 마왕 시트 초안 · 미채택
+- **[공명의 마왕 — 거시 대턴 인물 시트](wiki/demon-epoch-resonance.md)** · 별칭: 공명의 마왕 · 수정: 2026-12-18 · 상태: 마왕 시트 초안 · 미채택
   - 공명의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-epoch-resonance/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-resonance.md)
-- **[탈피의 마왕 — 거시 대턴 인물 시트](wiki/demon-epoch-shedding.md)** · 별칭: 탈피의 마왕 · 수정: 2026-11-03 · 상태: 마왕 시트 초안 · 미채택
+- **[탈피의 마왕 — 거시 대턴 인물 시트](wiki/demon-epoch-shedding.md)** · 별칭: 탈피의 마왕 · 수정: 2026-12-18 · 상태: 마왕 시트 초안 · 미채택
   - 탈피의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-epoch-shedding/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-shedding.md)
-- **[분기의 마왕 — 거시 대턴 인물 시트](wiki/demon-epoch-branching.md)** · 별칭: 분기의 마왕 · 수정: 2026-11-03 · 상태: 마왕 시트 초안 · 미채택
+- **[분기의 마왕 — 거시 대턴 인물 시트](wiki/demon-epoch-branching.md)** · 별칭: 분기의 마왕 · 수정: 2026-12-18 · 상태: 마왕 시트 초안 · 미채택
   - 분기의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-epoch-branching/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-branching.md)
-- **[환대의 마왕 — 거시 대턴 인물 시트](wiki/demon-epoch-hospitality.md)** · 별칭: 환대의 마왕 · 수정: 2026-11-03 · 상태: 마왕 시트 초안 · 미채택
+- **[환대의 마왕 — 거시 대턴 인물 시트](wiki/demon-epoch-hospitality.md)** · 별칭: 환대의 마왕 · 수정: 2026-12-18 · 상태: 마왕 시트 초안 · 미채택
   - 환대의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-epoch-hospitality/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-hospitality.md)
-- **[몽환의 마왕 — 거시 대턴 인물 시트](wiki/demon-epoch-dream.md)** · 별칭: 몽환의 마왕 · 수정: 2026-11-03 · 상태: 마왕 시트 초안 · 미채택
+- **[몽환의 마왕 — 거시 대턴 인물 시트](wiki/demon-epoch-dream.md)** · 별칭: 몽환의 마왕 · 수정: 2026-12-18 · 상태: 마왕 시트 초안 · 미채택
   - 몽환의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-epoch-dream/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-dream.md)
 - **[문턱골 사람들 — 여섯 자리와 서로 다른 의지](wiki/first-crowns-people.md)** · 수정: 2026-12-18 · 상태: 캠페인 인물 초안
@@ -278,7 +278,7 @@
 - **[일곱 마왕의 시대 — 틈살이의 연대기](wiki/demon-epoch-chronicle.md)** · 별칭: 틈살이, 값줄, TA 연대기 · 수정: 2026-12-18 · 상태: 임시 정본
   - 일곱 마왕의 질서가 맞닿는 틈에서 사람이 타협하고 저항하며 살아남은 시대를 세대 순으로 적은 연대기. 틈살이가 부른 일곱 질서의 이름, 사람 아닌 이웃, 세 무리, 피로 산 규칙(값줄)과 그것이 후대에 남긴 관습, 진행자용 진상, 생존물 진행 안내.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-epoch-chronicle/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-chronicle.md)
-- **[일곱 마왕의 시대 — 대턴 시작 전 관측 단면 S00](wiki/demon-epoch-s00.md)** · 별칭: 마왕 시대 S00 · 수정: 2026-11-03 · 상태: S00 · 대턴 시작 전 초안
+- **[일곱 마왕의 시대 — 대턴 시작 전 관측 단면 S00](wiki/demon-epoch-s00.md)** · 별칭: 마왕 시대 S00 · 수정: 2026-12-18 · 상태: S00 · 대턴 시작 전 초안
   - 마왕의 오래된 질서, 중간 현시, 모호한 관측을 배치한 대턴 시작 전 거시 세계 단면. 행성 위치와 시간표는 임시 배치다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-epoch-s00/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-s00.md)
 - **[재편 — 길이 닫히고 다시 열리는 시대](wiki/reshaping.md)** · 별칭: 재편, 이야기의 시대, 길이 줄어드는 시대 · 수정: 2026-12-18 · 상태: 임시 정본 · 진행자용 진상 포함
@@ -290,16 +290,19 @@
 - **[닫힘의 세기와 다시 열린 길 — 역사 단면](wiki/closure-century-people.md)** · 수정: 2026-12-18 · 상태: 역사 개고 가안
   - 닫힘의 세기와 초기 항로 시대 인간의 독립적 성취와 일상, 재접촉 역사 단면.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/closure-century-people/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/closure-century-people.md)
+- **[마왕의 역사에 남은 타자들](wiki/demon-lords-other-histories.md)** · 수정: 2026-12-18 · 상태: 관계사 개고 가안
+  - 기존 마왕 시대 사건과 인간·일족·비인간의 상호 역사, 후대 장면 후보.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-lords-other-histories/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-lords-other-histories.md)
 
 ## 사물·개념
 
 - **[변동하는 규칙과 생명의 생활](wiki/variable-rules-and-life.md)** · 별칭: 변화하는 세계의 규칙, 규칙의 변동과 생활 · 수정: 2026-11-05 · 상태: 정본 · 배경 조건 (작동 방식 미정)
   - 장기간 지속되는 자연적·마법적 관계도 변할 수 있는 우주에서, 마법적 생활 안정과 지성·비지성 생명의 적응이 공존한다는 배경 설정. 이야기의 단일한 중심 테제는 아니다. 적대적 존재의 변종·개체 변화와 마법적 요소의 비일률성을 포함한다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/variable-rules-and-life/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/variable-rules-and-life.md)
-- **[사람의 불빛을 따라오는 것들 — 적대적 존재들](wiki/hostile-beings.md)** · 별칭: 괴물 도감, 위해체, 적대적 행위자, 되밟이, 손등벌레, 빈가죽, 잠빌림, 집삼킴, 묵은파수, 빈당번, 닻먹이, 숨거둠, 빌린입, 기르는 자들, 고요의 정원사들 · 수정: 2026-11-05 · 상태: 정본
+- **[사람의 불빛을 따라오는 것들 — 적대적 존재들](wiki/hostile-beings.md)** · 별칭: 괴물 도감, 위해체, 적대적 행위자, 되밟이, 손등벌레, 빈가죽, 잠빌림, 집삼킴, 묵은파수, 빈당번, 닻먹이, 숨거둠, 빌린입, 기르는 자들, 고요의 정원사들 · 수정: 2026-12-18 · 상태: 정본
   - 틈살이 시대부터 항로력 212년까지의 적대적 존재 열두 종류. 포식자·기생체·살아 있는 장소·침입자·사육 집단·절멸 세력의 징후와 대응, 시대와 개변에 따른 변종·개체 변화 및 마법적 요소를 다룬다. 세계 전체를 대표하지 않는 국소 목록이며 지역 기본종과 추가 위협으로 연결된다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/hostile-beings/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/hostile-beings.md)
-- **[지역과 시대의 생명들 — 기본종과 얽힌 생활](wiki/regional-life.md)** · 별칭: 기본종, 지역 생태, 지역의 기본 종, 지역 행위자, 동쪽 바람골, 남쪽 얕은 여울, 둥근갈대, 판등짐승, 마루쥐 · 수정: 2026-11-05 · 상태: 정본
+- **[지역과 시대의 생명들 — 기본종과 얽힌 생활](wiki/regional-life.md)** · 별칭: 기본종, 지역 생태, 지역의 기본 종, 지역 행위자, 동쪽 바람골, 남쪽 얕은 여울, 둥근갈대, 판등짐승, 마루쥐 · 수정: 2026-12-18 · 상태: 정본
   - 특정 지역·시대의 기본종 스물네 종류와 생물·지성체·사물·시설·집단의 얽힌 생활. 여섯 관찰 범위와 역사적 변화를 정하며 국소 목록을 세계 전체로 확대하지 않는다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/regional-life/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/regional-life.md)
 - **[지역에서 마주치는 위협 — 여덟 가지 접촉](wiki/regional-threats.md)** · 별칭: 지역별 괴물, 추가 위해체, 갈대턱, 잿모, 모래등, 뿔수레, 투명밭, 돛진드기, 닫힌 부두의 인양꾼들, 곁문 · 수정: 2026-11-05 · 상태: 정본
@@ -308,6 +311,9 @@
 - **[기록이 남는 재료들 — 매듭, 짝돌, 소금](wiki/records-and-mediums.md)** · 수정: 2026-11-07 · 상태: 확인 사례와 미정 구분
   - 매듭·용골·짝돌·기록 소금·겹병의 차이를 확인된 사례와 미해결 부분으로 정리
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/records-and-mediums/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/records-and-mediums.md)
+- **[인간 아닌 이들의 역사 — 겹살이와 여러 생활의 단면](wiki/nonhuman-histories.md)** · 수정: 2026-12-18 · 상태: 독립 생활과 역사 집필 가안
+  - 겹살이와 켜사람 등 비인간의 독립 생활과 기존 기록, 역사 장면 가안.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/nonhuman-histories/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/nonhuman-histories.md)
 
 ## 소설
 
@@ -383,7 +389,7 @@
 - **[이야기 현재 상태](wiki/story-state.md)** · 별칭: 현재 상태, 세션 시작점 · 수정: 2026-11-03 · 상태: 사용 중
   - 진행 중인 이야기의 현재 시점, 인물의 위치와 상태, 자원, 누가 무엇을 아는지, 열린 실마리를 한 장에 모은 세션 시작점.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/story-state/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/story-state.md)
-- **[시나리오 — 큰 건넘의 계승](wiki/scenario-great-crossing.md)** · 별칭: 큰 건넘, 맞섬, 열두 여울 · 수정: 2026-11-03 · 상태: 초안
+- **[시나리오 — 큰 건넘의 계승](wiki/scenario-great-crossing.md)** · 별칭: 큰 건넘, 맞섬, 열두 여울 · 수정: 2026-12-18 · 상태: 초안
   - 다른 행성으로 가는 드문 큰 길의 지기가 죽은 뒤, 세력들이 대리인의 겨룸(맞섬)과 맹약의 문구를 두고 다투는 결투·암투 시나리오. 세력과 시작 위치를 골라 진행한다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/scenario-great-crossing/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/scenario-great-crossing.md)
 - **[대결 — 두 AI가 맞서는 세력 대국](wiki/rival-play.md)** · 별칭: AI 대국, 대결 설계 · 수정: 2026-11-03 · 상태: 첫 대국 확정 규칙 · 역사적 기록
@@ -392,13 +398,13 @@
 - **[다수 AI 참여 롤플레잉 — 세계 진행과 합성 판정 규칙](wiki/multi-ai-roleplay.md)** · 별칭: 다수 AI 롤플레잉 원칙, 대국 규칙 제2판, AI 세계 진행 규칙 · 수정: 2026-11-03 · 상태: 확정 · 다수 AI 제2판
   - 두 명 이상 AI 참가자의 독립 선언과 후반 세계 진행자의 창의적 총합 판정, 제3세력 자율성·감정 동기·실제 비용·독립 장면 소설을 규정한 차기 대국 운영 원칙.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/multi-ai-roleplay/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/multi-ai-roleplay.md)
-- **[일곱 마왕의 시대 — 거시 서사 대턴 설계](wiki/demon-epoch-framework.md)** · 별칭: 마왕 시대 설계 · 수정: 2026-11-03 · 상태: 거시 시대 형성 초안
+- **[일곱 마왕의 시대 — 거시 서사 대턴 설계](wiki/demon-epoch-framework.md)** · 별칭: 마왕 시대 설계 · 수정: 2026-12-18 · 상태: 거시 시대 형성 초안
   - 일곱 마왕의 시대를 2·2·3 구도로 세 AI와 세계 진행자가 두세 대턴에 걸쳐 겹쳐 그리는 거시 서사 설계. 승패 대신 재사용 가능한 시대 단면을 만든다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-epoch-framework/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-framework.md)
 - **[두 사건이 만나는 자리 — 항로 시대 복합 시나리오 일곱 가지](wiki/route-era-compound-scenarios.md)** · 수정: 2026-11-06 · 상태: 복합 시나리오 샘플 · 진행자 전용
   - 장기 동인들의 악재+호재 네 조합과 악재+악재 세 조합에 대한 진행자용 대·소세션 발생 예시.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/route-era-compound-scenarios/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/route-era-compound-scenarios.md)
-- **[작은 관들의 시절 — 용사물 플레이 시작 규칙](wiki/first-crowns-play.md)** · 수정: 2026-11-08 · 상태: 캠페인 규칙 초안
+- **[작은 관들의 시절 — 용사물 플레이 시작 규칙](wiki/first-crowns-play.md)** · 수정: 2026-12-18 · 상태: 캠페인 규칙 초안
   - 소엘의 단일 플레이어·자율 동료 방식을 옛 시대의 용사물에 적용. 2d6, 여섯 역할, 네 후보, 저장과 판정 기준.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/first-crowns-play/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/first-crowns-play.md)
 - **[문턱골의 첫 의뢰들 — 용사가 되기 전 네 사건](wiki/first-crowns-missions.md)** · 수정: 2026-11-08 · 상태: 초기 의뢰 4편 · 진행자 전용

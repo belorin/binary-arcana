@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `three-gifts` · 분류: 마법 · 공개 · 원고: [wiki/three-gifts.md](../../../wiki/three-gifts.md) · 4,833자 · 절 16개
+- id: `three-gifts` · 분류: 마법 · 공개 · 원고: [wiki/three-gifts.md](../../../wiki/three-gifts.md) · 5,052자 · 절 17개
 - 별칭: 능력 셋, 빈손, 첫불, 반달, 보름
 - 요약: 사이는 세계의 법칙, 능력은 사람마다 타고나는 것. 보통 셋, 낱말로 이름 붙지만 찾기 어렵고 같은 것이 거의 없으며 물려줄 수 없다. 빈손·첫불·반달·보름, 대신할 수 없는 사람들의 사회와 속담, 아직 아무도 모르는 섞어 쓰기.
 - 태그: 마법, 능력, 관념, 사이, 재능, 빈손, 첫불, 반달, 보름, 사회, 속담
 - 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: unassessed
-- 관련 문서: `magic-as-practice`, `conceptual-relations`, `exceptional-generations`, `kyeol-society-and-research`, `open-routes-era`, `demon-epoch-chronicle`, `first-crowns-era`, `asymmetric-military-history`
+- 관련 문서: `magic-as-practice`, `conceptual-relations`, `exceptional-generations`, `kyeol-society-and-research`, `open-routes-era`, `demon-epoch-chronicle`, `first-crowns-era`, `asymmetric-military-history`, `nonhuman-histories`
 
 ## 절 목차
 
@@ -30,8 +30,11 @@
 - 아직 아무도 모르는 것 · L106–112 · 252자 · `27e9c070` — 아래는 세계 안에서 아직 밝혀지지 않았고, 연구로 드러날 수 있는 사실이다.
 - 게임에서 다룰 때 · L114–117 · 162자 · `fd775662` — 항로력 185~190년 무렵을 배경으로, 흩어진 행적 기록을 처음 한데 모으는 연구자를 플레이할 수 있다.
 - 모순과 미정 · L119–122 · 354자 · `caebe8b2` — 관념과의 사이와 개인의 재능과 관계적 마법의 옛 설명은 관념을 사이의 상대로 보았다.
+- 인간 아닌 존재와의 경계 · L124–126 · 199자 · `66c7c8cc` — 발견 수와 비계승 원칙은 인간에 대해 정한 설정이다.
 
 ## 장부에 기록된 반영 지식
 
 - **개인의 삶과 역사**
   - 개인 능력의 비도구적 의미와 시대를 관통하는 존재 · `ing-20261218-past-agency`
+- **인간 아닌 존재와의 경계**
+  - 인간과 비인간 능력 원리 구별 · `ing-20261218-other-histories`

@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `demon-epoch-hospitality` · 분류: 인물 · 공개 · 원고: [wiki/demon-epoch-hospitality.md](../../../wiki/demon-epoch-hospitality.md) · 1,732자 · 절 8개
+- id: `demon-epoch-hospitality` · 분류: 인물 · 공개 · 원고: [wiki/demon-epoch-hospitality.md](../../../wiki/demon-epoch-hospitality.md) · 1,977자 · 절 9개
 - 별칭: 환대의 마왕
 - 요약: 환대의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.
 - 태그: 마왕, 일곱 마왕, 대턴, 거시 서사, 시대 스케치, 초안
-- 수정일: 2026-11-03 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `demon-epoch-framework`, `demon-epoch-s00`, `seven-demon-lords`
+- 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: unassessed
+- 관련 문서: `demon-epoch-framework`, `demon-epoch-s00`, `seven-demon-lords`, `demon-lords-other-histories`
 
 ## 절 목차
 
@@ -22,6 +22,7 @@
 - 이 시대에 이미 진행되거나 관측되는 움직임 · L27–29 · 135자 · `1862f966` — 한 통행 거점에서 예상보다 오래 머무는 낯선 이들의 수가 늘어난다는 소문이 쌓인다.
 - 다른 존재들과의 마찰 · L31–33 · 120자 · `14e0d67a` — 서약의 문지기들에게 오랜 통행 의무를 따져 묻고, 공명의 연결을 환대의 무조건적 조건으로 받아들이지는 않을 수 있다.
 - 대턴의 질문과 대가 · L35–39 · 242자 · `9e96ad9c` — 한 명도 버리지 않겠다는 성향이 이미 그곳에 사는 수많은 이의 삶을 흔들 때, 집단은 본체와 다른 답을 낼 수 있다.
+- 다른 행위자가 남기는 역사 (개고 가안) · L41–45 · 216자 · `1338a41e` — 문그늘을 통해 샛별로 간 사람들의 후손은 본체의 목적과 별개의 역사를 가진다.
 
 ## 장부에 기록된 반영 지식
 

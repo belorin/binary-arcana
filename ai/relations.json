@@ -11,7 +11,7 @@
     "challenges": "반론 제기",
     "supports": "논거 제공"
   },
-  "edge_count": 1035,
+  "edge_count": 1063,
   "edges": [
     {
       "from": "welcome",
@@ -428,6 +428,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "seven-demon-lords",
+      "to": "demon-lords-other-histories",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "seven-demon-lords",
+      "to": "nonhuman-histories",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "causal-roleplay",
       "to": "knowledge-horizons",
       "type": "related_to",
@@ -706,6 +718,18 @@
     {
       "from": "start-here",
       "to": "regional-threats",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "start-here",
+      "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "start-here",
+      "to": "nonhuman-histories",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -1336,6 +1360,12 @@
     {
       "from": "magic-senses",
       "to": "archmage-maren",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "magic-senses",
+      "to": "three-gifts",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -2120,6 +2150,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "scenario-great-crossing",
+      "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "kai",
       "to": "rulebook",
       "type": "related_to",
@@ -2900,6 +2936,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "demon-epoch-framework",
+      "to": "demon-lords-other-histories",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "demon-epoch-chronicle",
       "to": "demon-epoch-fiction-pillars",
       "type": "related_to",
@@ -2996,6 +3038,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "demon-epoch-chronicle",
+      "to": "nonhuman-histories",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "demon-epoch-s00",
       "to": "demon-epoch-framework",
       "type": "related_to",
@@ -3050,6 +3098,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "demon-epoch-s00",
+      "to": "demon-lords-other-histories",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "demon-epoch-harmony",
       "to": "demon-epoch-framework",
       "type": "related_to",
@@ -3074,6 +3128,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "demon-epoch-harmony",
+      "to": "demon-lords-other-histories",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "demon-epoch-oath",
       "to": "demon-epoch-framework",
       "type": "related_to",
@@ -3098,6 +3158,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "demon-epoch-oath",
+      "to": "demon-lords-other-histories",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "demon-epoch-resonance",
       "to": "demon-epoch-framework",
       "type": "related_to",
@@ -3112,6 +3178,12 @@
     {
       "from": "demon-epoch-resonance",
       "to": "seven-demon-lords",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "demon-epoch-resonance",
+      "to": "demon-lords-other-histories",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -3134,6 +3206,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "demon-epoch-shedding",
+      "to": "demon-lords-other-histories",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "demon-epoch-branching",
       "to": "demon-epoch-framework",
       "type": "related_to",
@@ -3148,6 +3226,12 @@
     {
       "from": "demon-epoch-branching",
       "to": "seven-demon-lords",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "demon-epoch-branching",
+      "to": "demon-lords-other-histories",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -3170,6 +3254,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "demon-epoch-hospitality",
+      "to": "demon-lords-other-histories",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "demon-epoch-dream",
       "to": "demon-epoch-framework",
       "type": "related_to",
@@ -3184,6 +3274,12 @@
     {
       "from": "demon-epoch-dream",
       "to": "seven-demon-lords",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "demon-epoch-dream",
+      "to": "demon-lords-other-histories",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -3752,6 +3848,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "hostile-beings",
+      "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "regional-life",
       "to": "start-here",
       "type": "related_to",
@@ -3820,6 +3922,12 @@
     {
       "from": "regional-life",
       "to": "route-era-places",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "regional-life",
+      "to": "nonhuman-histories",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -5720,6 +5828,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "first-crowns-play",
+      "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "first-crowns-missions",
       "to": "first-crowns-play",
       "type": "related_to",
@@ -6008,6 +6122,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "three-gifts",
+      "to": "nonhuman-histories",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "closure-century-people",
       "to": "reshaping",
       "type": "related_to",
@@ -6046,6 +6166,54 @@
     {
       "from": "asymmetric-military-history",
       "to": "rival-gc-finale-fiction",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "demon-lords-other-histories",
+      "to": "seven-demon-lords",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "demon-lords-other-histories",
+      "to": "demon-epoch-chronicle",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "demon-lords-other-histories",
+      "to": "archmage-maren",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "demon-lords-other-histories",
+      "to": "nonhuman-histories",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "nonhuman-histories",
+      "to": "demon-epoch-chronicle",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "nonhuman-histories",
+      "to": "regional-life",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "nonhuman-histories",
+      "to": "seven-demon-lords",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "nonhuman-histories",
+      "to": "demon-lords-other-histories",
       "type": "related_to",
       "basis": "manifest.related"
     },

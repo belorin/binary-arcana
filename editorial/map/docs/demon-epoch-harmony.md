@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `demon-epoch-harmony` · 분류: 인물 · 공개 · 원고: [wiki/demon-epoch-harmony.md](../../../wiki/demon-epoch-harmony.md) · 1,772자 · 절 8개
+- id: `demon-epoch-harmony` · 분류: 인물 · 공개 · 원고: [wiki/demon-epoch-harmony.md](../../../wiki/demon-epoch-harmony.md) · 2,041자 · 절 9개
 - 별칭: 조화의 마왕
 - 요약: 조화의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.
 - 태그: 마왕, 일곱 마왕, 대턴, 거시 서사, 시대 스케치, 초안
-- 수정일: 2026-11-03 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `demon-epoch-framework`, `demon-epoch-s00`, `seven-demon-lords`, `demon-epoch-chronicle`
+- 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: unassessed
+- 관련 문서: `demon-epoch-framework`, `demon-epoch-s00`, `seven-demon-lords`, `demon-epoch-chronicle`, `demon-lords-other-histories`
 
 ## 절 목차
 
@@ -22,6 +22,7 @@
 - 이 시대에 이미 진행되거나 관측되는 움직임 · L27–29 · 143자 · `27d56429` — 한 광대한 유역에서 이미 안정된 공생 관계를 더 먼 생활권으로 확장하려는 기류가 관측된다.
 - 다른 존재들과의 마찰 · L31–33 · 105자 · `524dcfe0` — 서약의 정해진 의무와 충돌할 수 있고, 분기의 지속되는 변화가 공생의 틀을 흔들 수 있다.
 - 대턴의 질문과 대가 · L35–39 · 254자 · `de379420` — 공생 질서가 안정될수록 밖에 남은 존재들의 생존과 이동 문제는 더 분명해진다.
+- 다른 행위자가 남기는 역사 (개고 가안) · L41–45 · 240자 · `362decc5` — 둘레가 멈춘 기둥벌의 경계는 인간의 말과 서약의 작용이 다른 거대한 질서에 영향을 미친 기존 사건이다.
 
 ## 장부에 기록된 반영 지식
 

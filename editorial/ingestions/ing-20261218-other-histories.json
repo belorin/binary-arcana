@@ -1,0 +1,132 @@
+{
+  "id": "ing-20261218-other-histories",
+  "processed_on": "2026-12-18",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "concept",
+      "title": "마왕과 인간의 역사적 상호작용",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "seven-demon-lords",
+          "section": "인간과 일족이 마왕의 역사에 남기는 것"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "argument",
+      "title": "마왕 대턴의 주민 독립 행위",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "demon-epoch-framework",
+          "section": "마왕만이 시대를 만드는 것은 아니다"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "concept",
+      "title": "인간과 비인간 능력 원리 구별",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "three-gifts",
+          "section": "인간 아닌 존재와의 경계"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "concept",
+      "title": "옛 관념 관계 이론 개정",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "conceptual-relations",
+          "section": "정의"
+        }
+      ]
+    },
+    {
+      "id": "k05",
+      "kind": "concept",
+      "title": "받는 자리와 고유 능력의 구분",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "magic-senses",
+          "section": "관념이라는 상대도 있다"
+        }
+      ]
+    },
+    {
+      "id": "k06",
+      "kind": "concept",
+      "title": "문턱골 판정 규칙 개정",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "first-crowns-play",
+          "section": "판정과 비용 — 원본에서 지키는 것"
+        }
+      ]
+    },
+    {
+      "id": "k07",
+      "kind": "concept",
+      "title": "열두 여울의 국소적 맞섬",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "scenario-great-crossing",
+          "section": "왜 이 세계에서는 결투로 다투는가"
+        }
+      ]
+    },
+    {
+      "id": "k08",
+      "kind": "concept",
+      "title": "비인간 독립 생활의 서술",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "nonhuman-histories",
+          "section": "누가 자신의 역사를 갖는가"
+        }
+      ]
+    },
+    {
+      "id": "k09",
+      "kind": "fact",
+      "title": "기존 인간 행위가 남긴 마왕 역사",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "demon-lords-other-histories",
+          "section": "이미 일어난 일"
+        }
+      ]
+    },
+    {
+      "id": "k10",
+      "kind": "example",
+      "title": "새 역사 장면의 정본 채택",
+      "status": "pending",
+      "targets": [],
+      "reason": "본문에 가안으로 구분했으며 연대·장소·결과는 미정"
+    },
+    {
+      "id": "k11",
+      "kind": "question",
+      "title": "비인간의 능력 원리",
+      "status": "pending",
+      "targets": [],
+      "reason": "인간 설정을 확대할 근거가 없어 미정"
+    }
+  ]
+}

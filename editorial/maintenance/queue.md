@@ -4,24 +4,25 @@
 
 마지막 정비: **M003** (2026-11-06) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 139개 · 변경 문서 85 · 고립 0 · 한쪽 연결 396 · 보류 11 · 열린 교차 제안 0
+원고 141개 · 변경 문서 103 · 고립 0 · 한쪽 연결 414 · 보류 13 · 열린 교차 제안 0
 
-## 1. 지난 정비 이후 변경된 문서 (85)
+## 1. 지난 정비 이후 변경된 문서 (103)
 
 manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
 - **시대의 흐름** (27): `route-era-long-arcs`, `arc-seven-gates`, `arc-empty-shifts`, `arc-grey-promises`, `arc-drifting-routes`, `arc-quiet-harvest`, `route-era-outside-pressures`, `outside-nine-sails`, `outside-no-return-gate`, `outside-black-ice`, `outside-walking-sea`, `outside-returning-stone`, `route-era-seven-fractures`, `fracture-harmony`, `fracture-oath`, `fracture-resonance`, `fracture-shedding`, `fracture-branching`, `fracture-hospitality`, `fracture-dream`, `route-era-bright-turns`, `bright-maren`, `bright-craft-revolution`, `bright-hero`, `bright-open-knowledge`, `bright-many-neighbors`, `bright-living-harvest`
 - **소설** (18): `rival-gc-finale-fiction`, `demon-epoch-fiction-pillars`, `mulsae-archivist`, `mulsae-archivist-01`, `mulsae-archivist-02`, `mulsae-archivist-03`, `mulsae-archivist-04`, `mulsae-archivist-05`, `mulsae-archivist-06`, `mulsae-archivist-07`, `mulsae-archivist-08`, `mulsae-archivist-09`, `mulsae-archivist-10`, `mulsae-archivist-11`, `mulsae-archivist-12`, `mulsae-archivist-13`, `mulsae-archivist-14`, `mulsae-archivist-15`
+- **인물** (13): `demon-epoch-harmony`, `demon-epoch-oath`, `demon-epoch-resonance`, `demon-epoch-shedding`, `demon-epoch-branching`, `demon-epoch-hospitality`, `demon-epoch-dream`, `archmage-maren`, `lian`, `doha`, `kai`, `baram-end-people`, `first-crowns-people`
 - **탐사대** (11): `mission-lost-freighter`, `route-era-life`, `soel-sheet`, `mission-salt-plain`, `soel-session-03`, `mulsae-crew`, `soel-session-04`, `soel-session-05`, `sion-session-01`, `sion-sheet`, `soel-session-06`
-- **인물** (6): `archmage-maren`, `lian`, `doha`, `kai`, `baram-end-people`, `first-crowns-people`
-- **롤플레잉** (5): `aren-sheet`, `route-era-compound-scenarios`, `first-crowns-play`, `first-crowns-missions`, `first-crowns-fronts`
-- **사건** (4): `demon-epoch-chronicle`, `reshaping`, `first-crowns-era`, `closure-century-people`
+- **롤플레잉** (7): `aren-sheet`, `scenario-great-crossing`, `demon-epoch-framework`, `route-era-compound-scenarios`, `first-crowns-play`, `first-crowns-missions`, `first-crowns-fronts`
+- **사건** (6): `demon-epoch-chronicle`, `demon-epoch-s00`, `reshaping`, `first-crowns-era`, `closure-century-people`, `demon-lords-other-histories`
+- **마법** (5): `magic-as-practice`, `magic-senses`, `conceptual-relations`, `promises-and-threads`, `three-gifts`
+- **사물·개념** (4): `hostile-beings`, `regional-life`, `records-and-mediums`, `nonhuman-histories`
 - **세력** (4): `seven-demon-lords`, `route-era-organizations`, `gori-transport`, `kyeol-society-and-research`
 - **운영 원칙** (3): `causal-roleplay`, `exceptional-generations`, `asymmetric-military-history`
-- **마법** (2): `promises-and-threads`, `three-gifts`
 - **장소** (2): `route-era-places`, `first-crowns-region`
+- **개요** (1): `start-here`
 - **마법 공예·항행** (1): `doors-and-passages`
-- **사물·개념** (1): `records-and-mediums`
 - **시작하기** (1): `open-routes-era`
 
 ## 2. 들어오는 연결이 없는 문서 (0)
@@ -29,7 +30,7 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 다른 문서의 관련 문서·본문 링크·확인된 관계 어디에도 등장하지 않는다. 직접 관련 문서가 있는지 본문을 읽고 확인한다.
 
 
-## 3. 한쪽에서만 건 관련 문서 (396)
+## 3. 한쪽에서만 건 관련 문서 (414)
 
 `A → B`는 A의 관련 문서에 B가 있으나 B에는 A가 없다는 뜻이다. 반대 방향도 직접 관련일 때만 맞춘다.
 
@@ -77,6 +78,8 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - `start-here` → `open-routes-era`
 - `start-here` → `archmage-maren`
 - `start-here` → `regional-threats`
+- `start-here` → `three-gifts`
+- `start-here` → `nonhuman-histories`
 - `worldbuilding-guide` → `variable-rules-and-life`
 - `worldbuilding-guide` → `regional-life`
 - `worldbuilding-guide` → `regional-threats`
@@ -85,9 +88,11 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - `magic-senses` → `aren-session-01`
 - `magic-senses` → `scene-fiction-principles`
 - `magic-senses` → `grand-questions`
+- `magic-senses` → `three-gifts`
 - `causal-roleplay` → `three-gifts`
 - `aren-sheet` → `three-gifts`
 - `story-state` → `reshaping`
+- `scenario-great-crossing` → `three-gifts`
 - `rival-play` → `scene-fiction-principles`
 - `rival-gc-t02-yunda` → `rival-play`
 - `rival-gc-t02-yunda` → `rival-gc-state`
@@ -130,6 +135,7 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - `demon-epoch-fiction-pillars` → `scene-fiction-principles`
 - `demon-epoch-fiction-pillars` → `three-gifts`
 - `demon-epoch-framework` → `scene-fiction-principles`
+- `demon-epoch-framework` → `demon-lords-other-histories`
 - `demon-epoch-chronicle` → `magic-senses`
 - `demon-epoch-chronicle` → `scenario-great-crossing`
 - `demon-epoch-chronicle` → `grand-questions`
@@ -139,13 +145,21 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - `demon-epoch-chronicle` → `demon-epoch-hospitality`
 - `demon-epoch-chronicle` → `demon-epoch-dream`
 - `demon-epoch-s00` → `seven-demon-lords`
+- `demon-epoch-s00` → `demon-lords-other-histories`
 - `demon-epoch-harmony` → `seven-demon-lords`
+- `demon-epoch-harmony` → `demon-lords-other-histories`
 - `demon-epoch-oath` → `seven-demon-lords`
+- `demon-epoch-oath` → `demon-lords-other-histories`
 - `demon-epoch-resonance` → `seven-demon-lords`
+- `demon-epoch-resonance` → `demon-lords-other-histories`
 - `demon-epoch-shedding` → `seven-demon-lords`
+- `demon-epoch-shedding` → `demon-lords-other-histories`
 - `demon-epoch-branching` → `seven-demon-lords`
+- `demon-epoch-branching` → `demon-lords-other-histories`
 - `demon-epoch-hospitality` → `seven-demon-lords`
+- `demon-epoch-hospitality` → `demon-lords-other-histories`
 - `demon-epoch-dream` → `seven-demon-lords`
+- `demon-epoch-dream` → `demon-lords-other-histories`
 - `variable-rules-and-life` → `causal-roleplay`
 - `variable-rules-and-life` → `knowledge-horizons`
 - `binary-system` → `welcome`
@@ -185,6 +199,7 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - `hostile-beings` → `knowledge-horizons`
 - `hostile-beings` → `causal-roleplay`
 - `hostile-beings` → `first-gate`
+- `hostile-beings` → `three-gifts`
 - `regional-life` → `low-cape`
 - `regional-life` → `demon-epoch-chronicle`
 - `regional-life` → `mission-breathing-forest`
@@ -409,6 +424,7 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - `first-crowns-people` → `three-gifts`
 - `first-crowns-play` → `rulebook`
 - `first-crowns-play` → `first-crowns-region`
+- `first-crowns-play` → `three-gifts`
 - `first-crowns-missions` → `first-crowns-people`
 - `sion-session-01` → `first-crowns-play`
 - `sion-session-01` → `first-crowns-region`
@@ -427,8 +443,11 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - `mulsae-archivist-15` → `mulsae-archivist`
 - `three-gifts` → `kyeol-society-and-research`
 - `three-gifts` → `open-routes-era`
+- `three-gifts` → `nonhuman-histories`
 - `closure-century-people` → `three-gifts`
 - `asymmetric-military-history` → `first-crowns-era`
+- `demon-lords-other-histories` → `demon-epoch-chronicle`
+- `demon-lords-other-histories` → `archmage-maren`
 
 ## 4. 관련 문서가 없는 문서 (0)
 
@@ -437,23 +456,23 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 
 제목·별칭·소제목의 글자 2-gram 유사도(0~1)다. 중복이 아니라 **대조해 볼 후보**이며, 이미 연결된 쌍도 표시한다.
 
-- `demon-epoch-branching` ↔ `demon-epoch-dream` · 0.93
-- `demon-epoch-branching` ↔ `demon-epoch-hospitality` · 0.93
-- `demon-epoch-harmony` ↔ `demon-epoch-branching` · 0.93
-- `demon-epoch-harmony` ↔ `demon-epoch-dream` · 0.93
-- `demon-epoch-harmony` ↔ `demon-epoch-hospitality` · 0.93
-- `demon-epoch-harmony` ↔ `demon-epoch-oath` · 0.93
-- `demon-epoch-harmony` ↔ `demon-epoch-resonance` · 0.93
-- `demon-epoch-harmony` ↔ `demon-epoch-shedding` · 0.93
-- `demon-epoch-hospitality` ↔ `demon-epoch-dream` · 0.93
-- `demon-epoch-oath` ↔ `demon-epoch-branching` · 0.93
-- `demon-epoch-oath` ↔ `demon-epoch-dream` · 0.93
-- `demon-epoch-oath` ↔ `demon-epoch-hospitality` · 0.93
-- `demon-epoch-oath` ↔ `demon-epoch-resonance` · 0.93
-- `demon-epoch-oath` ↔ `demon-epoch-shedding` · 0.93
-- `demon-epoch-resonance` ↔ `demon-epoch-branching` · 0.93
+- `demon-epoch-branching` ↔ `demon-epoch-dream` · 0.94
+- `demon-epoch-branching` ↔ `demon-epoch-hospitality` · 0.94
+- `demon-epoch-harmony` ↔ `demon-epoch-branching` · 0.94
+- `demon-epoch-harmony` ↔ `demon-epoch-dream` · 0.94
+- `demon-epoch-harmony` ↔ `demon-epoch-hospitality` · 0.94
+- `demon-epoch-harmony` ↔ `demon-epoch-oath` · 0.94
+- `demon-epoch-harmony` ↔ `demon-epoch-resonance` · 0.94
+- `demon-epoch-harmony` ↔ `demon-epoch-shedding` · 0.94
+- `demon-epoch-hospitality` ↔ `demon-epoch-dream` · 0.94
+- `demon-epoch-oath` ↔ `demon-epoch-branching` · 0.94
+- `demon-epoch-oath` ↔ `demon-epoch-dream` · 0.94
+- `demon-epoch-oath` ↔ `demon-epoch-hospitality` · 0.94
+- `demon-epoch-oath` ↔ `demon-epoch-resonance` · 0.94
+- `demon-epoch-oath` ↔ `demon-epoch-shedding` · 0.94
+- `demon-epoch-resonance` ↔ `demon-epoch-branching` · 0.94
 
-## 6. 보류 항목 (11)
+## 6. 보류 항목 (13)
 
 - 오래된 사물이 새 자리를 먼저 알아봄 · `ing-20261104-reshaping` — Claude의 제안. 사용자 승인 전 정본 제외
 - 타는 건넘·고리의 그늘 전승 해석 · `ing-20261104-reshaping` — Claude의 제안. 사용자 승인 전 정본 제외
@@ -466,6 +485,8 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - 인물들의 새로 제안된 어린 시절 장면의 정본 채택 여부 · `ing-20261108-character-narratives` — 인물 해석을 풍부하게 하는 미확정 배경 초안으로 제시했으며 구체적 유년사와 가족사는 승인 전까지 확정하지 않는다
 - 마렌과 T0 및 닫힘의 세기 역사 개고 · `ing-20261218-past-agency` — 마렌의 후천적 시간 성취와 세 번째 재능의 분류가 미정이며 T0의 확정 판정과 이후 시대 기록을 대조해야 함
 - 직전 재편의 구체적 역사와 마렌의 시간 성취 및 세 번째 능력 · `ing-20261218-later-agency` — 기존 대의문과 미정 사항을 보존하며 추가 설정의 확정 근거가 없음
+- 새 역사 장면의 정본 채택 · `ing-20261218-other-histories` — 본문에 가안으로 구분했으며 연대·장소·결과는 미정
+- 비인간의 능력 원리 · `ing-20261218-other-histories` — 인간 설정을 확대할 근거가 없어 미정
 
 ## 7. 열린 교차 편집 제안 (0)
 
@@ -476,10 +497,10 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 
 분량만으로 나누거나 합치지 않는다. 내용상 이유가 있을 때만 보고서에 제안한다. 기준: 10,000자 초과 / 1,500자 미만.
 
-- 긴 문서 (17): `rival-gc-t09-world` 19,396자, `rulebook` 16,619자, `rival-gc-t06-world` 15,310자, `mulsae-archivist-08` 14,033자, `hostile-beings` 13,425자, `rival-gc-finale-fiction` 13,282자, `rival-gc-retrospective` 13,071자, `archmage-maren` 12,910자, `rival-play` 12,302자, `mulsae-archivist-10` 12,274자, `regional-life` 11,338자, `mulsae-archivist-01` 11,206자, `mulsae-archivist-13` 10,751자, `rival-gc-t03-world` 10,529자, `open-routes-era` 10,450자, `magic-senses` 10,122자, `demon-epoch-chronicle` 10,105자
+- 긴 문서 (17): `rival-gc-t09-world` 19,396자, `rulebook` 16,619자, `rival-gc-t06-world` 15,310자, `mulsae-archivist-08` 14,033자, `hostile-beings` 13,492자, `rival-gc-finale-fiction` 13,282자, `rival-gc-retrospective` 13,071자, `archmage-maren` 12,910자, `rival-play` 12,302자, `mulsae-archivist-10` 12,274자, `regional-life` 11,531자, `mulsae-archivist-01` 11,206자, `mulsae-archivist-13` 10,751자, `rival-gc-t03-world` 10,529자, `open-routes-era` 10,450자, `demon-epoch-chronicle` 10,280자, `magic-senses` 10,079자
 - 짧은 문서 (12): `editing-guide` 763자, `fracture-resonance` 1,107자, `fracture-branching` 1,130자, `fracture-shedding` 1,133자, `fracture-harmony` 1,215자, `fracture-hospitality` 1,233자, `fracture-dream` 1,240자, `fracture-oath` 1,276자, `bright-open-knowledge` 1,391자, `bright-living-harvest` 1,410자, `bright-many-neighbors` 1,447자, `bright-hero` 1,467자
 
 ## 9. 분류 참고
 
-분류 17개: 시대의 흐름 27, 소설 20, 탐사대 16, 인물 13, 롤플레잉 11, 대국 기록 10, 운영 원칙 7, 마법 5, 사건 5, 사물·개념 5, 세력 4, 시작하기 3, 개요 3, 장소 3, 천체 3, 안내 2, 마법 공예·항행 2
+분류 17개: 시대의 흐름 27, 소설 20, 탐사대 16, 인물 13, 롤플레잉 11, 대국 기록 10, 운영 원칙 7, 사건 6, 사물·개념 6, 마법 5, 세력 4, 시작하기 3, 개요 3, 장소 3, 천체 3, 안내 2, 마법 공예·항행 2
 문서가 하나뿐인 분류 0개. 분류 체계 변경은 제안만 한다.

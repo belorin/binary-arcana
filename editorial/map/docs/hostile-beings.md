@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `hostile-beings` · 분류: 사물·개념 · 공개 · 원고: [wiki/hostile-beings.md](../../../wiki/hostile-beings.md) · 13,425자 · 절 23개
+- id: `hostile-beings` · 분류: 사물·개념 · 공개 · 원고: [wiki/hostile-beings.md](../../../wiki/hostile-beings.md) · 13,492자 · 절 23개
 - 별칭: 괴물 도감, 위해체, 적대적 행위자, 되밟이, 손등벌레, 빈가죽, 잠빌림, 집삼킴, 묵은파수, 빈당번, 닻먹이, 숨거둠, 빌린입, 기르는 자들, 고요의 정원사들
 - 요약: 틈살이 시대부터 항로력 212년까지의 적대적 존재 열두 종류. 포식자·기생체·살아 있는 장소·침입자·사육 집단·절멸 세력의 징후와 대응, 시대와 개변에 따른 변종·개체 변화 및 마법적 요소를 다룬다. 세계 전체를 대표하지 않는 국소 목록이며 지역 기본종과 추가 위협으로 연결된다.
 - 태그: 적대적 존재, 위해체, 괴물, 변종, 개체 변이, 개변, 마법, 탐사대
-- 수정일: 2026-11-05 · 실제 증보일: 2026-11-05 · 검토: unassessed
-- 관련 문서: `open-routes-era`, `variable-rules-and-life`, `rulebook`, `seven-demon-lords`, `demon-epoch-chronicle`, `reshaping`, `magic-as-practice`, `magic-senses`, `conceptual-relations`, `knowledge-horizons`, `causal-roleplay`, `first-gate`, `regional-life`, `regional-threats`
+- 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: unassessed
+- 관련 문서: `open-routes-era`, `variable-rules-and-life`, `rulebook`, `seven-demon-lords`, `demon-epoch-chronicle`, `reshaping`, `magic-as-practice`, `magic-senses`, `conceptual-relations`, `knowledge-horizons`, `causal-roleplay`, `first-gate`, `regional-life`, `regional-threats`, `three-gifts`
 
 ## 절 목차
 
@@ -17,7 +17,7 @@
 - 정의와 범위 · L5–13 · 650자 · `8cf17f64` — 항로청은 위험한 존재들을 한데 묶어 위해체라 적는다.
 - 이 목록이 세계를 채우지는 않는다 · L15–19 · 430자 · `128632da` — 열두 종류는 넓은 세계의 위험한 접촉 가운데 먼저 기록한 일부다.
 - 시대·개변·변종과 개체 변이 · L21–30 · 835자 · `d326bcf2` — 이 존재들도 변동하는 규칙과 생명의 생활에 속한다.
-- 일부가 지니는 마법적 요소 · L32–38 · 633자 · `4a3d3b83` — 우주 자체가 마법적이라는 전제와, 모든 위해체가 똑같이 특별한 마법 능력을 보유한다는 주장은 다르다.
+- 일부가 지니는 마법적 요소 · L32–38 · 700자 · `f6197d05` — 우주 자체가 마법적이라는 전제와, 모든 위해체가 똑같이 특별한 마법 능력을 보유한다는 주장은 다르다.
 - 열두 종류의 기준 모습 · L40–42 · 146자 · `cc70387c` — 아래에는 외부에서 관찰할 수 있는 징후와 저자·진행자가 아는 작동 설명이 함께 있다.
   - 1. 되밟이 — 돌아가는 사람을 사냥하는 짐승 · L44–56 · 621자 · `4c99feee` — *오래된 시대부터 / 누리의 숲과 폐도 / 무리 포식자*
   - 2. 손등벌레 — 귀한 도구에 붙는 기생체 · L58–70 · 586자 · `5c85b652` — *틈살이 시대부터 / 불돌·손잡이·장갑 / 생활 기반을 무너뜨리는 해충*

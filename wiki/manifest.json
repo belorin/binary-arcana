@@ -371,7 +371,7 @@
       "title": "세계 개요",
       "category": "개요",
       "status": "정본",
-      "updated": "2026-11-05",
+      "updated": "2026-12-18",
       "summary": "쌍성계의 마법적 우주와 소규모 인류 인구, 기술·제도 수준과 독립적인 인구 규모, 비인간 행위자 및 행성 진출에 관한 세계 원칙.",
       "tags": [
         "개요",
@@ -399,13 +399,15 @@
         "conceptual-relations",
         "archmage-maren",
         "regional-life",
-        "regional-threats"
+        "regional-threats",
+        "three-gifts",
+        "nonhuman-histories"
       ],
       "aliases": [
         "세계 개요"
       ],
       "review_state": "reviewed",
-      "last_enriched_on": "2026-11-05"
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/open-setting-questions.md",
@@ -505,7 +507,7 @@
       "title": "일곱 마왕과 그 일족",
       "category": "세력",
       "status": "초안",
-      "updated": "2026-11-06",
+      "updated": "2026-12-18",
       "summary": "기원을 알 수 없는 마왕과 일족의 철학적 행동양식 초안. 일곱 호칭은 저자용이며 세계 내부 인물들의 지식이 아니다.",
       "tags": [
         "마왕",
@@ -523,14 +525,16 @@
         "demon-epoch-framework",
         "reshaping",
         "demon-epoch-chronicle",
-        "route-era-seven-fractures"
+        "route-era-seven-fractures",
+        "demon-lords-other-histories",
+        "nonhuman-histories"
       ],
       "aliases": [
         "칠마왕",
         "마왕 일족"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": "2026-11-03"
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/knowledge-horizons.md",
@@ -606,10 +610,10 @@
       "publish": true,
       "order": 1,
       "status": "초안",
-      "updated": "2026-11-05",
+      "updated": "2026-12-18",
       "source": "세계관 설정 및 롤플레잉 운영 구상",
       "review_state": "unassessed",
-      "last_enriched_on": "2026-11-05"
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/magic-senses.md",
@@ -619,7 +623,7 @@
       "title": "마법의 말과 감각",
       "category": "마법",
       "status": "임시 정본",
-      "updated": "2026-11-05",
+      "updated": "2026-12-18",
       "summary": "마법을 사이·알아봄·울림·결·매듭·값·엮음으로 설명하는 열두 여울과 낮은곶의 말. 받는 자리로 드러나는 재능, 바깥에서 보이는 모습, 공통마법의 예, 마법이 듣지 않을 때 원인을 가르는 법, 묘사 점검표.",
       "tags": [
         "마법",
@@ -642,7 +646,8 @@
         "reshaping",
         "open-setting-questions",
         "conceptual-relations",
-        "archmage-maren"
+        "archmage-maren",
+        "three-gifts"
       ],
       "aliases": [
         "사이와 결",
@@ -650,7 +655,7 @@
         "마법 묘사"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": "2026-11-05"
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/magical-distance-and-passage.md",
@@ -904,7 +909,7 @@
       "title": "시나리오 — 큰 건넘의 계승",
       "category": "롤플레잉",
       "status": "초안",
-      "updated": "2026-11-03",
+      "updated": "2026-12-18",
       "summary": "다른 행성으로 가는 드문 큰 길의 지기가 죽은 뒤, 세력들이 대리인의 겨룸(맞섬)과 맹약의 문구를 두고 다투는 결투·암투 시나리오. 세력과 시작 위치를 골라 진행한다.",
       "tags": [
         "시나리오",
@@ -923,7 +928,8 @@
         "magic-as-practice",
         "rival-play",
         "rival-gc-state",
-        "space-codes"
+        "space-codes",
+        "three-gifts"
       ],
       "aliases": [
         "큰 건넘",
@@ -931,7 +937,7 @@
         "열두 여울"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": null
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/rival-play.md",
@@ -1519,7 +1525,7 @@
       "title": "일곱 마왕의 시대 — 거시 서사 대턴 설계",
       "category": "롤플레잉",
       "status": "거시 시대 형성 초안",
-      "updated": "2026-11-03",
+      "updated": "2026-12-18",
       "summary": "일곱 마왕의 시대를 2·2·3 구도로 세 AI와 세계 진행자가 두세 대턴에 걸쳐 겹쳐 그리는 거시 서사 설계. 승패 대신 재사용 가능한 시대 단면을 만든다.",
       "tags": [
         "마왕",
@@ -1544,13 +1550,14 @@
         "demon-epoch-hospitality",
         "demon-epoch-dream",
         "space-codes",
-        "demon-epoch-chronicle"
+        "demon-epoch-chronicle",
+        "demon-lords-other-histories"
       ],
       "aliases": [
         "마왕 시대 설계"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": null
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/demon-epoch-chronicle.md",
@@ -1587,7 +1594,8 @@
         "demon-epoch-branching",
         "demon-epoch-hospitality",
         "demon-epoch-dream",
-        "three-gifts"
+        "three-gifts",
+        "nonhuman-histories"
       ],
       "aliases": [
         "틈살이",
@@ -1605,7 +1613,7 @@
       "title": "일곱 마왕의 시대 — 대턴 시작 전 관측 단면 S00",
       "category": "사건",
       "status": "S00 · 대턴 시작 전 초안",
-      "updated": "2026-11-03",
+      "updated": "2026-12-18",
       "summary": "마왕의 오래된 질서, 중간 현시, 모호한 관측을 배치한 대턴 시작 전 거시 세계 단면. 행성 위치와 시간표는 임시 배치다.",
       "tags": [
         "마왕",
@@ -1625,13 +1633,14 @@
         "demon-epoch-shedding",
         "demon-epoch-branching",
         "demon-epoch-hospitality",
-        "demon-epoch-dream"
+        "demon-epoch-dream",
+        "demon-lords-other-histories"
       ],
       "aliases": [
         "마왕 시대 S00"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": null
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/demon-epoch-harmony.md",
@@ -1641,7 +1650,7 @@
       "title": "조화의 마왕 — 거시 대턴 인물 시트",
       "category": "인물",
       "status": "마왕 시트 초안 · 미채택",
-      "updated": "2026-11-03",
+      "updated": "2026-12-18",
       "summary": "조화의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.",
       "tags": [
         "마왕",
@@ -1656,13 +1665,14 @@
         "demon-epoch-framework",
         "demon-epoch-s00",
         "seven-demon-lords",
-        "demon-epoch-chronicle"
+        "demon-epoch-chronicle",
+        "demon-lords-other-histories"
       ],
       "aliases": [
         "조화의 마왕"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": null
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/demon-epoch-oath.md",
@@ -1672,7 +1682,7 @@
       "title": "서약의 마왕 — 거시 대턴 인물 시트",
       "category": "인물",
       "status": "마왕 시트 초안 · 미채택",
-      "updated": "2026-11-03",
+      "updated": "2026-12-18",
       "summary": "서약의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.",
       "tags": [
         "마왕",
@@ -1687,13 +1697,14 @@
         "demon-epoch-framework",
         "demon-epoch-s00",
         "seven-demon-lords",
-        "demon-epoch-chronicle"
+        "demon-epoch-chronicle",
+        "demon-lords-other-histories"
       ],
       "aliases": [
         "서약의 마왕"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": null
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/demon-epoch-resonance.md",
@@ -1703,7 +1714,7 @@
       "title": "공명의 마왕 — 거시 대턴 인물 시트",
       "category": "인물",
       "status": "마왕 시트 초안 · 미채택",
-      "updated": "2026-11-03",
+      "updated": "2026-12-18",
       "summary": "공명의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.",
       "tags": [
         "마왕",
@@ -1717,13 +1728,14 @@
       "related": [
         "demon-epoch-framework",
         "demon-epoch-s00",
-        "seven-demon-lords"
+        "seven-demon-lords",
+        "demon-lords-other-histories"
       ],
       "aliases": [
         "공명의 마왕"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": null
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/demon-epoch-shedding.md",
@@ -1733,7 +1745,7 @@
       "title": "탈피의 마왕 — 거시 대턴 인물 시트",
       "category": "인물",
       "status": "마왕 시트 초안 · 미채택",
-      "updated": "2026-11-03",
+      "updated": "2026-12-18",
       "summary": "탈피의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.",
       "tags": [
         "마왕",
@@ -1747,13 +1759,14 @@
       "related": [
         "demon-epoch-framework",
         "demon-epoch-s00",
-        "seven-demon-lords"
+        "seven-demon-lords",
+        "demon-lords-other-histories"
       ],
       "aliases": [
         "탈피의 마왕"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": null
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/demon-epoch-branching.md",
@@ -1763,7 +1776,7 @@
       "title": "분기의 마왕 — 거시 대턴 인물 시트",
       "category": "인물",
       "status": "마왕 시트 초안 · 미채택",
-      "updated": "2026-11-03",
+      "updated": "2026-12-18",
       "summary": "분기의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.",
       "tags": [
         "마왕",
@@ -1777,13 +1790,14 @@
       "related": [
         "demon-epoch-framework",
         "demon-epoch-s00",
-        "seven-demon-lords"
+        "seven-demon-lords",
+        "demon-lords-other-histories"
       ],
       "aliases": [
         "분기의 마왕"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": null
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/demon-epoch-hospitality.md",
@@ -1793,7 +1807,7 @@
       "title": "환대의 마왕 — 거시 대턴 인물 시트",
       "category": "인물",
       "status": "마왕 시트 초안 · 미채택",
-      "updated": "2026-11-03",
+      "updated": "2026-12-18",
       "summary": "환대의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.",
       "tags": [
         "마왕",
@@ -1807,13 +1821,14 @@
       "related": [
         "demon-epoch-framework",
         "demon-epoch-s00",
-        "seven-demon-lords"
+        "seven-demon-lords",
+        "demon-lords-other-histories"
       ],
       "aliases": [
         "환대의 마왕"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": null
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/demon-epoch-dream.md",
@@ -1823,7 +1838,7 @@
       "title": "몽환의 마왕 — 거시 대턴 인물 시트",
       "category": "인물",
       "status": "마왕 시트 초안 · 미채택",
-      "updated": "2026-11-03",
+      "updated": "2026-12-18",
       "summary": "몽환의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.",
       "tags": [
         "마왕",
@@ -1837,13 +1852,14 @@
       "related": [
         "demon-epoch-framework",
         "demon-epoch-s00",
-        "seven-demon-lords"
+        "seven-demon-lords",
+        "demon-lords-other-histories"
       ],
       "aliases": [
         "몽환의 마왕"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": null
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/variable-rules-and-life.md",
@@ -2149,11 +2165,11 @@
       "publish": true,
       "order": 3,
       "id": "conceptual-relations",
-      "title": "관념과의 사이 — 모든 사람에게 있는 또 하나의 관계",
+      "title": "관념과 개인 능력 — 옛 이론의 개정",
       "category": "마법",
-      "status": "개정 대기 · 사람마다의 능력 셋이 우선",
-      "updated": "2026-11-05",
-      "summary": "물질과 장소뿐 아니라 속담·무게·시간 등 관념과도 관계를 맺는 보편적인 마법. 모든 사람의 약한 재능, 개인별 깊이와 편차, 현실 개변의 소급성과 대가, 관계적 마법과의 연속성.",
+      "status": "개정본 · 사람마다의 능력 셋 우선",
+      "updated": "2026-12-18",
+      "summary": "옛 관념 관계 이론을 개정하고 고유 능력의 사례와 미해결 문제를 정리한다.",
       "tags": [
         "관념",
         "마법",
@@ -2179,10 +2195,12 @@
       "aliases": [
         "관념과의 관계",
         "개념 마법",
-        "속담 마법"
+        "속담 마법",
+        "관념과의 사이",
+        "관념과의 사이 — 모든 사람에게 있는 또 하나의 관계"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": "2026-11-05"
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/soel-sheet.md",
@@ -2269,7 +2287,7 @@
       "title": "사람의 불빛을 따라오는 것들 — 적대적 존재들",
       "category": "사물·개념",
       "status": "정본",
-      "updated": "2026-11-05",
+      "updated": "2026-12-18",
       "summary": "틈살이 시대부터 항로력 212년까지의 적대적 존재 열두 종류. 포식자·기생체·살아 있는 장소·침입자·사육 집단·절멸 세력의 징후와 대응, 시대와 개변에 따른 변종·개체 변화 및 마법적 요소를 다룬다. 세계 전체를 대표하지 않는 국소 목록이며 지역 기본종과 추가 위협으로 연결된다.",
       "tags": [
         "적대적 존재",
@@ -2296,7 +2314,8 @@
         "causal-roleplay",
         "first-gate",
         "regional-life",
-        "regional-threats"
+        "regional-threats",
+        "three-gifts"
       ],
       "aliases": [
         "괴물 도감",
@@ -2316,7 +2335,7 @@
         "고요의 정원사들"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": "2026-11-05"
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/regional-life.md",
@@ -2326,7 +2345,7 @@
       "title": "지역과 시대의 생명들 — 기본종과 얽힌 생활",
       "category": "사물·개념",
       "status": "정본",
-      "updated": "2026-11-05",
+      "updated": "2026-12-18",
       "summary": "특정 지역·시대의 기본종 스물네 종류와 생물·지성체·사물·시설·집단의 얽힌 생활. 여섯 관찰 범위와 역사적 변화를 정하며 국소 목록을 세계 전체로 확대하지 않는다.",
       "tags": [
         "지역",
@@ -2348,7 +2367,8 @@
         "demon-epoch-chronicle",
         "mission-breathing-forest",
         "mission-seeds",
-        "route-era-places"
+        "route-era-places",
+        "nonhuman-histories"
       ],
       "aliases": [
         "기본종",
@@ -2362,7 +2382,7 @@
         "마루쥐"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": "2026-11-05"
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/regional-threats.md",
@@ -4266,7 +4286,7 @@
       "title": "작은 관들의 시절 — 용사물 플레이 시작 규칙",
       "category": "롤플레잉",
       "status": "캠페인 규칙 초안",
-      "updated": "2026-11-08",
+      "updated": "2026-12-18",
       "summary": "소엘의 단일 플레이어·자율 동료 방식을 옛 시대의 용사물에 적용. 2d6, 여섯 역할, 네 후보, 저장과 판정 기준.",
       "tags": [
         "플레이 규칙",
@@ -4281,11 +4301,12 @@
         "first-crowns-region",
         "first-crowns-people",
         "first-crowns-missions",
-        "first-crowns-fronts"
+        "first-crowns-fronts",
+        "three-gifts"
       ],
       "aliases": [],
       "review_state": "unassessed",
-      "last_enriched_on": null
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/first-crowns-missions.md",
@@ -4608,7 +4629,8 @@
         "open-routes-era",
         "demon-epoch-chronicle",
         "first-crowns-era",
-        "asymmetric-military-history"
+        "asymmetric-military-history",
+        "nonhuman-histories"
       ],
       "aliases": [
         "능력 셋",
@@ -4668,6 +4690,59 @@
         "first-crowns-era",
         "archmage-maren",
         "rival-gc-finale-fiction"
+      ],
+      "aliases": [],
+      "review_state": "unassessed",
+      "last_enriched_on": "2026-12-18"
+    },
+    {
+      "path": "wiki/demon-lords-other-histories.md",
+      "publish": true,
+      "order": 128,
+      "id": "demon-lords-other-histories",
+      "title": "마왕의 역사에 남은 타자들",
+      "category": "사건",
+      "status": "관계사 개고 가안",
+      "updated": "2026-12-18",
+      "summary": "기존 마왕 시대 사건과 인간·일족·비인간의 상호 역사, 후대 장면 후보.",
+      "tags": [
+        "마왕",
+        "역사",
+        "일족"
+      ],
+      "source": "",
+      "related": [
+        "seven-demon-lords",
+        "demon-epoch-chronicle",
+        "archmage-maren",
+        "nonhuman-histories"
+      ],
+      "aliases": [],
+      "review_state": "unassessed",
+      "last_enriched_on": "2026-12-18"
+    },
+    {
+      "path": "wiki/nonhuman-histories.md",
+      "publish": true,
+      "order": 129,
+      "id": "nonhuman-histories",
+      "title": "인간 아닌 이들의 역사 — 겹살이와 여러 생활의 단면",
+      "category": "사물·개념",
+      "status": "독립 생활과 역사 집필 가안",
+      "updated": "2026-12-18",
+      "summary": "겹살이와 켜사람 등 비인간의 독립 생활과 기존 기록, 역사 장면 가안.",
+      "tags": [
+        "비인간",
+        "켜사람",
+        "겹살이",
+        "역사"
+      ],
+      "source": "",
+      "related": [
+        "demon-epoch-chronicle",
+        "regional-life",
+        "seven-demon-lords",
+        "demon-lords-other-histories"
       ],
       "aliases": [],
       "review_state": "unassessed",

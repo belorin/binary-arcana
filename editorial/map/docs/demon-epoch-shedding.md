@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `demon-epoch-shedding` · 분류: 인물 · 공개 · 원고: [wiki/demon-epoch-shedding.md](../../../wiki/demon-epoch-shedding.md) · 1,683자 · 절 8개
+- id: `demon-epoch-shedding` · 분류: 인물 · 공개 · 원고: [wiki/demon-epoch-shedding.md](../../../wiki/demon-epoch-shedding.md) · 1,945자 · 절 9개
 - 별칭: 탈피의 마왕
 - 요약: 탈피의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.
 - 태그: 마왕, 일곱 마왕, 대턴, 거시 서사, 시대 스케치, 초안
-- 수정일: 2026-11-03 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `demon-epoch-framework`, `demon-epoch-s00`, `seven-demon-lords`
+- 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: unassessed
+- 관련 문서: `demon-epoch-framework`, `demon-epoch-s00`, `seven-demon-lords`, `demon-lords-other-histories`
 
 ## 절 목차
 
@@ -22,6 +22,7 @@
 - 이 시대에 이미 진행되거나 관측되는 움직임 · L27–29 · 115자 · `7d5cdb19` — 옛 생활 형태를 버린 대규모 이동의 흔적이 하나의 변경을 따라 이어지고 있다.
 - 다른 존재들과의 마찰 · L31–33 · 129자 · `6a5adf49` — 공명의 공동성에 균열을 내지만 새로운 공명 집단의 토대가 될 수도 있다.
 - 대턴의 질문과 대가 · L35–39 · 236자 · `c7d801b1` — 새 형상으로 나아갈 자유를 지키면서도 뒤에 남겨진 자의 삶을 어떻게 책임지는가가 마왕의 긴 역사에 남는다.
+- 다른 행위자가 남기는 역사 (개고 가안) · L41–45 · 233자 · `5af2f33b` — 허물이 남긴 곳을 이용하는 이들이 독자적 기술과 취향을 발전시킬 수 있다.
 
 ## 장부에 기록된 반영 지식
 

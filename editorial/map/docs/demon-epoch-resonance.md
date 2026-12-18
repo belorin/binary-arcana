@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `demon-epoch-resonance` · 분류: 인물 · 공개 · 원고: [wiki/demon-epoch-resonance.md](../../../wiki/demon-epoch-resonance.md) · 1,688자 · 절 8개
+- id: `demon-epoch-resonance` · 분류: 인물 · 공개 · 원고: [wiki/demon-epoch-resonance.md](../../../wiki/demon-epoch-resonance.md) · 1,953자 · 절 9개
 - 별칭: 공명의 마왕
 - 요약: 공명의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.
 - 태그: 마왕, 일곱 마왕, 대턴, 거시 서사, 시대 스케치, 초안
-- 수정일: 2026-11-03 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `demon-epoch-framework`, `demon-epoch-s00`, `seven-demon-lords`
+- 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: unassessed
+- 관련 문서: `demon-epoch-framework`, `demon-epoch-s00`, `seven-demon-lords`, `demon-lords-other-histories`
 
 ## 절 목차
 
@@ -22,6 +22,7 @@
 - 이 시대에 이미 진행되거나 관측되는 움직임 · L27–29 · 113자 · `c4b51f49` — 여러 정착지에서 하나의 슬픔이 서로 다른 이유로 동시에 노래되는 전승이 늘고 있다.
 - 다른 존재들과의 마찰 · L31–33 · 137자 · `cf661ee2` — 탈피의 이탈은 연결을 약화시키고 새 집단을 만들 수 있다.
 - 대턴의 질문과 대가 · L35–39 · 229자 · `3c529c65` — 공명의 힘으로 공동체가 살아난 뒤, 누군가 혼자 슬퍼할 권리를 요구하면 무슨 일이 일어나는가?
+- 다른 행위자가 남기는 역사 (개고 가안) · L41–45 · 236자 · `eae6a0c9` — 샛별의 함께 숨쉬는 이들은 사람과 현지 생명이 섞여 살아온 기존 사례다.
 
 ## 장부에 기록된 반영 지식
 

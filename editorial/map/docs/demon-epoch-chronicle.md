@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `demon-epoch-chronicle` · 분류: 사건 · 공개 · 원고: [wiki/demon-epoch-chronicle.md](../../../wiki/demon-epoch-chronicle.md) · 10,105자 · 절 18개
+- id: `demon-epoch-chronicle` · 분류: 사건 · 공개 · 원고: [wiki/demon-epoch-chronicle.md](../../../wiki/demon-epoch-chronicle.md) · 10,280자 · 절 19개
 - 별칭: 틈살이, 값줄, TA 연대기
 - 요약: 일곱 마왕의 질서가 맞닿는 틈에서 사람이 타협하고 저항하며 살아남은 시대를 세대 순으로 적은 연대기. 틈살이가 부른 일곱 질서의 이름, 사람 아닌 이웃, 세 무리, 피로 산 규칙(값줄)과 그것이 후대에 남긴 관습, 진행자용 진상, 생존물 진행 안내.
 - 태그: 일곱 마왕의 시대, TA, 틈살이, 값줄, 우주적 공포, 생존
 - 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: unassessed
-- 관련 문서: `demon-epoch-fiction-pillars`, `demon-epoch-framework`, `seven-demon-lords`, `reshaping`, `magic-senses`, `space-codes`, `scenario-great-crossing`, `grand-questions`, `demon-epoch-harmony`, `demon-epoch-oath`, `demon-epoch-resonance`, `demon-epoch-shedding`, `demon-epoch-branching`, `demon-epoch-hospitality`, `demon-epoch-dream`, `three-gifts`
+- 관련 문서: `demon-epoch-fiction-pillars`, `demon-epoch-framework`, `seven-demon-lords`, `reshaping`, `magic-senses`, `space-codes`, `scenario-great-crossing`, `grand-questions`, `demon-epoch-harmony`, `demon-epoch-oath`, `demon-epoch-resonance`, `demon-epoch-shedding`, `demon-epoch-branching`, `demon-epoch-hospitality`, `demon-epoch-dream`, `three-gifts`, `nonhuman-histories`
 
 ## 절 목차
 
@@ -32,6 +32,7 @@
 - 진행자용 — 인물들은 모름 · L113–123 · 1,327자 · `0d4208c3` — 기둥의 정체. 기둥은 기둥벌에서 한 말과 그 말을 한 사람이 엮인 것이다.
 - 이 시대로 이야기하거나 놀 때 · L125–139 · 1,042자 · `2d3bd32f` — 생존의 압력과 개인의 삶을 함께 진행한다.
 - 공간 코드 · L141–150 · 351자 · `be694e4a` — 이 시대에 처음 코드를 붙인 곳이다.
+- 이웃의 시간과 사람의 시간 · L152–154 · 154자 · `0a94717a` — 겹살이와 결을 지키는 이들, 함께 숨쉬는 이들의 모습은 틈살이가 접한 일부다.
 
 ## 장부에 기록된 반영 지식
 

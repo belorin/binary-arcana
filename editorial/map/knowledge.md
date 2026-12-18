@@ -3,9 +3,9 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 264개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 275개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
-## 보류 항목 (11)
+## 보류 항목 (13)
 
 - 오래된 사물이 새 자리를 먼저 알아봄 → 반영 위치 없음 · `ing-20261104-reshaping` · pending — Claude의 제안. 사용자 승인 전 정본 제외
 - 타는 건넘·고리의 그늘 전승 해석 → 반영 위치 없음 · `ing-20261104-reshaping` · pending — Claude의 제안. 사용자 승인 전 정본 제외
@@ -18,8 +18,10 @@
 - 인물들의 새로 제안된 어린 시절 장면의 정본 채택 여부 → 반영 위치 없음 · `ing-20261108-character-narratives` · pending — 인물 해석을 풍부하게 하는 미확정 배경 초안으로 제시했으며 구체적 유년사와 가족사는 승인 전까지 확정하지 않는다
 - 마렌과 T0 및 닫힘의 세기 역사 개고 → 반영 위치 없음 · `ing-20261218-past-agency` · pending — 마렌의 후천적 시간 성취와 세 번째 재능의 분류가 미정이며 T0의 확정 판정과 이후 시대 기록을 대조해야 함
 - 직전 재편의 구체적 역사와 마렌의 시간 성취 및 세 번째 능력 → 반영 위치 없음 · `ing-20261218-later-agency` · pending — 기존 대의문과 미정 사항을 보존하며 추가 설정의 확정 근거가 없음
+- 새 역사 장면의 정본 채택 → 반영 위치 없음 · `ing-20261218-other-histories` · pending — 본문에 가안으로 구분했으며 연대·장소·결과는 미정
+- 비인간의 능력 원리 → 반영 위치 없음 · `ing-20261218-other-histories` · pending — 인간 설정을 확대할 근거가 없어 미정
 
-## 사물·개념 (66)
+## 사물·개념 (67)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -89,6 +91,7 @@
 - 곁문 — 북쪽 돌턱의 반복되는 샛길 → `regional-threats` § 곁문 — 북쪽 돌턱의 반복되는 샛길 · `ing-20261105-regional-life`
 - 행위자별 반응과 위협 변화의 미실현 인과 사례 → `regional-threats` § 지역의 관계가 바뀔 때 — 진행자용 사례 · `ing-20261105-regional-life`
 - 기존 위해체 목록의 비대표성과 새 계통·역사에 대한 개방 → `hostile-beings` § 이 목록이 세계를 채우지는 않는다; `regional-threats` § 이어서 정할 것 · `ing-20261105-regional-life`
+- 비인간 독립 생활의 서술 → `nonhuman-histories` § 누가 자신의 역사를 갖는가 · `ing-20261218-other-histories`
 
 ## 운영 원칙 (28)
 
@@ -123,7 +126,7 @@
 - 성공과 인간의 행위능력을 인정하는 진행 → `causal-roleplay` § 개인의 힘과 세계의 공정성 · `ing-20261218-later-agency`
 - 비대칭 능력의 군사 조직 및 교육 원칙 → `asymmetric-military-history` § 사람이 같지 않다는 조건 · `ing-20261218-later-agency`
 
-## 사건 (25)
+## 사건 (26)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -152,6 +155,7 @@
 - 문턱골 출발 설정에서 능력과 숙련 구분 → `first-crowns-era` § 여러 관념과 서로 다른 행위자; `first-crowns-people` § 동료가 될 수도 있는 사람들 · `ing-20261218-past-agency`
 - 재편 사이의 인간사와 적극적 성취 → `reshaping` § 재편 사이의 인간사 · `ing-20261218-later-agency`
 - 닫힘의 세기와 초기 항로 시대 개고 가안 → `closure-century-people` § 닫힘의 세기의 건너별 · `ing-20261218-later-agency`
+- 기존 인간 행위가 남긴 마왕 역사 → `demon-lords-other-histories` § 이미 일어난 일 · `ing-20261218-other-histories`
 
 ## 탐사대 (23)
 
@@ -180,6 +184,54 @@
 - 소엘과 관념 맹약의 사이 → `soel-sheet` § 마법과 기술 · `ing-20261106-soel-mission03-canon`
 - 소엘의 서고 생활과 배경 초안, 세션 이후의 서사를 덧붙이고 시작 수치와 최신 저장 상태를 보존한 시트 → `soel-sheet` § 서고 밖으로 나오기 전; `soel-sheet` § 배를 타고 읽은 것들 · `ing-20261108-character-narratives`
 - 네 사람의 출발 상태와 소엘 플레이에서 쌓인 관계를 연속된 팀 서사로 정리 → `mulsae-crew` § 떠나기 전의 네 사람; `mulsae-crew` § 배에서 함께 보낸 시간 · `ing-20261108-character-narratives`
+
+## 롤플레잉 (19)
+
+분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
+
+- 아렌의 초기 역량과 지식의 한계, 생업과 마법 → `aren-sheet` § 확인된 역량; `aren-sheet` § 인식 장부 · `ing-20261103-low-cape-observer-session`
+- 아렌 첫 시범 서사의 전면 개편에 따라 구조 선택과 샘 손실로 대체된 첫날 → `aren-session-01` § 진행 기록 — 소턴; `aren-session-01` § 세계의 다른 움직임 · `ing-20261103-low-cape-observer-session`
+- 두 해안 붕괴와 세 생존자의 갈등으로 시작하는 새 첫 장 → `aren-session-01` § 소설 — 닫아야 하는 바다 · `ing-20261103-aren-story-rewrite`
+- 자율적인 구조 시도가 남긴 개인의 부상과 마을의 물 손실 → `aren-session-01` § 진행 기록 — 소턴; `aren-sheet` § 성장 기록 · `ing-20261103-aren-story-rewrite`
+- 서로 독립적으로 판단하는 여러 행위자와 제한된 인식 → `aren-session-01` § 세계의 다른 움직임; `aren-sheet` § 인식 장부 · `ing-20261103-aren-story-rewrite`
+- 적은 인구 때문에 큰 다툼을 대리인의 겨룸과 맹약으로 좁히는 관습 → `scenario-great-crossing` § 왜 이 세계에서는 결투로 다투는가 · `ing-20261103-great-crossing-scenario`
+- 맞섬: 관계의 힘으로 겨루며 장소·날·건 것이 승패를 가름 → `scenario-great-crossing` § 맞섬의 방식 · `ing-20261103-great-crossing-scenario`
+- 큰 건넘: 두 태양이 가장 가까워지는 철에만 넓게 열리는 행성 간 길 → `scenario-great-crossing` § 무대: 열두 여울과 큰 건넘 · `ing-20261103-great-crossing-scenario`
+- 길의 지기가 평생의 관계를 대를 이어 물려줌 → `scenario-great-crossing` § 무대: 열두 여울과 큰 건넘 · `ing-20261103-great-crossing-scenario`
+- 악재와 호재가 만나는 네 복합 시나리오 → `route-era-compound-scenarios` § 진행자용 — 인물들은 모름 · `ing-20261106-compound-scenarios`
+- 악재 둘이 만나는 세 복합 시나리오 → `route-era-compound-scenarios` § 진행자용 — 인물들은 모름 · `ing-20261106-compound-scenarios`
+- 복합 사건에서 대세션과 소세션의 독립적 파생 → `route-era-compound-scenarios` § 샘플에서 실제 세션을 열기 전 · `ing-20261106-compound-scenarios`
+- 소엘 세션 방식으로 진행하는 인물 중심 용사물 → `first-crowns-play` § 누가 무엇을 움직이는가; `first-crowns-era` § 캠페인의 범위와 진행의 약속 · `ing-20261108-first-crowns-campaign`
+- 연결되지만 강제 순서가 없는 네 초기 모험 → `first-crowns-missions` § 1. 서쪽 지킴돌이 비었을 때; `first-crowns-missions` § 4. 숲이 돌려주지 않은 칼 · `ing-20261108-first-crowns-campaign`
+- 진행자 비밀과 제3세력의 자율적 시계 및 발견 경로 → `first-crowns-fronts` § S0의 시점과 시작하기 전에 이미 일어난 일; `first-crowns-fronts` § 독립 세력의 목적·지식·행동 시계 · `ing-20261108-first-crowns-campaign`
+- 아렌의 확인된 역량과 미확인 능력 분리 → `aren-sheet` § 고유 능력의 발견 상태 (개고) · `ing-20261218-later-agency`
+- 마왕 대턴의 주민 독립 행위 → `demon-epoch-framework` § 마왕만이 시대를 만드는 것은 아니다 · `ing-20261218-other-histories`
+- 문턱골 판정 규칙 개정 → `first-crowns-play` § 판정과 비용 — 원본에서 지키는 것 · `ing-20261218-other-histories`
+- 열두 여울의 국소적 맞섬 → `scenario-great-crossing` § 왜 이 세계에서는 결투로 다투는가 · `ing-20261218-other-histories`
+
+## 마법 (19)
+
+분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
+
+- 널리 존재하는 개인별 마법 가능성과 어려운 자기 이해와 성장 → `magic-as-practice` § 널리 있으나 똑같지 않은 마법; `magic-as-practice` § 개인은 자신의 재능을 쉽게 알지 못한다 · `ing-20261103-magic-travel-worldturns`
+- 표준 학파 없는 실천과 상황 의존적 공통마법 → `magic-as-practice` § 학파가 아닌 실천의 전승; `magic-as-practice` § 공통마법도 상황에서 성립한다 · `ing-20261103-magic-travel-worldturns`
+- 나무와 돌 등의 비인간 행위자를 통한 국소적 마법 실천 → `magic-as-practice` § 돌과 나무도 행위자다 · `ing-20261103-magic-travel-worldturns`
+- 마법은 오래 사귄 것들 사이의 알아봄이다. 사이는 둘 사이에만 있고 시간으로 쌓이며 물려받기 어렵다 → `magic-senses` § 사이 — 마법의 바탕 · `ing-20261103-magic-senses`
+- 너그러운 것과 까다로운 것의 구분은 재료가 아니라 하나하나의 나이와 자리에서 온다 → `magic-senses` § 사이 — 마법의 바탕 · `ing-20261103-magic-senses`
+- 울림과 받는 자리. 재능은 받는 자리로 드러난다 → `magic-senses` § 알아봄과 울림 — 마법은 몸으로 온다 · `ing-20261103-magic-senses`
+- 결과 이름. 겹침철에 결이 모인다는 것은 누리 사람들의 설명 → `magic-senses` § 결 — 무엇이 어디로 흐르려 하는가 · `ing-20261103-magic-senses`
+- 매듭은 손의 순서를 기억하고 붙들고 이어 주고 닳는다. 매듭 자체에는 힘이 없다 → `magic-senses` § 매듭 — 손의 순서를 남기는 법 · `ing-20261103-magic-senses`
+- 값은 몸·사이·장소·약속의 네 갈래이며 한 가지 화폐가 아니다 → `magic-senses` § 값 — 마법이 남기는 것 · `ing-20261103-magic-senses`
+- 마법은 바깥에서 대부분 기다림처럼 보인다. 빛나는 문양·주문·수치 마력은 쓰지 않는다 → `magic-senses` § 바깥에서 보이는 것 · `ing-20261103-magic-senses`
+- 공통마법의 예: 불 맡기기, 물 나눔, 묵힘, 아물림, 길 묻기, 묶어 두기. 소식을 멀리 보내는 마법은 알려져 있지 않음 → `magic-senses` § 공통마법 몇 가지 · `ing-20261103-magic-senses`
+- 엮음과 기반 시설. 새 땅에는 사이가 없어서 가난하다 → `magic-senses` § 엮음 — 큰 마법은 여럿이 한다 · `ing-20261103-magic-senses`
+- 마법이 듣지 않을 때 원인을 가르는 법과 결바뀜 → `magic-senses` § 마법이 듣지 않을 때; `variable-rules-and-life` § 소설과 세계 진행에서의 쓰임 · `ing-20261103-magic-senses`
+- 관념과의 사이가 물질적 상대와 함께 온 세계에 적용되며 약한 재능이 모두에게 있음 → `conceptual-relations` § 정의; `conceptual-relations` § 보편성과 편차; `magic-as-practice` § 관념과의 사이 — 세계 전체에 있는 재능 · `ing-20261105-archmage-maren`
+- 관념의 관계는 별도의 고정 속성 학파가 아니며 기존 관계 마법과 공존함 → `conceptual-relations` § 기존의 사이와의 관계; `magic-senses` § 관념이라는 상대도 있다 · `ing-20261105-archmage-maren`
+- 개인 능력의 비도구적 의미와 시대를 관통하는 존재 → `three-gifts` § 개인의 삶과 역사 · `ing-20261218-past-agency`
+- 인간과 비인간 능력 원리 구별 → `three-gifts` § 인간 아닌 존재와의 경계 · `ing-20261218-other-histories`
+- 옛 관념 관계 이론 개정 → `conceptual-relations` § 정의 · `ing-20261218-other-histories`
+- 받는 자리와 고유 능력의 구분 → `magic-senses` § 관념이라는 상대도 있다 · `ing-20261218-other-histories`
 
 ## 시작하기 (17)
 
@@ -246,48 +298,6 @@
 - 누리에 비인간 지성 존재 공존 → `start-here` § 작은 인구와 다양하게 겹치는 삶의 방식 · `ing-20261104-reshaping`
 - 세계의 규칙은 왜 바뀌는가 → `grand-questions` § 세계의 규칙은 왜 바뀌는가? · `ing-20261104-reshaping`
 
-## 롤플레잉 (16)
-
-분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
-
-- 아렌의 초기 역량과 지식의 한계, 생업과 마법 → `aren-sheet` § 확인된 역량; `aren-sheet` § 인식 장부 · `ing-20261103-low-cape-observer-session`
-- 아렌 첫 시범 서사의 전면 개편에 따라 구조 선택과 샘 손실로 대체된 첫날 → `aren-session-01` § 진행 기록 — 소턴; `aren-session-01` § 세계의 다른 움직임 · `ing-20261103-low-cape-observer-session`
-- 두 해안 붕괴와 세 생존자의 갈등으로 시작하는 새 첫 장 → `aren-session-01` § 소설 — 닫아야 하는 바다 · `ing-20261103-aren-story-rewrite`
-- 자율적인 구조 시도가 남긴 개인의 부상과 마을의 물 손실 → `aren-session-01` § 진행 기록 — 소턴; `aren-sheet` § 성장 기록 · `ing-20261103-aren-story-rewrite`
-- 서로 독립적으로 판단하는 여러 행위자와 제한된 인식 → `aren-session-01` § 세계의 다른 움직임; `aren-sheet` § 인식 장부 · `ing-20261103-aren-story-rewrite`
-- 적은 인구 때문에 큰 다툼을 대리인의 겨룸과 맹약으로 좁히는 관습 → `scenario-great-crossing` § 왜 이 세계에서는 결투로 다투는가 · `ing-20261103-great-crossing-scenario`
-- 맞섬: 관계의 힘으로 겨루며 장소·날·건 것이 승패를 가름 → `scenario-great-crossing` § 맞섬의 방식 · `ing-20261103-great-crossing-scenario`
-- 큰 건넘: 두 태양이 가장 가까워지는 철에만 넓게 열리는 행성 간 길 → `scenario-great-crossing` § 무대: 열두 여울과 큰 건넘 · `ing-20261103-great-crossing-scenario`
-- 길의 지기가 평생의 관계를 대를 이어 물려줌 → `scenario-great-crossing` § 무대: 열두 여울과 큰 건넘 · `ing-20261103-great-crossing-scenario`
-- 악재와 호재가 만나는 네 복합 시나리오 → `route-era-compound-scenarios` § 진행자용 — 인물들은 모름 · `ing-20261106-compound-scenarios`
-- 악재 둘이 만나는 세 복합 시나리오 → `route-era-compound-scenarios` § 진행자용 — 인물들은 모름 · `ing-20261106-compound-scenarios`
-- 복합 사건에서 대세션과 소세션의 독립적 파생 → `route-era-compound-scenarios` § 샘플에서 실제 세션을 열기 전 · `ing-20261106-compound-scenarios`
-- 소엘 세션 방식으로 진행하는 인물 중심 용사물 → `first-crowns-play` § 누가 무엇을 움직이는가; `first-crowns-era` § 캠페인의 범위와 진행의 약속 · `ing-20261108-first-crowns-campaign`
-- 연결되지만 강제 순서가 없는 네 초기 모험 → `first-crowns-missions` § 1. 서쪽 지킴돌이 비었을 때; `first-crowns-missions` § 4. 숲이 돌려주지 않은 칼 · `ing-20261108-first-crowns-campaign`
-- 진행자 비밀과 제3세력의 자율적 시계 및 발견 경로 → `first-crowns-fronts` § S0의 시점과 시작하기 전에 이미 일어난 일; `first-crowns-fronts` § 독립 세력의 목적·지식·행동 시계 · `ing-20261108-first-crowns-campaign`
-- 아렌의 확인된 역량과 미확인 능력 분리 → `aren-sheet` § 고유 능력의 발견 상태 (개고) · `ing-20261218-later-agency`
-
-## 마법 (16)
-
-분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
-
-- 널리 존재하는 개인별 마법 가능성과 어려운 자기 이해와 성장 → `magic-as-practice` § 널리 있으나 똑같지 않은 마법; `magic-as-practice` § 개인은 자신의 재능을 쉽게 알지 못한다 · `ing-20261103-magic-travel-worldturns`
-- 표준 학파 없는 실천과 상황 의존적 공통마법 → `magic-as-practice` § 학파가 아닌 실천의 전승; `magic-as-practice` § 공통마법도 상황에서 성립한다 · `ing-20261103-magic-travel-worldturns`
-- 나무와 돌 등의 비인간 행위자를 통한 국소적 마법 실천 → `magic-as-practice` § 돌과 나무도 행위자다 · `ing-20261103-magic-travel-worldturns`
-- 마법은 오래 사귄 것들 사이의 알아봄이다. 사이는 둘 사이에만 있고 시간으로 쌓이며 물려받기 어렵다 → `magic-senses` § 사이 — 마법의 바탕 · `ing-20261103-magic-senses`
-- 너그러운 것과 까다로운 것의 구분은 재료가 아니라 하나하나의 나이와 자리에서 온다 → `magic-senses` § 사이 — 마법의 바탕 · `ing-20261103-magic-senses`
-- 울림과 받는 자리. 재능은 받는 자리로 드러난다 → `magic-senses` § 알아봄과 울림 — 마법은 몸으로 온다 · `ing-20261103-magic-senses`
-- 결과 이름. 겹침철에 결이 모인다는 것은 누리 사람들의 설명 → `magic-senses` § 결 — 무엇이 어디로 흐르려 하는가 · `ing-20261103-magic-senses`
-- 매듭은 손의 순서를 기억하고 붙들고 이어 주고 닳는다. 매듭 자체에는 힘이 없다 → `magic-senses` § 매듭 — 손의 순서를 남기는 법 · `ing-20261103-magic-senses`
-- 값은 몸·사이·장소·약속의 네 갈래이며 한 가지 화폐가 아니다 → `magic-senses` § 값 — 마법이 남기는 것 · `ing-20261103-magic-senses`
-- 마법은 바깥에서 대부분 기다림처럼 보인다. 빛나는 문양·주문·수치 마력은 쓰지 않는다 → `magic-senses` § 바깥에서 보이는 것 · `ing-20261103-magic-senses`
-- 공통마법의 예: 불 맡기기, 물 나눔, 묵힘, 아물림, 길 묻기, 묶어 두기. 소식을 멀리 보내는 마법은 알려져 있지 않음 → `magic-senses` § 공통마법 몇 가지 · `ing-20261103-magic-senses`
-- 엮음과 기반 시설. 새 땅에는 사이가 없어서 가난하다 → `magic-senses` § 엮음 — 큰 마법은 여럿이 한다 · `ing-20261103-magic-senses`
-- 마법이 듣지 않을 때 원인을 가르는 법과 결바뀜 → `magic-senses` § 마법이 듣지 않을 때; `variable-rules-and-life` § 소설과 세계 진행에서의 쓰임 · `ing-20261103-magic-senses`
-- 관념과의 사이가 물질적 상대와 함께 온 세계에 적용되며 약한 재능이 모두에게 있음 → `conceptual-relations` § 정의; `conceptual-relations` § 보편성과 편차; `magic-as-practice` § 관념과의 사이 — 세계 전체에 있는 재능 · `ing-20261105-archmage-maren`
-- 관념의 관계는 별도의 고정 속성 학파가 아니며 기존 관계 마법과 공존함 → `conceptual-relations` § 기존의 사이와의 관계; `magic-senses` § 관념이라는 상대도 있다 · `ing-20261105-archmage-maren`
-- 개인 능력의 비도구적 의미와 시대를 관통하는 존재 → `three-gifts` § 개인의 삶과 역사 · `ing-20261218-past-agency`
-
 ## 천체 (10)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
@@ -314,7 +324,7 @@
 - 기둥벌에서 이마의 힘을 통한 실제 행동과 전수 → `demon-epoch-fiction-pillars` § 1. 가장자리; `demon-epoch-fiction-pillars` § 4. 값줄 · `ing-20261218-past-agency`
 - T0 소설의 고유 능력과 지역적 맞섬 → `rival-gc-finale-fiction` § 1. 섬의 계단 · `ing-20261218-later-agency`
 
-## 세력 (4)
+## 세력 (5)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -322,6 +332,7 @@
 - 일곱 철학 모티프와 마왕 일족의 창작 초안 → `seven-demon-lords` § 일곱 호칭의 철학적 구상 · `ing-20261103-seven-demon-lords`
 - 마왕의 철학적 명칭은 작가용 분류이며 세계의 상식이 아님 → `seven-demon-lords` § 누가 무엇을 아는가; `knowledge-horizons` § 마왕을 둘러싼 서로 다른 언어 · `ing-20261103-knowledge-horizons`
 - 마왕 일부의 일족 창조 가능성과 일족 기원의 비일률성 → `seven-demon-lords` § 일족의 기원이 같을 필요는 없다; `grand-questions` § 마왕들은 어디에서 왔는가? · `ing-20261103-low-cape-observer-session`
+- 마왕과 인간의 역사적 상호작용 → `seven-demon-lords` § 인간과 일족이 마왕의 역사에 남기는 것 · `ing-20261218-other-histories`
 
 ## 장소 (3)
 
