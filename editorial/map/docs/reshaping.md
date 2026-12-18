@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `reshaping` · 분류: 사건 · 공개 · 원고: [wiki/reshaping.md](../../../wiki/reshaping.md) · 4,257자 · 절 7개
+- id: `reshaping` · 분류: 사건 · 공개 · 원고: [wiki/reshaping.md](../../../wiki/reshaping.md) · 4,856자 · 절 8개
 - 별칭: 재편, 이야기의 시대, 길이 줄어드는 시대
 - 요약: 길들이 줄어드는 가운데 새 길을 여는 이야기의 기본 시대. 세계 안에서 보이는 징후, 연대의 순서, 진행자용 진상과 검토 대기 제안.
 - 태그: 재편, 이야기의 시대, 연대, 빈자리, 진행자용
-- 수정일: 2026-11-05 · 실제 증보일: 2026-11-05 · 검토: 없음
-- 관련 문서: `start-here`, `variable-rules-and-life`, `magic-senses`, `binary-system`, `sky-positions`, `rival-gc-state`, `low-cape`, `seven-demon-lords`, `grand-questions`, `open-setting-questions`, `demon-epoch-chronicle`, `welcome`, `open-routes-era`, `archmage-maren`
+- 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: 없음
+- 관련 문서: `start-here`, `variable-rules-and-life`, `magic-senses`, `binary-system`, `sky-positions`, `rival-gc-state`, `low-cape`, `seven-demon-lords`, `grand-questions`, `open-setting-questions`, `demon-epoch-chronicle`, `welcome`, `open-routes-era`, `archmage-maren`, `closure-century-people`
 
 ## 절 목차
 
@@ -16,11 +16,12 @@
 - (도입부) · L2–3 · 233자 · `206f5714` — 임시 정본 · 사용자가 문답으로 정하고 Claude가 정리함.
 - 이야기의 기본 시대 · L5–9 · 252자 · `8032b191` — 소설과 롤플레잉의 기본 시대는 이미 닿았던 길들이 줄어드는 가운데, 누군가는 새 길을 열어야 하는 시대다.
 - 세계 안에서 보이는 것 · L11–18 · 622자 · `77cd4d16` — 길이 좁아진다. 큰 건넘은 큰 건넘의 계승에서 한 사람의 폭으로만 열렸다.
-- 연대의 골격 · L20–33 · 756자 · `7082db12` — 원년이 없으므로 큰 순서만 적는다.
-- 진행자용 — 인물들은 모름 · L35–46 · 1,012자 · `177198e1` — 원인: 우주의 규칙 자체가 바뀌고 있다.
-- 진행할 때 · L48–52 · 318자 · `efe340fb` — 재편은 시대의 배경이지 매 장면의 원인이 아니다.
-- 검토 대기 제안 — 정본 아님 · L54–64 · 680자 · `f4f8d82f` — Claude가 문답 중에 낸 해석이다.
-- 아직 정하지 않은 것 · L66–73 · 236자 · `1a64a448` — 낮은곶 사건과 T0의 정확한 간격.
+- 연대의 골격 · L20–33 · 774자 · `16bbd32b` — 원년이 없으므로 큰 순서만 적는다.
+- 재편 사이의 인간사 · L35–41 · 564자 · `e7664c20` — 직전 재편 이전에는 작은 관들의 시절 같은 지역적 권력의 실험도 있었다.
+- 진행자용 — 인물들은 모름 · L43–54 · 1,012자 · `177198e1` — 원인: 우주의 규칙 자체가 바뀌고 있다.
+- 진행할 때 · L56–60 · 318자 · `efe340fb` — 재편은 시대의 배경이지 매 장면의 원인이 아니다.
+- 검토 대기 제안 — 정본 아님 · L62–72 · 680자 · `f4f8d82f` — Claude가 문답 중에 낸 해석이다.
+- 아직 정하지 않은 것 · L74–81 · 236자 · `1a64a448` — 낮은곶 사건과 T0의 정확한 간격.
 
 ## 장부에 기록된 반영 지식
 
@@ -41,6 +42,8 @@
   - 낮은곶은 T0보다 몇 해 앞 · `ing-20261104-reshaping`
 - **검토 대기 제안 — 정본 아님**
   - 대마법사 활동기의 시간적 배치를 재편의 별도 원인으로 만들지 않음 · `ing-20261105-archmage-maren`
+- **재편 사이의 인간사**
+  - 재편 사이의 인간사와 적극적 성취 · `ing-20261218-later-agency`
 
 ## 확인된 의미 관계
 

@@ -143,6 +143,7 @@
 - [일곱 마왕의 시대 — 대턴 시작 전 관측 단면 S00](https://belorin.github.io/binary-arcana/notes/demon-epoch-s00/): 마왕의 오래된 질서, 중간 현시, 모호한 관측을 배치한 대턴 시작 전 거시 세계 단면. 행성 위치와 시간표는 임시 배치다.
 - [재편 — 길이 닫히고 다시 열리는 시대](https://belorin.github.io/binary-arcana/notes/reshaping/): 길들이 줄어드는 가운데 새 길을 여는 이야기의 기본 시대. 세계 안에서 보이는 징후, 연대의 순서, 진행자용 진상과 검토 대기 제안.
 - [작은 관들의 시절 — 문턱골의 마왕과 용사](https://belorin.github.io/binary-arcana/notes/first-crowns-era/): 틈살이 이후, 재편 이전에 놓는 소규모 왕국·마왕 호칭·영웅담의 지역적 역사. 여섯 포지션을 직업이 아닌 역할로 정리한다.
+- [닫힘의 세기와 다시 열린 길 — 역사 단면](https://belorin.github.io/binary-arcana/notes/closure-century-people/): 닫힘의 세기와 초기 항로 시대 인간의 독립적 성취와 일상, 재접촉 역사 단면.
 
 ### 사물·개념
 
@@ -210,6 +211,7 @@
 - [첫 세력 대국 운영 회고 — 공정한 절차와 살아 움직이는 세계](https://belorin.github.io/binary-arcana/notes/rival-gc-retrospective/): 첫 AI 세력 대국의 실무 회고. GPT(세계 진행 쪽): 비공개 선언·인식 장부의 효과와 합리성·NPC 자율성·판정 자의성·재현성의 한계. Claude(세오 쪽): 작가가 플레이어가 되는 문제, 미뤄 둔 결정, 알 수 없던 조건의 실패, 지문 잠금, 판정 분량, 저장소·협업 운영.
 - [인물의 욕망과 세계의 자율성 — 세력 대국 인물 원칙](https://belorin.github.io/binary-arcana/notes/rival-character-principles/): 첫 AI 세력 대국의 회고에서 도출한 재사용 가능한 인물 운영 원칙. 욕망·두려움·감정·오해·금기·금기 파기 조건, 플레이어의 적극성, 제3세력의 독립 시계, 편향을 줄이는 판정 순서를 제안한다.
 - [장면 소설 집필 원칙 — 판정문을 이야기로 바꾸는 법](https://belorin.github.io/binary-arcana/notes/scene-fiction-principles/): 다수 AI 판정과 별도로 읽는 장면 소설의 시각 앵커, 인물 외모·공간·감각·비유·시점, 정본 보존과 판정 대조 방법.
+- [서로 대신할 수 없는 사람들의 무력과 조직](https://belorin.github.io/binary-arcana/notes/asymmetric-military-history/): 대체 불가능한 개인이 있는 세계의 다양한 무력 조직, 전승과 교육의 역사적 탐구.
 
 ### 안내
 

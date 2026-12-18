@@ -11,7 +11,7 @@
 - **[처음 오셨나요](wiki/welcome.md)** · 별칭: 입구, 시작하기, 처음 · 수정: 2026-11-05 · 상태: 입구
   - 처음 온 사람을 위한 입구. 세계를 쉬운 말로 읽는 문, 룰북을 AI에게 넣어 롤플레잉하는 문, 깊은 설정 문서의 서고로 가는 문.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/welcome/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/welcome.md)
-- **[항로 시대 — 세계 안내](wiki/open-routes-era.md)** · 별칭: 항로 시대, 항로력, 돌아온 별 · 수정: 2026-11-06 · 상태: 임시 정본 · 쉬운 말 안내
+- **[항로 시대 — 세계 안내](wiki/open-routes-era.md)** · 별칭: 항로 시대, 항로력, 돌아온 별 · 수정: 2026-12-18 · 상태: 임시 정본 · 쉬운 말 안내
   - T0에서 약 삼백 해 뒤, 닫힘의 세기를 지나 행성들이 나눔 사이의 정기 항로로 다시 이어진 항로력 212년의 세계를 쉬운 말로 정리한 안내. 지난 삼백 해와 남은 것, 행성, 배와 항로, 생활 도구, 세력, 사람 아닌 이웃, 마왕, 개척지. 사람을 노리는 존재와 시대·개체별 변이를 안내한다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/open-routes-era/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/open-routes-era.md)
 - **[탐사대 룰북](wiki/rulebook.md)** · 별칭: 룰북, 탐사대, 조용한 우물 · 수정: 2026-11-05 · 상태: 룰북
@@ -221,7 +221,7 @@
 
 ## 인물
 
-- **[마렌 — 산의 무게를 바꾼 여성 대마법사](wiki/archmage-maren.md)** · 별칭: 여성 대마법사, 마렌, 무게의 대마법사 · 수정: 2026-11-06 · 상태: 초안 · 핵심 설정 확정, 사건·이름 가안
+- **[마렌 — 산의 무게를 바꾼 여성 대마법사](wiki/archmage-maren.md)** · 별칭: 여성 대마법사, 마렌, 무게의 대마법사 · 수정: 2026-12-18 · 상태: 초안 · 핵심 설정 확정, 사건·이름 가안
   - T0 이전에 태어난 여성 대마법사 마렌(가칭). 속담의 소급 현실 개변, 무게의 거대한 물리적 위업, 구체적 존재의 사이, 시간과 맺은 후천적 관계, 어린 시절의 사고와 세계적 마찰을 다룬 인물 설정.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/archmage-maren/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/archmage-maren.md)
 - **[리안 — 아직 자기 길을 열지 못한 길잡이](wiki/lian.md)** · 수정: 2026-11-08 · 상태: 초기 설정·과거 보강 초안·진행 후 서사 구분
@@ -281,12 +281,15 @@
 - **[일곱 마왕의 시대 — 대턴 시작 전 관측 단면 S00](wiki/demon-epoch-s00.md)** · 별칭: 마왕 시대 S00 · 수정: 2026-11-03 · 상태: S00 · 대턴 시작 전 초안
   - 마왕의 오래된 질서, 중간 현시, 모호한 관측을 배치한 대턴 시작 전 거시 세계 단면. 행성 위치와 시간표는 임시 배치다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-epoch-s00/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-s00.md)
-- **[재편 — 길이 닫히고 다시 열리는 시대](wiki/reshaping.md)** · 별칭: 재편, 이야기의 시대, 길이 줄어드는 시대 · 수정: 2026-11-05 · 상태: 임시 정본 · 진행자용 진상 포함
+- **[재편 — 길이 닫히고 다시 열리는 시대](wiki/reshaping.md)** · 별칭: 재편, 이야기의 시대, 길이 줄어드는 시대 · 수정: 2026-12-18 · 상태: 임시 정본 · 진행자용 진상 포함
   - 길들이 줄어드는 가운데 새 길을 여는 이야기의 기본 시대. 세계 안에서 보이는 징후, 연대의 순서, 진행자용 진상과 검토 대기 제안.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/reshaping/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/reshaping.md)
 - **[작은 관들의 시절 — 문턱골의 마왕과 용사](wiki/first-crowns-era.md)** · 수정: 2026-12-18 · 상태: 캠페인 역사 단면 초안
   - 틈살이 이후, 재편 이전에 놓는 소규모 왕국·마왕 호칭·영웅담의 지역적 역사. 여섯 포지션을 직업이 아닌 역할로 정리한다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/first-crowns-era/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/first-crowns-era.md)
+- **[닫힘의 세기와 다시 열린 길 — 역사 단면](wiki/closure-century-people.md)** · 수정: 2026-12-18 · 상태: 역사 개고 가안
+  - 닫힘의 세기와 초기 항로 시대 인간의 독립적 성취와 일상, 재접촉 역사 단면.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/closure-century-people/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/closure-century-people.md)
 
 ## 사물·개념
 
@@ -308,7 +311,7 @@
 
 ## 소설
 
-- **[한 사람의 폭 — 큰 건넘 마지막 물때의 장면 소설](wiki/rival-gc-finale-fiction.md)** · 별칭: 큰 건넘 결말 소설, 한 사람의 폭 · 수정: 2026-11-03 · 상태: 판정 기반 독립 소설 · 연출 가안 포함
+- **[한 사람의 폭 — 큰 건넘 마지막 물때의 장면 소설](wiki/rival-gc-finale-fiction.md)** · 별칭: 큰 건넘 결말 소설, 한 사람의 폭 · 수정: 2026-12-18 · 상태: 판정 기반 독립 소설 · 연출 가안 포함
   - 늙은 지기가 죽은 뒤, 다른 땅으로 가는 문을 열 사람을 정하지 못한 호숫가 마을들의 마지막 물때. 호위 레완의 눈으로 두 자매의 고백과 회맹, 섬 아래에서 열린 한 사람 폭의 문, 그리고 건너편에서 그 숫자를 적는 비엘라를 그린 독립 장면 소설.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/rival-gc-finale-fiction/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/rival-gc-finale-fiction.md)
 - **[기둥벌을 건너는 밤](wiki/demon-epoch-fiction-pillars.md)** · 별칭: 기둥벌, 이마와 고스 · 수정: 2026-12-18 · 상태: 장면 소설
@@ -371,7 +374,7 @@
 
 ## 롤플레잉
 
-- **[아렌 — 첫 시범 캐릭터 시트](wiki/aren-sheet.md)** · 별칭: 아렌, 아렌 시트 · 수정: 2026-11-03 · 상태: 사용 중
+- **[아렌 — 첫 시범 캐릭터 시트](wiki/aren-sheet.md)** · 별칭: 아렌, 아렌 시트 · 수정: 2026-12-18 · 상태: 사용 중
   - 불안정한 물턱에서 나엠을 구조하다 손목을 다친 아렌의 지역 마법, 인식 한계, 선택의 대가와 생존자 정보.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/aren-sheet/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/aren-sheet.md)
 - **[아렌의 첫 시범 세션 — 닫아야 하는 바다](wiki/aren-session-01.md)** · 별칭: 닫아야 하는 바다, 아렌 첫날 · 수정: 2026-11-03 · 상태: 진행함
@@ -440,10 +443,10 @@
 
 ## 운영 원칙
 
-- **[냉혹한 인과와 살아 움직이는 세계](wiki/causal-roleplay.md)** · 별칭: 소턴과 대턴, 세계 인과 규칙 · 수정: 2026-11-03 · 상태: 초안
+- **[냉혹한 인과와 살아 움직이는 세계](wiki/causal-roleplay.md)** · 별칭: 소턴과 대턴, 세계 인과 규칙 · 수정: 2026-12-18 · 상태: 초안
   - 플레이어의 바람보다 기존 인과·역량·타자의 행위가 우선하는 공정한 진행, 소턴과 대턴, 인식 장부와 세대 변화.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/causal-roleplay/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/causal-roleplay.md)
-- **[세대의 예외와 역사적 파급](wiki/exceptional-generations.md)** · 별칭: 세대별 예외, 높은 레이어 · 수정: 2026-11-06 · 상태: 초안
+- **[세대의 예외와 역사적 파급](wiki/exceptional-generations.md)** · 별칭: 세대별 예외, 높은 레이어 · 수정: 2026-12-18 · 상태: 초안
   - 집단과 세대를 거치며 등장하는 드문 개인이 타자와 관계 속에서 지역·행성·세계관의 높은 역사적 층위에 영향을 미치는 방식.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/exceptional-generations/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/exceptional-generations.md)
 - **[인식의 지평과 정보 비대칭](wiki/knowledge-horizons.md)** · 별칭: 인물의 지식, 지식의 국소성, 정보 접근 규칙 · 수정: 2026-11-03 · 상태: 운영 문서
@@ -458,6 +461,9 @@
 - **[장면 소설 집필 원칙 — 판정문을 이야기로 바꾸는 법](wiki/scene-fiction-principles.md)** · 별칭: 장면 소설 서술 규칙, 소설 시각화 원칙 · 수정: 2026-11-03 · 상태: 확정 · 장면 서술
   - 다수 AI 판정과 별도로 읽는 장면 소설의 시각 앵커, 인물 외모·공간·감각·비유·시점, 정본 보존과 판정 대조 방법.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/scene-fiction-principles/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/scene-fiction-principles.md)
+- **[서로 대신할 수 없는 사람들의 무력과 조직](wiki/asymmetric-military-history.md)** · 수정: 2026-12-18 · 상태: 역사 집필 원칙 · 사례 가안
+  - 대체 불가능한 개인이 있는 세계의 다양한 무력 조직, 전승과 교육의 역사적 탐구.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/asymmetric-military-history/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/asymmetric-military-history.md)
 
 ## 안내
 

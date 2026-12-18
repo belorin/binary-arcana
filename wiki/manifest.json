@@ -52,7 +52,7 @@
       "title": "항로 시대 — 세계 안내",
       "category": "시작하기",
       "status": "임시 정본 · 쉬운 말 안내",
-      "updated": "2026-11-06",
+      "updated": "2026-12-18",
       "summary": "T0에서 약 삼백 해 뒤, 닫힘의 세기를 지나 행성들이 나눔 사이의 정기 항로로 다시 이어진 항로력 212년의 세계를 쉬운 말로 정리한 안내. 지난 삼백 해와 남은 것, 행성, 배와 항로, 생활 도구, 세력, 사람 아닌 이웃, 마왕, 개척지. 사람을 노리는 존재와 시대·개체별 변이를 안내한다.",
       "tags": [
         "항로 시대",
@@ -87,7 +87,8 @@
         "route-era-organizations",
         "gori-transport",
         "kyeol-society-and-research",
-        "route-era-places"
+        "route-era-places",
+        "closure-century-people"
       ],
       "aliases": [
         "항로 시대",
@@ -95,7 +96,7 @@
         "돌아온 별"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": "2026-11-06"
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/rulebook.md",
@@ -716,7 +717,8 @@
         "rival-gc-retrospective",
         "multi-ai-roleplay",
         "scene-fiction-principles",
-        "demon-epoch-framework"
+        "demon-epoch-framework",
+        "three-gifts"
       ],
       "aliases": [
         "소턴과 대턴",
@@ -725,10 +727,10 @@
       "publish": true,
       "order": 0,
       "status": "초안",
-      "updated": "2026-11-03",
+      "updated": "2026-12-18",
       "source": "세계관 설정 및 롤플레잉 운영 구상",
       "review_state": "unassessed",
-      "last_enriched_on": "2026-11-03"
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/exceptional-generations.md",
@@ -751,7 +753,8 @@
         "archmage-maren",
         "conceptual-relations",
         "bright-hero",
-        "route-era-bright-turns"
+        "route-era-bright-turns",
+        "three-gifts"
       ],
       "aliases": [
         "세대별 예외",
@@ -760,10 +763,10 @@
       "publish": true,
       "order": 1,
       "status": "초안",
-      "updated": "2026-11-06",
+      "updated": "2026-12-18",
       "source": "세계관 설정 및 롤플레잉 운영 구상",
       "review_state": "unassessed",
-      "last_enriched_on": "2026-11-05"
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/low-cape.md",
@@ -807,7 +810,7 @@
       "title": "아렌 — 첫 시범 캐릭터 시트",
       "category": "롤플레잉",
       "status": "사용 중",
-      "updated": "2026-11-03",
+      "updated": "2026-12-18",
       "summary": "불안정한 물턱에서 나엠을 구조하다 손목을 다친 아렌의 지역 마법, 인식 한계, 선택의 대가와 생존자 정보.",
       "tags": [
         "아렌",
@@ -821,14 +824,15 @@
         "aren-session-01",
         "knowledge-horizons",
         "causal-roleplay",
-        "story-state"
+        "story-state",
+        "three-gifts"
       ],
       "aliases": [
         "아렌",
         "아렌 시트"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": "2026-11-03"
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/aren-session-01.md",
@@ -1446,7 +1450,7 @@
       "title": "한 사람의 폭 — 큰 건넘 마지막 물때의 장면 소설",
       "category": "소설",
       "status": "판정 기반 독립 소설 · 연출 가안 포함",
-      "updated": "2026-11-03",
+      "updated": "2026-12-18",
       "summary": "늙은 지기가 죽은 뒤, 다른 땅으로 가는 문을 열 사람을 정하지 못한 호숫가 마을들의 마지막 물때. 호위 레완의 눈으로 두 자매의 고백과 회맹, 섬 아래에서 열린 한 사람 폭의 문, 그리고 건너편에서 그 숫자를 적는 비엘라를 그린 독립 장면 소설.",
       "tags": [
         "큰 건넘",
@@ -1464,14 +1468,16 @@
         "scene-fiction-principles",
         "multi-ai-roleplay",
         "scenario-great-crossing",
-        "sky-positions"
+        "sky-positions",
+        "three-gifts",
+        "asymmetric-military-history"
       ],
       "aliases": [
         "큰 건넘 결말 소설",
         "한 사람의 폭"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": null
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/demon-epoch-fiction-pillars.md",
@@ -1991,7 +1997,7 @@
       "title": "재편 — 길이 닫히고 다시 열리는 시대",
       "category": "사건",
       "status": "임시 정본 · 진행자용 진상 포함",
-      "updated": "2026-11-05",
+      "updated": "2026-12-18",
       "summary": "길들이 줄어드는 가운데 새 길을 여는 이야기의 기본 시대. 세계 안에서 보이는 징후, 연대의 순서, 진행자용 진상과 검토 대기 제안.",
       "tags": [
         "재편",
@@ -2015,14 +2021,15 @@
         "demon-epoch-chronicle",
         "welcome",
         "open-routes-era",
-        "archmage-maren"
+        "archmage-maren",
+        "closure-century-people"
       ],
       "aliases": [
         "재편",
         "이야기의 시대",
         "길이 줄어드는 시대"
       ],
-      "last_enriched_on": "2026-11-05"
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/hosumun-eleven-days.md",
@@ -2099,7 +2106,7 @@
       "title": "마렌 — 산의 무게를 바꾼 여성 대마법사",
       "category": "인물",
       "status": "초안 · 핵심 설정 확정, 사건·이름 가안",
-      "updated": "2026-11-06",
+      "updated": "2026-12-18",
       "summary": "T0 이전에 태어난 여성 대마법사 마렌(가칭). 속담의 소급 현실 개변, 무게의 거대한 물리적 위업, 구체적 존재의 사이, 시간과 맺은 후천적 관계, 어린 시절의 사고와 세계적 마찰을 다룬 인물 설정.",
       "tags": [
         "마렌",
@@ -2125,7 +2132,9 @@
         "open-routes-era",
         "hosumun-eleven-days",
         "bright-maren",
-        "route-era-bright-turns"
+        "route-era-bright-turns",
+        "three-gifts",
+        "asymmetric-military-history"
       ],
       "aliases": [
         "여성 대마법사",
@@ -2133,7 +2142,7 @@
         "무게의 대마법사"
       ],
       "review_state": "unassessed",
-      "last_enriched_on": "2026-11-05"
+      "last_enriched_on": "2026-12-18"
     },
     {
       "path": "wiki/conceptual-relations.md",
@@ -4598,7 +4607,8 @@
         "kyeol-society-and-research",
         "open-routes-era",
         "demon-epoch-chronicle",
-        "first-crowns-era"
+        "first-crowns-era",
+        "asymmetric-military-history"
       ],
       "aliases": [
         "능력 셋",
@@ -4607,6 +4617,59 @@
         "반달",
         "보름"
       ],
+      "review_state": "unassessed",
+      "last_enriched_on": "2026-12-18"
+    },
+    {
+      "path": "wiki/closure-century-people.md",
+      "publish": true,
+      "order": 126,
+      "id": "closure-century-people",
+      "title": "닫힘의 세기와 다시 열린 길 — 역사 단면",
+      "category": "사건",
+      "status": "역사 개고 가안",
+      "updated": "2026-12-18",
+      "summary": "닫힘의 세기와 초기 항로 시대 인간의 독립적 성취와 일상, 재접촉 역사 단면.",
+      "tags": [
+        "재편",
+        "닫힘의 세기",
+        "인물",
+        "역사"
+      ],
+      "source": "",
+      "related": [
+        "reshaping",
+        "open-routes-era",
+        "three-gifts"
+      ],
+      "aliases": [],
+      "review_state": "unassessed",
+      "last_enriched_on": "2026-12-18"
+    },
+    {
+      "path": "wiki/asymmetric-military-history.md",
+      "publish": true,
+      "order": 127,
+      "id": "asymmetric-military-history",
+      "title": "서로 대신할 수 없는 사람들의 무력과 조직",
+      "category": "운영 원칙",
+      "status": "역사 집필 원칙 · 사례 가안",
+      "updated": "2026-12-18",
+      "summary": "대체 불가능한 개인이 있는 세계의 다양한 무력 조직, 전승과 교육의 역사적 탐구.",
+      "tags": [
+        "군사사",
+        "능력",
+        "조직",
+        "교육"
+      ],
+      "source": "",
+      "related": [
+        "three-gifts",
+        "first-crowns-era",
+        "archmage-maren",
+        "rival-gc-finale-fiction"
+      ],
+      "aliases": [],
       "review_state": "unassessed",
       "last_enriched_on": "2026-12-18"
     }

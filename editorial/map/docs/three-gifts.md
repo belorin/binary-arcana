@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `three-gifts` · 분류: 마법 · 공개 · 원고: [wiki/three-gifts.md](../../../wiki/three-gifts.md) · 4,638자 · 절 16개
+- id: `three-gifts` · 분류: 마법 · 공개 · 원고: [wiki/three-gifts.md](../../../wiki/three-gifts.md) · 4,833자 · 절 16개
 - 별칭: 능력 셋, 빈손, 첫불, 반달, 보름
 - 요약: 사이는 세계의 법칙, 능력은 사람마다 타고나는 것. 보통 셋, 낱말로 이름 붙지만 찾기 어렵고 같은 것이 거의 없으며 물려줄 수 없다. 빈손·첫불·반달·보름, 대신할 수 없는 사람들의 사회와 속담, 아직 아무도 모르는 섞어 쓰기.
 - 태그: 마법, 능력, 관념, 사이, 재능, 빈손, 첫불, 반달, 보름, 사회, 속담
 - 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: unassessed
-- 관련 문서: `magic-as-practice`, `conceptual-relations`, `exceptional-generations`, `kyeol-society-and-research`, `open-routes-era`, `demon-epoch-chronicle`, `first-crowns-era`
+- 관련 문서: `magic-as-practice`, `conceptual-relations`, `exceptional-generations`, `kyeol-society-and-research`, `open-routes-era`, `demon-epoch-chronicle`, `first-crowns-era`, `asymmetric-military-history`
 
 ## 절 목차
 
@@ -19,9 +19,9 @@
   - 부르는 말 · L27–36 · 262자 · `9c1a43dc` — (표)
 - 대가와 한계 · L38–41 · 138자 · `27272d2e` — 이 시대 사람들은 "누구나 최대 셋"이라고 믿는다.
 - 사회에서의 위치 · L43–48 · 325자 · `1fa4610d` — 능력이 있다는 것만은 누구나 알기 때문에, 재능 있는 사람을 불러 모으는 부름관 같은 일은 예로부터 있었다.
-- 능력이 다른 사람들의 사회 · L50–54 · 108자 · `beaa621b` — 2026-12-17 ORPG 채널에서 정한 설정이다.
+- 능력이 다른 사람들의 사회 · L50–54 · 146자 · `6e961e5e` — 2026-12-17 ORPG 채널에서 정한 설정이다.
   - 두 층 · L56–61 · 183자 · `41b3b2fc` — (표)
-  - 군대 · L63–68 · 227자 · `29fdfb33` — 정규군은 사이의 층에 있다.
+  - 군대 · L63–68 · 384자 · `3a3431ee` — 가르칠 수 있는 기예와 공동 생활의 규칙은 지속적인 조직을 가능하게 한다.
   - 숨김의 예절 · L70–75 · 158자 · `da964341` — 남의 능력을 묻는 것은 무례다.
   - 권력 · L77–81 · 123자 · `0536778a` — 능력은 물려줄 수 없으므로 능력으로 이어지는 귀족은 없다.
   - 철학 · L83–87 · 155자 · `c6e4f87b` — 이 세계의 불평등은 핏줄이 아니라 운에서 온다.

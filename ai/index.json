@@ -7,7 +7,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 137,
+  "document_count": 139,
   "documents": [
     {
       "id": "welcome",
@@ -68,8 +68,8 @@
       "summary": "T0에서 약 삼백 해 뒤, 닫힘의 세기를 지나 행성들이 나눔 사이의 정기 항로로 다시 이어진 항로력 212년의 세계를 쉬운 말로 정리한 안내. 지난 삼백 해와 남은 것, 행성, 배와 항로, 생활 도구, 세력, 사람 아닌 이웃, 마왕, 개척지. 사람을 노리는 존재와 시대·개체별 변이를 안내한다.",
       "review_state": "unassessed",
       "review_label": "임시 정본 · 쉬운 말 안내",
-      "last_updated_on": "2026-11-06",
-      "last_enriched_on": "2026-11-06",
+      "last_updated_on": "2026-12-18",
+      "last_enriched_on": "2026-12-18",
       "related_ids": [
         "welcome",
         "rulebook",
@@ -96,7 +96,8 @@
         "route-era-organizations",
         "gori-transport",
         "kyeol-society-and-research",
-        "route-era-places"
+        "route-era-places",
+        "closure-century-people"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/open-routes-era.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/open-routes-era.md",
@@ -232,8 +233,8 @@
       "summary": "플레이어의 바람보다 기존 인과·역량·타자의 행위가 우선하는 공정한 진행, 소턴과 대턴, 인식 장부와 세대 변화.",
       "review_state": "unassessed",
       "review_label": "초안",
-      "last_updated_on": "2026-11-03",
-      "last_enriched_on": "2026-11-03",
+      "last_updated_on": "2026-12-18",
+      "last_enriched_on": "2026-12-18",
       "related_ids": [
         "knowledge-horizons",
         "magic-as-practice",
@@ -250,7 +251,8 @@
         "rival-gc-retrospective",
         "multi-ai-roleplay",
         "scene-fiction-principles",
-        "demon-epoch-framework"
+        "demon-epoch-framework",
+        "three-gifts"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/causal-roleplay.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/causal-roleplay.md",
@@ -459,8 +461,8 @@
       "summary": "집단과 세대를 거치며 등장하는 드문 개인이 타자와 관계 속에서 지역·행성·세계관의 높은 역사적 층위에 영향을 미치는 방식.",
       "review_state": "unassessed",
       "review_label": "초안",
-      "last_updated_on": "2026-11-06",
-      "last_enriched_on": "2026-11-05",
+      "last_updated_on": "2026-12-18",
+      "last_enriched_on": "2026-12-18",
       "related_ids": [
         "causal-roleplay",
         "magic-as-practice",
@@ -469,7 +471,8 @@
         "archmage-maren",
         "conceptual-relations",
         "bright-hero",
-        "route-era-bright-turns"
+        "route-era-bright-turns",
+        "three-gifts"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/exceptional-generations.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/exceptional-generations.md",
@@ -527,14 +530,15 @@
       "summary": "불안정한 물턱에서 나엠을 구조하다 손목을 다친 아렌의 지역 마법, 인식 한계, 선택의 대가와 생존자 정보.",
       "review_state": "unassessed",
       "review_label": "사용 중",
-      "last_updated_on": "2026-11-03",
-      "last_enriched_on": "2026-11-03",
+      "last_updated_on": "2026-12-18",
+      "last_enriched_on": "2026-12-18",
       "related_ids": [
         "low-cape",
         "aren-session-01",
         "knowledge-horizons",
         "causal-roleplay",
-        "story-state"
+        "story-state",
+        "three-gifts"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/aren-sheet.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/aren-sheet.md",
@@ -564,8 +568,8 @@
       "summary": "T0 이전에 태어난 여성 대마법사 마렌(가칭). 속담의 소급 현실 개변, 무게의 거대한 물리적 위업, 구체적 존재의 사이, 시간과 맺은 후천적 관계, 어린 시절의 사고와 세계적 마찰을 다룬 인물 설정.",
       "review_state": "unassessed",
       "review_label": "초안 · 핵심 설정 확정, 사건·이름 가안",
-      "last_updated_on": "2026-11-06",
-      "last_enriched_on": "2026-11-05",
+      "last_updated_on": "2026-12-18",
+      "last_enriched_on": "2026-12-18",
       "related_ids": [
         "conceptual-relations",
         "magic-as-practice",
@@ -578,7 +582,9 @@
         "open-routes-era",
         "hosumun-eleven-days",
         "bright-maren",
-        "route-era-bright-turns"
+        "route-era-bright-turns",
+        "three-gifts",
+        "asymmetric-military-history"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/archmage-maren.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/archmage-maren.md",
@@ -1912,15 +1918,17 @@
       "summary": "늙은 지기가 죽은 뒤, 다른 땅으로 가는 문을 열 사람을 정하지 못한 호숫가 마을들의 마지막 물때. 호위 레완의 눈으로 두 자매의 고백과 회맹, 섬 아래에서 열린 한 사람 폭의 문, 그리고 건너편에서 그 숫자를 적는 비엘라를 그린 독립 장면 소설.",
       "review_state": "unassessed",
       "review_label": "판정 기반 독립 소설 · 연출 가안 포함",
-      "last_updated_on": "2026-11-03",
-      "last_enriched_on": null,
+      "last_updated_on": "2026-12-18",
+      "last_enriched_on": "2026-12-18",
       "related_ids": [
         "rival-gc-t09-world",
         "rival-gc-state",
         "scene-fiction-principles",
         "multi-ai-roleplay",
         "scenario-great-crossing",
-        "sky-positions"
+        "sky-positions",
+        "three-gifts",
+        "asymmetric-military-history"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/rival-gc-finale-fiction.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/rival-gc-finale-fiction.md",
@@ -2456,8 +2464,8 @@
       "summary": "길들이 줄어드는 가운데 새 길을 여는 이야기의 기본 시대. 세계 안에서 보이는 징후, 연대의 순서, 진행자용 진상과 검토 대기 제안.",
       "review_state": "unassessed",
       "review_label": "임시 정본 · 진행자용 진상 포함",
-      "last_updated_on": "2026-11-05",
-      "last_enriched_on": "2026-11-05",
+      "last_updated_on": "2026-12-18",
+      "last_enriched_on": "2026-12-18",
       "related_ids": [
         "start-here",
         "variable-rules-and-life",
@@ -2472,7 +2480,8 @@
         "demon-epoch-chronicle",
         "welcome",
         "open-routes-era",
-        "archmage-maren"
+        "archmage-maren",
+        "closure-century-people"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/reshaping.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/reshaping.md",
@@ -4623,12 +4632,66 @@
         "kyeol-society-and-research",
         "open-routes-era",
         "demon-epoch-chronicle",
-        "first-crowns-era"
+        "first-crowns-era",
+        "asymmetric-military-history"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/three-gifts.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/three-gifts.md",
       "page_url": "https://belorin.github.io/binary-arcana/notes/three-gifts/",
       "app_url": "https://belorin.github.io/binary-arcana/#three-gifts"
+    },
+    {
+      "id": "closure-century-people",
+      "title": "닫힘의 세기와 다시 열린 길 — 역사 단면",
+      "aliases": [],
+      "category": "사건",
+      "tags": [
+        "재편",
+        "닫힘의 세기",
+        "인물",
+        "역사"
+      ],
+      "summary": "닫힘의 세기와 초기 항로 시대 인간의 독립적 성취와 일상, 재접촉 역사 단면.",
+      "review_state": "unassessed",
+      "review_label": "역사 개고 가안",
+      "last_updated_on": "2026-12-18",
+      "last_enriched_on": "2026-12-18",
+      "related_ids": [
+        "reshaping",
+        "open-routes-era",
+        "three-gifts"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/closure-century-people.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/closure-century-people.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/closure-century-people/",
+      "app_url": "https://belorin.github.io/binary-arcana/#closure-century-people"
+    },
+    {
+      "id": "asymmetric-military-history",
+      "title": "서로 대신할 수 없는 사람들의 무력과 조직",
+      "aliases": [],
+      "category": "운영 원칙",
+      "tags": [
+        "군사사",
+        "능력",
+        "조직",
+        "교육"
+      ],
+      "summary": "대체 불가능한 개인이 있는 세계의 다양한 무력 조직, 전승과 교육의 역사적 탐구.",
+      "review_state": "unassessed",
+      "review_label": "역사 집필 원칙 · 사례 가안",
+      "last_updated_on": "2026-12-18",
+      "last_enriched_on": "2026-12-18",
+      "related_ids": [
+        "three-gifts",
+        "first-crowns-era",
+        "archmage-maren",
+        "rival-gc-finale-fiction"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/asymmetric-military-history.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/asymmetric-military-history.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/asymmetric-military-history/",
+      "app_url": "https://belorin.github.io/binary-arcana/#asymmetric-military-history"
     }
   ]
 }

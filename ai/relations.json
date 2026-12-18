@@ -11,7 +11,7 @@
     "challenges": "반론 제기",
     "supports": "논거 제공"
   },
-  "edge_count": 1018,
+  "edge_count": 1035,
   "edges": [
     {
       "from": "welcome",
@@ -250,6 +250,12 @@
     {
       "from": "open-routes-era",
       "to": "route-era-places",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "open-routes-era",
+      "to": "closure-century-people",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -514,6 +520,12 @@
     {
       "from": "causal-roleplay",
       "to": "demon-epoch-framework",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "causal-roleplay",
+      "to": "three-gifts",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -884,6 +896,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "exceptional-generations",
+      "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "low-cape",
       "to": "aren-sheet",
       "type": "related_to",
@@ -962,6 +980,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "aren-sheet",
+      "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "archmage-maren",
       "to": "conceptual-relations",
       "type": "related_to",
@@ -1030,6 +1054,18 @@
     {
       "from": "archmage-maren",
       "to": "route-era-bright-turns",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "archmage-maren",
+      "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "archmage-maren",
+      "to": "asymmetric-military-history",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -2738,6 +2774,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "rival-gc-finale-fiction",
+      "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "rival-gc-finale-fiction",
+      "to": "asymmetric-military-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "demon-epoch-fiction-pillars",
       "to": "demon-epoch-chronicle",
       "type": "related_to",
@@ -3418,6 +3466,12 @@
     {
       "from": "reshaping",
       "to": "archmage-maren",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "reshaping",
+      "to": "closure-century-people",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -5944,6 +5998,54 @@
     {
       "from": "three-gifts",
       "to": "first-crowns-era",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "three-gifts",
+      "to": "asymmetric-military-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "closure-century-people",
+      "to": "reshaping",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "closure-century-people",
+      "to": "open-routes-era",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "closure-century-people",
+      "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "asymmetric-military-history",
+      "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "asymmetric-military-history",
+      "to": "first-crowns-era",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "asymmetric-military-history",
+      "to": "archmage-maren",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "asymmetric-military-history",
+      "to": "rival-gc-finale-fiction",
       "type": "related_to",
       "basis": "manifest.related"
     },
