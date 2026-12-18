@@ -1,0 +1,76 @@
+{
+  "id": "ing-20261218-past-agency",
+  "processed_on": "2026-12-18",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "concept",
+      "title": "개인 능력의 비도구적 의미와 시대를 관통하는 존재",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "three-gifts",
+          "section": "개인의 삶과 역사"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "argument",
+      "title": "고대의 인간 행위와 성공 가능성 회복",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "demon-epoch-chronicle",
+          "section": "한 문장으로"
+        },
+        {
+          "doc_id": "demon-epoch-chronicle",
+          "section": "이 시대로 이야기하거나 놀 때"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "example",
+      "title": "기둥벌에서 이마의 힘을 통한 실제 행동과 전수",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "demon-epoch-fiction-pillars",
+          "section": "1. 가장자리"
+        },
+        {
+          "doc_id": "demon-epoch-fiction-pillars",
+          "section": "4. 값줄"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "concept",
+      "title": "문턱골 출발 설정에서 능력과 숙련 구분",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "first-crowns-era",
+          "section": "여러 관념과 서로 다른 행위자"
+        },
+        {
+          "doc_id": "first-crowns-people",
+          "section": "동료가 될 수도 있는 사람들"
+        }
+      ]
+    },
+    {
+      "id": "k05",
+      "kind": "question",
+      "title": "마렌과 T0 및 닫힘의 세기 역사 개고",
+      "status": "pending",
+      "targets": [],
+      "reason": "마렌의 후천적 시간 성취와 세 번째 재능의 분류가 미정이며 T0의 확정 판정과 이후 시대 기록을 대조해야 함"
+    }
+  ]
+}

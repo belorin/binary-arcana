@@ -191,7 +191,7 @@
 - **[약속의 결 — 이름의 매듭, 서면 계약, 회색 증인](wiki/promises-and-threads.md)** · 수정: 2026-11-07 · 상태: 확인 사례와 미정 구분
   - 일상의 약속과 배의 매듭, 서면 계약과 맹약소, 관념 맹약을 구별하는 사례 모음
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/promises-and-threads/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/promises-and-threads.md)
-- **[사람마다의 능력 셋 — 빈손·첫불·반달·보름](wiki/three-gifts.md)** · 별칭: 능력 셋, 빈손, 첫불, 반달, 보름 · 수정: 2026-12-17 · 상태: 정본 · 2026-12-17 ORPG에서 정함
+- **[사람마다의 능력 셋 — 빈손·첫불·반달·보름](wiki/three-gifts.md)** · 별칭: 능력 셋, 빈손, 첫불, 반달, 보름 · 수정: 2026-12-18 · 상태: 정본 · 2026-12-17 ORPG에서 정함
   - 사이는 세계의 법칙, 능력은 사람마다 타고나는 것. 보통 셋, 낱말로 이름 붙지만 찾기 어렵고 같은 것이 거의 없으며 물려줄 수 없다. 빈손·첫불·반달·보름, 대신할 수 없는 사람들의 사회와 속담, 아직 아무도 모르는 섞어 쓰기.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/three-gifts/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/three-gifts.md)
 
@@ -257,7 +257,7 @@
 - **[몽환의 마왕 — 거시 대턴 인물 시트](wiki/demon-epoch-dream.md)** · 별칭: 몽환의 마왕 · 수정: 2026-11-03 · 상태: 마왕 시트 초안 · 미채택
   - 몽환의 거시 대턴용 시트. 현시의 외형·정서와 권능, 일족의 자율 활동, 역사적 파급과 실제 한계를 제안한다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-epoch-dream/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-dream.md)
-- **[문턱골 사람들 — 여섯 자리와 서로 다른 의지](wiki/first-crowns-people.md)** · 수정: 2026-11-08 · 상태: 캠페인 인물 초안
+- **[문턱골 사람들 — 여섯 자리와 서로 다른 의지](wiki/first-crowns-people.md)** · 수정: 2026-12-18 · 상태: 캠페인 인물 초안
   - 여섯 포지션의 동료 후보와 통치자·마왕군·비인간 행위자의 재능, 욕망, 한계, 관계망.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/first-crowns-people/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/first-crowns-people.md)
 
@@ -275,7 +275,7 @@
 
 ## 사건
 
-- **[일곱 마왕의 시대 — 틈살이의 연대기](wiki/demon-epoch-chronicle.md)** · 별칭: 틈살이, 값줄, TA 연대기 · 수정: 2026-11-04 · 상태: 임시 정본
+- **[일곱 마왕의 시대 — 틈살이의 연대기](wiki/demon-epoch-chronicle.md)** · 별칭: 틈살이, 값줄, TA 연대기 · 수정: 2026-12-18 · 상태: 임시 정본
   - 일곱 마왕의 질서가 맞닿는 틈에서 사람이 타협하고 저항하며 살아남은 시대를 세대 순으로 적은 연대기. 틈살이가 부른 일곱 질서의 이름, 사람 아닌 이웃, 세 무리, 피로 산 규칙(값줄)과 그것이 후대에 남긴 관습, 진행자용 진상, 생존물 진행 안내.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-epoch-chronicle/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-chronicle.md)
 - **[일곱 마왕의 시대 — 대턴 시작 전 관측 단면 S00](wiki/demon-epoch-s00.md)** · 별칭: 마왕 시대 S00 · 수정: 2026-11-03 · 상태: S00 · 대턴 시작 전 초안
@@ -284,7 +284,7 @@
 - **[재편 — 길이 닫히고 다시 열리는 시대](wiki/reshaping.md)** · 별칭: 재편, 이야기의 시대, 길이 줄어드는 시대 · 수정: 2026-11-05 · 상태: 임시 정본 · 진행자용 진상 포함
   - 길들이 줄어드는 가운데 새 길을 여는 이야기의 기본 시대. 세계 안에서 보이는 징후, 연대의 순서, 진행자용 진상과 검토 대기 제안.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/reshaping/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/reshaping.md)
-- **[작은 관들의 시절 — 문턱골의 마왕과 용사](wiki/first-crowns-era.md)** · 수정: 2026-11-08 · 상태: 캠페인 역사 단면 초안
+- **[작은 관들의 시절 — 문턱골의 마왕과 용사](wiki/first-crowns-era.md)** · 수정: 2026-12-18 · 상태: 캠페인 역사 단면 초안
   - 틈살이 이후, 재편 이전에 놓는 소규모 왕국·마왕 호칭·영웅담의 지역적 역사. 여섯 포지션을 직업이 아닌 역할로 정리한다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/first-crowns-era/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/first-crowns-era.md)
 
@@ -311,7 +311,7 @@
 - **[한 사람의 폭 — 큰 건넘 마지막 물때의 장면 소설](wiki/rival-gc-finale-fiction.md)** · 별칭: 큰 건넘 결말 소설, 한 사람의 폭 · 수정: 2026-11-03 · 상태: 판정 기반 독립 소설 · 연출 가안 포함
   - 늙은 지기가 죽은 뒤, 다른 땅으로 가는 문을 열 사람을 정하지 못한 호숫가 마을들의 마지막 물때. 호위 레완의 눈으로 두 자매의 고백과 회맹, 섬 아래에서 열린 한 사람 폭의 문, 그리고 건너편에서 그 숫자를 적는 비엘라를 그린 독립 장면 소설.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/rival-gc-finale-fiction/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/rival-gc-finale-fiction.md)
-- **[기둥벌을 건너는 밤](wiki/demon-epoch-fiction-pillars.md)** · 별칭: 기둥벌, 이마와 고스 · 수정: 2026-11-04 · 상태: 장면 소설
+- **[기둥벌을 건너는 밤](wiki/demon-epoch-fiction-pillars.md)** · 별칭: 기둥벌, 이마와 고스 · 수정: 2026-12-18 · 상태: 장면 소설
   - 일곱 마왕의 시대, 말없는 이들의 무리가 말한 것이 지켜지는 들판 기둥벌을 건너다 둘을 잃고, 열일곱 살 이마가 처음으로 규칙을 매듭으로만 엮는 밤.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-epoch-fiction-pillars/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-fiction-pillars.md)
 - **[호수문의 한 물때 — 만두가 식는 동안](wiki/hosumun-eleven-days.md)** · 별칭: 호수문의 열하루, 만두가 식는 동안 · 수정: 2026-11-05 · 상태: 정본 · 항로력 212년 호수문 일상 사건

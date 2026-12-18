@@ -1945,13 +1945,14 @@
       "summary": "일곱 마왕의 시대, 말없는 이들의 무리가 말한 것이 지켜지는 들판 기둥벌을 건너다 둘을 잃고, 열일곱 살 이마가 처음으로 규칙을 매듭으로만 엮는 밤.",
       "review_state": "unassessed",
       "review_label": "장면 소설",
-      "last_updated_on": "2026-11-04",
-      "last_enriched_on": "2026-11-04",
+      "last_updated_on": "2026-12-18",
+      "last_enriched_on": "2026-12-18",
       "related_ids": [
         "demon-epoch-chronicle",
         "demon-epoch-oath",
         "magic-senses",
-        "scene-fiction-principles"
+        "scene-fiction-principles",
+        "three-gifts"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-fiction-pillars.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/demon-epoch-fiction-pillars.md",
@@ -2019,8 +2020,8 @@
       "summary": "일곱 마왕의 질서가 맞닿는 틈에서 사람이 타협하고 저항하며 살아남은 시대를 세대 순으로 적은 연대기. 틈살이가 부른 일곱 질서의 이름, 사람 아닌 이웃, 세 무리, 피로 산 규칙(값줄)과 그것이 후대에 남긴 관습, 진행자용 진상, 생존물 진행 안내.",
       "review_state": "unassessed",
       "review_label": "임시 정본",
-      "last_updated_on": "2026-11-04",
-      "last_enriched_on": "2026-11-04",
+      "last_updated_on": "2026-12-18",
+      "last_enriched_on": "2026-12-18",
       "related_ids": [
         "demon-epoch-fiction-pillars",
         "demon-epoch-framework",
@@ -2036,7 +2037,8 @@
         "demon-epoch-shedding",
         "demon-epoch-branching",
         "demon-epoch-hospitality",
-        "demon-epoch-dream"
+        "demon-epoch-dream",
+        "three-gifts"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-epoch-chronicle.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/demon-epoch-chronicle.md",
@@ -4192,8 +4194,8 @@
       "summary": "틈살이 이후, 재편 이전에 놓는 소규모 왕국·마왕 호칭·영웅담의 지역적 역사. 여섯 포지션을 직업이 아닌 역할로 정리한다.",
       "review_state": "unassessed",
       "review_label": "캠페인 역사 단면 초안",
-      "last_updated_on": "2026-11-08",
-      "last_enriched_on": null,
+      "last_updated_on": "2026-12-18",
+      "last_enriched_on": "2026-12-18",
       "related_ids": [
         "demon-epoch-chronicle",
         "seven-demon-lords",
@@ -4202,7 +4204,8 @@
         "first-crowns-people",
         "first-crowns-play",
         "first-crowns-missions",
-        "first-crowns-fronts"
+        "first-crowns-fronts",
+        "three-gifts"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/first-crowns-era.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/first-crowns-era.md",
@@ -4251,14 +4254,15 @@
       "summary": "여섯 포지션의 동료 후보와 통치자·마왕군·비인간 행위자의 재능, 욕망, 한계, 관계망.",
       "review_state": "unassessed",
       "review_label": "캠페인 인물 초안",
-      "last_updated_on": "2026-11-08",
-      "last_enriched_on": null,
+      "last_updated_on": "2026-12-18",
+      "last_enriched_on": "2026-12-18",
       "related_ids": [
         "first-crowns-region",
         "first-crowns-era",
         "first-crowns-play",
         "first-crowns-fronts",
-        "rival-character-principles"
+        "rival-character-principles",
+        "three-gifts"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/first-crowns-people.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/first-crowns-people.md",
@@ -4610,14 +4614,16 @@
       "summary": "사이는 세계의 법칙, 능력은 사람마다 타고나는 것. 보통 셋, 낱말로 이름 붙지만 찾기 어렵고 같은 것이 거의 없으며 물려줄 수 없다. 빈손·첫불·반달·보름, 대신할 수 없는 사람들의 사회와 속담, 아직 아무도 모르는 섞어 쓰기.",
       "review_state": "unassessed",
       "review_label": "정본 · 2026-12-17 ORPG에서 정함",
-      "last_updated_on": "2026-12-17",
-      "last_enriched_on": null,
+      "last_updated_on": "2026-12-18",
+      "last_enriched_on": "2026-12-18",
       "related_ids": [
         "magic-as-practice",
         "conceptual-relations",
         "exceptional-generations",
         "kyeol-society-and-research",
-        "open-routes-era"
+        "open-routes-era",
+        "demon-epoch-chronicle",
+        "first-crowns-era"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/three-gifts.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/three-gifts.md",

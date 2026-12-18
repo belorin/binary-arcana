@@ -11,7 +11,7 @@
     "challenges": "반론 제기",
     "supports": "논거 제공"
   },
-  "edge_count": 1012,
+  "edge_count": 1018,
   "edges": [
     {
       "from": "welcome",
@@ -2762,6 +2762,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "demon-epoch-fiction-pillars",
+      "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "demon-epoch-framework",
       "to": "seven-demon-lords",
       "type": "related_to",
@@ -2932,6 +2938,12 @@
     {
       "from": "demon-epoch-chronicle",
       "to": "demon-epoch-dream",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "demon-epoch-chronicle",
+      "to": "three-gifts",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -5546,6 +5558,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "first-crowns-era",
+      "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "first-crowns-region",
       "to": "first-crowns-era",
       "type": "related_to",
@@ -5602,6 +5620,12 @@
     {
       "from": "first-crowns-people",
       "to": "rival-character-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "first-crowns-people",
+      "to": "three-gifts",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -5908,6 +5932,18 @@
     {
       "from": "three-gifts",
       "to": "open-routes-era",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "three-gifts",
+      "to": "demon-epoch-chronicle",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "three-gifts",
+      "to": "first-crowns-era",
       "type": "related_to",
       "basis": "manifest.related"
     },

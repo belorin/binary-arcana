@@ -2,11 +2,11 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `first-crowns-era` · 분류: 사건 · 공개 · 원고: [wiki/first-crowns-era.md](../../../wiki/first-crowns-era.md) · 3,102자 · 절 6개
+- id: `first-crowns-era` · 분류: 사건 · 공개 · 원고: [wiki/first-crowns-era.md](../../../wiki/first-crowns-era.md) · 3,223자 · 절 6개
 - 요약: 틈살이 이후, 재편 이전에 놓는 소규모 왕국·마왕 호칭·영웅담의 지역적 역사. 여섯 포지션을 직업이 아닌 역할로 정리한다.
 - 태그: 작은 왕관, 마왕, 용사, 시대
-- 수정일: 2026-11-08 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `demon-epoch-chronicle`, `seven-demon-lords`, `reshaping`, `first-crowns-region`, `first-crowns-people`, `first-crowns-play`, `first-crowns-missions`, `first-crowns-fronts`
+- 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: unassessed
+- 관련 문서: `demon-epoch-chronicle`, `seven-demon-lords`, `reshaping`, `first-crowns-region`, `first-crowns-people`, `first-crowns-play`, `first-crowns-missions`, `first-crowns-fronts`, `three-gifts`
 
 ## 절 목차
 
@@ -15,7 +15,7 @@
 - (도입부) · L2–3 · 151자 · `de030afb` — 새 캠페인의 조건부 역사 단면 · 설정 초안.
 - 시대와 역사적 위치 · L5–9 · 440자 · `adfeda6c` — 틈살이의 연대기에서 사람들이 굳은 틈에 집을 짓기 시작한 뒤 오랜 시간이 흘렀다.
 - 마왕이라는 호칭은 누구의 말인가 · L11–17 · 586자 · `1a52b5e4` — 일곱 마왕과 그 일족의 일곱 호칭은 저자의 분류다.
-- 여러 관념과 서로 다른 행위자 · L19–23 · 416자 · `6e4a552f` — 개인은 돌, 강, 동료, 집, 무게, 기다림, 되돌아옴 등과 다양한 깊이의 사이를 맺는다(개인의 재능과 관계적 마법).
+- 여러 관념과 서로 다른 행위자 · L19–23 · 537자 · `836f918d` — 개인은 돌, 강, 동료, 집 등 구체적인 존재와 다양한 깊이의 사이를 맺는다.
 - 여섯 포지션 — 전투 학파가 아닌 일의 자리 · L25–36 · 596자 · `adaa1bd6` — (표)
 - 캠페인의 범위와 진행의 약속 · L38–42 · 519자 · `78eea694` — 이 판은 소엘의 첫 의뢰와 고리밑 숨길처럼 한 플레이어 인물이 결정을 내리고, 동료들은 자기 이유로 움직이며, 작은 의뢰가 큰 관계망에 파문을 남기는 방식이다.
 - 모순과 미정 · L44–48 · 237자 · `5820fbec` — 정확한 세대, T0까지의 간격, 이 지역의 후대 지리와 이름은 미정이다.
@@ -30,3 +30,5 @@
   - 여섯 서사 포지션과 관념 마법의 비학파성 · `ing-20261108-first-crowns-campaign`
 - **캠페인의 범위와 진행의 약속**
   - 소엘 세션 방식으로 진행하는 인물 중심 용사물 · `ing-20261108-first-crowns-campaign`
+- **여러 관념과 서로 다른 행위자**
+  - 문턱골 출발 설정에서 능력과 숙련 구분 · `ing-20261218-past-agency`
