@@ -473,6 +473,9 @@
 - **[두등 공동역 분쟁 — 일곱째 날 오전 6시부터 여덟째 날 새벽 6시](wiki/double-ridge-s14.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +9720분 · 정본 미채택
   - 일곱째 날 두 벌 장부 이 철 채택, 평의회가 하렌의 단독 동원을 견책하는 편지, 바깥 인물 명부 잠금.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s14/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s14.md)
+- **[두등 공동역 분쟁 — 여덟째 날 오전 6시부터 아홉째 날 새벽 6시](wiki/double-ridge-s15.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +11160분 · 정본 미채택
+  - 여덟째 날 마을이 다툼 없는 새역 몫을 내 첫날 일당 대부분 지급, 공구 대여는 계속 막힘.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s15/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s15.md)
 
 ## 대국 기록
 

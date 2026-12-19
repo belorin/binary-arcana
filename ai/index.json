@@ -7,7 +7,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 161,
+  "document_count": 162,
   "documents": [
     {
       "id": "welcome",
@@ -4842,7 +4842,8 @@
         "double-ridge-s11",
         "double-ridge-s12",
         "double-ridge-s13",
-        "double-ridge-s14"
+        "double-ridge-s14",
+        "double-ridge-s15"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s00.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s00.md",
@@ -4999,7 +5000,8 @@
         "double-ridge-s11",
         "double-ridge-s12",
         "double-ridge-s13",
-        "double-ridge-s14"
+        "double-ridge-s14",
+        "double-ridge-s15"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-engine.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-engine.md",
@@ -5116,7 +5118,8 @@
         "double-ridge-s11",
         "double-ridge-s12",
         "double-ridge-s13",
-        "double-ridge-s14"
+        "double-ridge-s14",
+        "double-ridge-s15"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-resume.md",
@@ -5365,12 +5368,40 @@
         "double-ridge-s00",
         "double-ridge-s13",
         "double-ridge-engine",
-        "double-ridge-resume"
+        "double-ridge-resume",
+        "double-ridge-s15"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s14.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s14.md",
       "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-s14/",
       "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-s14"
+    },
+    {
+      "id": "double-ridge-s15",
+      "title": "두등 공동역 분쟁 — 여덟째 날 오전 6시부터 아홉째 날 새벽 6시",
+      "aliases": [],
+      "category": "롤플레잉",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "정치",
+        "생활"
+      ],
+      "summary": "여덟째 날 마을이 다툼 없는 새역 몫을 내 첫날 일당 대부분 지급, 공구 대여는 계속 막힘.",
+      "review_state": "unassessed",
+      "review_label": "진행 중 · 정오 +11160분 · 정본 미채택",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
+      "related_ids": [
+        "double-ridge-s00",
+        "double-ridge-s14",
+        "double-ridge-engine",
+        "double-ridge-resume"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s15.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s15.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-s15/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-s15"
     }
   ]
 }
