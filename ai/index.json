@@ -7,7 +7,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 169,
+  "document_count": 171,
   "documents": [
     {
       "id": "welcome",
@@ -4820,7 +4820,7 @@
       "summary": "흰턱 전쟁 12년 뒤 두등 공동역 분쟁 후보. 60명 전원의 능력 잠금, 조직·개인 목적과 진행 전제.",
       "review_state": "unassessed",
       "review_label": "제2회 역사 시뮬레이션 · 개전 전 S00 가안",
-      "last_updated_on": "2026-12-19",
+      "last_updated_on": "2026-12-20",
       "last_enriched_on": "2026-12-19",
       "related_ids": [
         "white-ledge-war",
@@ -4850,7 +4850,9 @@
         "double-ridge-recast-02",
         "double-ridge-parallel-engine",
         "double-ridge-recast-03",
-        "double-ridge-parallel-a03"
+        "double-ridge-parallel-a03",
+        "double-ridge-recast-04",
+        "double-ridge-parallel-a04"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s00.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s00.md",
@@ -5111,9 +5113,9 @@
       ],
       "summary": "다른 세션에서 재개할 최신 실행 함수와 60인 상태.",
       "review_state": "unassessed",
-      "review_label": "진행자용 · 활성 A03",
-      "last_updated_on": "2026-12-19",
-      "last_enriched_on": "2026-12-19",
+      "review_label": "진행자용 · 활성 A04",
+      "last_updated_on": "2026-12-20",
+      "last_enriched_on": "2026-12-20",
       "related_ids": [
         "double-ridge-s05",
         "double-ridge-engine",
@@ -5134,7 +5136,9 @@
         "double-ridge-recast-02",
         "double-ridge-parallel-engine",
         "double-ridge-recast-03",
-        "double-ridge-parallel-a03"
+        "double-ridge-parallel-a03",
+        "double-ridge-recast-04",
+        "double-ridge-parallel-a04"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-resume.md",
@@ -5609,6 +5613,56 @@
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-parallel-a03.md",
       "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a03/",
       "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-parallel-a03"
+    },
+    {
+      "id": "double-ridge-recast-04",
+      "title": "두등 공동역 — 열셋째 날부터 열일곱째 날 새벽 A04",
+      "aliases": [],
+      "category": "롤플레잉",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "summary": "열셋째 날부터 열일곱째 날까지 운반·하역·고용 소개의 진행.",
+      "review_state": "unassessed",
+      "review_label": "활성 A04 · 정본 미채택",
+      "last_updated_on": "2026-12-20",
+      "last_enriched_on": "2026-12-20",
+      "related_ids": [
+        "double-ridge-recast-03",
+        "double-ridge-parallel-a04",
+        "double-ridge-resume"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-04.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-recast-04.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-recast-04/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-recast-04"
+    },
+    {
+      "id": "double-ridge-parallel-a04",
+      "title": "두등 공동역 — A04 실행 장부",
+      "aliases": [],
+      "category": "롤플레잉",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "summary": "A04 실행 함수와 입력·결과.",
+      "review_state": "unassessed",
+      "review_label": "활성 A04 · 정본 미채택",
+      "last_updated_on": "2026-12-20",
+      "last_enriched_on": "2026-12-20",
+      "related_ids": [
+        "double-ridge-recast-04",
+        "double-ridge-parallel-a03",
+        "double-ridge-resume"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-a04.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-parallel-a04.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a04/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-parallel-a04"
     }
   ]
 }

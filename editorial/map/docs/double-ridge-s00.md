@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-s00` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-s00.md](../../../wiki/double-ridge-s00.md) · 4,356자 · 절 22개
+- id: `double-ridge-s00` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-s00.md](../../../wiki/double-ridge-s00.md) · 4,486자 · 절 23개
 - 별칭: 두등 공동역 분쟁
 - 요약: 흰턱 전쟁 12년 뒤 두등 공동역 분쟁 후보. 60명 전원의 능력 잠금, 조직·개인 목적과 진행 전제.
 - 태그: 건너별, 시뮬레이션, 전쟁, 능력
-- 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `white-ledge-war`, `double-ridge-roster`, `ability-functions-and-meta`, `causal-roleplay`, `double-ridge-s01`, `double-ridge-s02`, `double-ridge-engine`, `double-ridge-s03`, `double-ridge-s04`, `double-ridge-s05`, `double-ridge-resume`, `double-ridge-s06`, `double-ridge-s07`, `double-ridge-s08`, `double-ridge-s09`, `double-ridge-s10`, `double-ridge-s11`, `double-ridge-s12`, `double-ridge-s13`, `double-ridge-s14`, `double-ridge-s15`, `double-ridge-s16`, `double-ridge-review-01`, `double-ridge-recast-01`, `double-ridge-recast-02`, `double-ridge-parallel-engine`, `double-ridge-recast-03`, `double-ridge-parallel-a03`
+- 수정일: 2026-12-20 · 실제 증보일: 2026-12-19 · 검토: unassessed
+- 관련 문서: `white-ledge-war`, `double-ridge-roster`, `ability-functions-and-meta`, `causal-roleplay`, `double-ridge-s01`, `double-ridge-s02`, `double-ridge-engine`, `double-ridge-s03`, `double-ridge-s04`, `double-ridge-s05`, `double-ridge-resume`, `double-ridge-s06`, `double-ridge-s07`, `double-ridge-s08`, `double-ridge-s09`, `double-ridge-s10`, `double-ridge-s11`, `double-ridge-s12`, `double-ridge-s13`, `double-ridge-s14`, `double-ridge-s15`, `double-ridge-s16`, `double-ridge-review-01`, `double-ridge-recast-01`, `double-ridge-recast-02`, `double-ridge-parallel-engine`, `double-ridge-recast-03`, `double-ridge-parallel-a03`, `double-ridge-recast-04`, `double-ridge-parallel-a04`
 
 ## 절 목차
 
@@ -36,6 +36,7 @@
 - 열째 날 운영 검토 · L90–92 · 146자 · `857cf9e9` — 검토 및 개작에서 S10~S16의 실행 재현성과 실제 장면을 확인했다.
 - 활성 재실험 A02 — 셋째 날부터 · L94–96 · 223자 · `71958c5b` — 셋째 날 시작 상태에서 A01과 A02를 재실행했다.
 - 활성 A03 — 열셋째 날 오전 6시 · L98–100 · 105자 · `c7bb6ec1` — A03 기록으로 +16920분까지 이어 진행했다.
+- 활성 A04 — 열일곱째 날 오전 6시 · L102–104 · 102자 · `446a9cb3` — A04 기록으로 +22680분까지 진행했다.
 
 ## 장부에 기록된 반영 지식
 

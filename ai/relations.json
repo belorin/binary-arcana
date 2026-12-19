@@ -11,7 +11,7 @@
     "challenges": "반론 제기",
     "supports": "논거 제공"
   },
-  "edge_count": 1252,
+  "edge_count": 1262,
   "edges": [
     {
       "from": "welcome",
@@ -6446,6 +6446,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-s00",
+      "to": "double-ridge-recast-04",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s00",
+      "to": "double-ridge-parallel-a04",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-roster",
       "to": "double-ridge-s00",
       "type": "related_to",
@@ -6854,6 +6866,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-resume",
+      "to": "double-ridge-recast-04",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-resume",
+      "to": "double-ridge-parallel-a04",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-s06",
       "to": "double-ridge-s00",
       "type": "related_to",
@@ -7347,6 +7371,42 @@
     },
     {
       "from": "double-ridge-parallel-a03",
+      "to": "double-ridge-resume",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-recast-04",
+      "to": "double-ridge-recast-03",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-recast-04",
+      "to": "double-ridge-parallel-a04",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-recast-04",
+      "to": "double-ridge-resume",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-parallel-a04",
+      "to": "double-ridge-recast-04",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-parallel-a04",
+      "to": "double-ridge-parallel-a03",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-parallel-a04",
       "to": "double-ridge-resume",
       "type": "related_to",
       "basis": "manifest.related"

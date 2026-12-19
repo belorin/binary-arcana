@@ -419,7 +419,7 @@
 - **[문턱골 캠페인의 움직이는 세력과 진상](wiki/first-crowns-fronts.md)** · 수정: 2026-11-08 · 상태: 진행자 전용 · S0
   - 마왕 에른과 지역 행위자들의 숨은 사실, 시계, 독립 목적, 첫 장면과 정보 접근 경로.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/first-crowns-fronts/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/first-crowns-fronts.md)
-- **[두등 공동역 분쟁 — 개전 전 잠금 S00](wiki/double-ridge-s00.md)** · 별칭: 두등 공동역 분쟁 · 수정: 2026-12-19 · 상태: 제2회 역사 시뮬레이션 · 개전 전 S00 가안
+- **[두등 공동역 분쟁 — 개전 전 잠금 S00](wiki/double-ridge-s00.md)** · 별칭: 두등 공동역 분쟁 · 수정: 2026-12-20 · 상태: 제2회 역사 시뮬레이션 · 개전 전 S00 가안
   - 흰턱 전쟁 12년 뒤 두등 공동역 분쟁 후보. 60명 전원의 능력 잠금, 조직·개인 목적과 진행 전제.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s00/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s00.md)
 - **[두등 공동역 분쟁 — 60인의 능력 장부](wiki/double-ridge-roster.md)** · 별칭: 두등 60인 명부 · 수정: 2026-12-19 · 상태: 진행자용 · S00 능력 잠금
@@ -443,7 +443,7 @@
 - **[두등 공동역 분쟁 — 오후 2시 20분부터 3시 40분](wiki/double-ridge-s05.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +220분 · 정본 미채택
   - 확인서 명의, 창고 권한, 수선 자재와 외곽 생활권 도착.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s05/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s05.md)
-- **[두등 공동역 분쟁 — 최신 재개 장부](wiki/double-ridge-resume.md)** · 수정: 2026-12-19 · 상태: 진행자용 · 활성 A03
+- **[두등 공동역 분쟁 — 최신 재개 장부](wiki/double-ridge-resume.md)** · 수정: 2026-12-20 · 상태: 진행자용 · 활성 A04
   - 다른 세션에서 재개할 최신 실행 함수와 60인 상태.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-resume/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md)
 - **[두등 공동역 분쟁 — 오후 3시 40분부터 5시 40분](wiki/double-ridge-s06.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +340분 · 정본 미채택
@@ -497,6 +497,12 @@
 - **[두등 공동역 — A03 실행 장부](wiki/double-ridge-parallel-a03.md)** · 수정: 2026-12-19 · 상태: 활성 A03 · 정본 미채택
   - A03 실행 함수, 입력과 결과, 난수 상태.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a03/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-a03.md)
+- **[두등 공동역 — 열셋째 날부터 열일곱째 날 새벽 A04](wiki/double-ridge-recast-04.md)** · 수정: 2026-12-20 · 상태: 활성 A04 · 정본 미채택
+  - 열셋째 날부터 열일곱째 날까지 운반·하역·고용 소개의 진행.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-04/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-04.md)
+- **[두등 공동역 — A04 실행 장부](wiki/double-ridge-parallel-a04.md)** · 수정: 2026-12-20 · 상태: 활성 A04 · 정본 미채택
+  - A04 실행 함수와 입력·결과.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a04/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-a04.md)
 
 ## 대국 기록
 

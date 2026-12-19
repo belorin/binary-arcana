@@ -98,3 +98,7 @@ S00의 상태에는 개개인의 작용과 발견 상태, 처음 공유된 정�
 ## 활성 A03 — 열셋째 날 오전 6시
 
 [A03 기록](./double-ridge-recast-03.md)으로 +16920분까지 이어 진행했다. [최신 재개 장부](./double-ridge-resume.md)를 기준으로 한다.
+
+## 활성 A04 — 열일곱째 날 오전 6시
+
+[A04 기록](./double-ridge-recast-04.md)으로 +22680분까지 진행했다. [최신 재개 장부](./double-ridge-resume.md)를 기준으로 한다.

@@ -4792,7 +4792,7 @@
       "title": "두등 공동역 분쟁 — 개전 전 잠금 S00",
       "category": "롤플레잉",
       "status": "제2회 역사 시뮬레이션 · 개전 전 S00 가안",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "summary": "흰턱 전쟁 12년 뒤 두등 공동역 분쟁 후보. 60명 전원의 능력 잠금, 조직·개인 목적과 진행 전제.",
       "tags": [
         "건너별",
@@ -4829,7 +4829,9 @@
         "double-ridge-recast-02",
         "double-ridge-parallel-engine",
         "double-ridge-recast-03",
-        "double-ridge-parallel-a03"
+        "double-ridge-parallel-a03",
+        "double-ridge-recast-04",
+        "double-ridge-parallel-a04"
       ],
       "aliases": [
         "두등 공동역 분쟁"
@@ -5086,8 +5088,8 @@
       "id": "double-ridge-resume",
       "title": "두등 공동역 분쟁 — 최신 재개 장부",
       "category": "롤플레잉",
-      "status": "진행자용 · 활성 A03",
-      "updated": "2026-12-19",
+      "status": "진행자용 · 활성 A04",
+      "updated": "2026-12-20",
       "summary": "다른 세션에서 재개할 최신 실행 함수와 60인 상태.",
       "tags": [
         "두등",
@@ -5115,11 +5117,13 @@
         "double-ridge-recast-02",
         "double-ridge-parallel-engine",
         "double-ridge-recast-03",
-        "double-ridge-parallel-a03"
+        "double-ridge-parallel-a03",
+        "double-ridge-recast-04",
+        "double-ridge-parallel-a04"
       ],
       "aliases": [],
       "review_state": "unassessed",
-      "last_enriched_on": "2026-12-19"
+      "last_enriched_on": "2026-12-20"
     },
     {
       "path": "wiki/double-ridge-s06.md",
@@ -5589,6 +5593,56 @@
       "aliases": [],
       "review_state": "unassessed",
       "last_enriched_on": "2026-12-19"
+    },
+    {
+      "path": "wiki/double-ridge-recast-04.md",
+      "publish": true,
+      "order": 158,
+      "id": "double-ridge-recast-04",
+      "title": "두등 공동역 — 열셋째 날부터 열일곱째 날 새벽 A04",
+      "category": "롤플레잉",
+      "status": "활성 A04 · 정본 미채택",
+      "updated": "2026-12-20",
+      "summary": "열셋째 날부터 열일곱째 날까지 운반·하역·고용 소개의 진행.",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "source": "",
+      "related": [
+        "double-ridge-recast-03",
+        "double-ridge-parallel-a04",
+        "double-ridge-resume"
+      ],
+      "aliases": [],
+      "review_state": "unassessed",
+      "last_enriched_on": "2026-12-20"
+    },
+    {
+      "path": "wiki/double-ridge-parallel-a04.md",
+      "publish": true,
+      "order": 159,
+      "id": "double-ridge-parallel-a04",
+      "title": "두등 공동역 — A04 실행 장부",
+      "category": "롤플레잉",
+      "status": "활성 A04 · 정본 미채택",
+      "updated": "2026-12-20",
+      "summary": "A04 실행 함수와 입력·결과.",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "source": "",
+      "related": [
+        "double-ridge-recast-04",
+        "double-ridge-parallel-a03",
+        "double-ridge-resume"
+      ],
+      "aliases": [],
+      "review_state": "unassessed",
+      "last_enriched_on": "2026-12-20"
     }
   ]
 }
