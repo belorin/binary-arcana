@@ -1,0 +1,56 @@
+{
+  "id": "ing-20261219-double-ridge-s01",
+  "processed_on": "2026-12-19",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "concept",
+      "title": "공간과 인물 상태를 먼저 잠그고 시간·상호작용을 누적하는 진행",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-s01",
+          "section": "시간과 공간의 운영"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "fact",
+      "title": "두등 60인 전원 배치와 첫 여섯 분의 상태",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-s01",
+          "section": "전원 위치 장부"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "example",
+      "title": "미발견 능력의 우발적 발현과 재현의 구별",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-s01",
+          "section": "S01 — 정오 +2분"
+        },
+        {
+          "doc_id": "double-ridge-s01",
+          "section": "S02 — 정오 +4분"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "question",
+      "title": "두등 분쟁의 최종 결과와 정사 채택",
+      "status": "pending",
+      "targets": [],
+      "reason": "6분 시뮬레이션 진행 중이며 최종 결과와 채택 미정"
+    }
+  ]
+}

@@ -425,6 +425,9 @@
 - **[두등 공동역 분쟁 — 60인의 능력 장부](wiki/double-ridge-roster.md)** · 별칭: 두등 60인 명부 · 수정: 2026-12-19 · 상태: 진행자용 · S00 능력 잠금
   - 참가자 60명, 고유 능력 180개, 개인 목적과 발견·공유 상태, 기능 태그가 포함된 출발 장부.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-roster/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-roster.md)
+- **[두등 공동역 분쟁 — S01, 정오부터 여섯 분](wiki/double-ridge-s01.md)** · 별칭: 두등 첫 여섯 분 · 수정: 2026-12-19 · 상태: 진행 중 · S01~S03 · 정본 미채택
+  - 두등 공동역 60인 공간 배치와 정오부터 6분간의 상호작용, 이동·정보·우발 발현 기록.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s01/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s01.md)
 
 ## 대국 기록
 

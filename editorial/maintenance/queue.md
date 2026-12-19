@@ -4,9 +4,9 @@
 
 마지막 정비: **M003** (2026-11-06) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 145개 · 변경 문서 107 · 고립 0 · 한쪽 연결 417 · 보류 15 · 열린 교차 제안 0
+원고 146개 · 변경 문서 108 · 고립 0 · 한쪽 연결 420 · 보류 16 · 열린 교차 제안 0
 
-## 1. 지난 정비 이후 변경된 문서 (107)
+## 1. 지난 정비 이후 변경된 문서 (108)
 
 manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
@@ -14,7 +14,7 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - **소설** (18): `rival-gc-finale-fiction`, `demon-epoch-fiction-pillars`, `mulsae-archivist`, `mulsae-archivist-01`, `mulsae-archivist-02`, `mulsae-archivist-03`, `mulsae-archivist-04`, `mulsae-archivist-05`, `mulsae-archivist-06`, `mulsae-archivist-07`, `mulsae-archivist-08`, `mulsae-archivist-09`, `mulsae-archivist-10`, `mulsae-archivist-11`, `mulsae-archivist-12`, `mulsae-archivist-13`, `mulsae-archivist-14`, `mulsae-archivist-15`
 - **인물** (13): `demon-epoch-harmony`, `demon-epoch-oath`, `demon-epoch-resonance`, `demon-epoch-shedding`, `demon-epoch-branching`, `demon-epoch-hospitality`, `demon-epoch-dream`, `archmage-maren`, `lian`, `doha`, `kai`, `baram-end-people`, `first-crowns-people`
 - **탐사대** (11): `mission-lost-freighter`, `route-era-life`, `soel-sheet`, `mission-salt-plain`, `soel-session-03`, `mulsae-crew`, `soel-session-04`, `soel-session-05`, `sion-session-01`, `sion-sheet`, `soel-session-06`
-- **롤플레잉** (9): `aren-sheet`, `scenario-great-crossing`, `demon-epoch-framework`, `route-era-compound-scenarios`, `first-crowns-play`, `first-crowns-missions`, `first-crowns-fronts`, `double-ridge-s00`, `double-ridge-roster`
+- **롤플레잉** (10): `aren-sheet`, `scenario-great-crossing`, `demon-epoch-framework`, `route-era-compound-scenarios`, `first-crowns-play`, `first-crowns-missions`, `first-crowns-fronts`, `double-ridge-s00`, `double-ridge-roster`, `double-ridge-s01`
 - **사건** (7): `demon-epoch-chronicle`, `demon-epoch-s00`, `reshaping`, `first-crowns-era`, `closure-century-people`, `demon-lords-other-histories`, `white-ledge-war`
 - **마법** (6): `magic-as-practice`, `magic-senses`, `conceptual-relations`, `promises-and-threads`, `three-gifts`, `ability-functions-and-meta`
 - **사물·개념** (4): `hostile-beings`, `regional-life`, `records-and-mediums`, `nonhuman-histories`
@@ -30,7 +30,7 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 다른 문서의 관련 문서·본문 링크·확인된 관계 어디에도 등장하지 않는다. 직접 관련 문서가 있는지 본문을 읽고 확인한다.
 
 
-## 3. 한쪽에서만 건 관련 문서 (417)
+## 3. 한쪽에서만 건 관련 문서 (420)
 
 `A → B`는 A의 관련 문서에 B가 있으나 B에는 A가 없다는 뜻이다. 반대 방향도 직접 관련일 때만 맞춘다.
 
@@ -451,6 +451,9 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - `demon-lords-other-histories` → `archmage-maren`
 - `white-ledge-war` → `three-gifts`
 - `double-ridge-s00` → `causal-roleplay`
+- `double-ridge-s01` → `double-ridge-roster`
+- `double-ridge-s01` → `ability-functions-and-meta`
+- `double-ridge-s01` → `causal-roleplay`
 
 ## 4. 관련 문서가 없는 문서 (0)
 
@@ -475,7 +478,7 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - `demon-epoch-oath` ↔ `demon-epoch-shedding` · 0.94
 - `demon-epoch-resonance` ↔ `demon-epoch-branching` · 0.94
 
-## 6. 보류 항목 (15)
+## 6. 보류 항목 (16)
 
 - 오래된 사물이 새 자리를 먼저 알아봄 · `ing-20261104-reshaping` — Claude의 제안. 사용자 승인 전 정본 제외
 - 타는 건넘·고리의 그늘 전승 해석 · `ing-20261104-reshaping` — Claude의 제안. 사용자 승인 전 정본 제외
@@ -492,6 +495,7 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - 비인간의 능력 원리 · `ing-20261218-other-histories` — 인간 설정을 확대할 근거가 없어 미정
 - 미발견 능력을 알아보는 메타 능력의 정본 채택 여부 · `ing-20261219-white-ledge-double-ridge` — 실험에만 가정했으며 기존 자기 발견 원칙과의 관계를 검토할 필요가 있음
 - 두등 분쟁의 실제 전개와 역사 채택 · `ing-20261219-white-ledge-double-ridge` — S00의 인물 장부까지 잠갔고 행동과 판정은 미진행
+- 두등 분쟁의 최종 결과와 정사 채택 · `ing-20261219-double-ridge-s01` — 6분 시뮬레이션 진행 중이며 최종 결과와 채택 미정
 
 ## 7. 열린 교차 편집 제안 (0)
 
@@ -507,5 +511,5 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 
 ## 9. 분류 참고
 
-분류 17개: 시대의 흐름 27, 소설 20, 탐사대 16, 롤플레잉 13, 인물 13, 대국 기록 10, 운영 원칙 7, 사건 7, 마법 6, 사물·개념 6, 세력 4, 시작하기 3, 개요 3, 장소 3, 천체 3, 안내 2, 마법 공예·항행 2
+분류 17개: 시대의 흐름 27, 소설 20, 탐사대 16, 롤플레잉 14, 인물 13, 대국 기록 10, 운영 원칙 7, 사건 7, 마법 6, 사물·개념 6, 세력 4, 시작하기 3, 개요 3, 장소 3, 천체 3, 안내 2, 마법 공예·항행 2
 문서가 하나뿐인 분류 0개. 분류 체계 변경은 제안만 한다.
