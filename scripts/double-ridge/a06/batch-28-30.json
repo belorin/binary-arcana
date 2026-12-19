@@ -1,0 +1,2469 @@
+{
+  "startMinute": 38520,
+  "startRef": "85a9ce48694a89c0943cae283b59f60b4dda51c7",
+  "engineRef": "351d56c6ce38ad18f3e6f06a603bca376b0a2164",
+  "days": [
+    {
+      "day": 28,
+      "decisions": [
+        {
+          "id": "focus-27-S23",
+          "actors": [
+            "S23",
+            "S06"
+          ],
+          "zone": "D",
+          "label": "외지인이 먼저 물어볼 수 있는 것",
+          "reason": "에누는 새 역에서 외지인도 계약하기를 바란다. 모엔은 거래 허가가 자유롭기를 바란다. 개인의 배분 기록과는 다른 일이다.",
+          "evidence": "고정 명부의 목적과 현재 D 생활 동선. 새 권리나 현존 서류는 전제하지 않는다.",
+          "chances": {
+            "S23": 0.78,
+            "S06": 0.62
+          },
+          "effect": {
+            "type": "conversation"
+          },
+          "accepted": "에누가 거래할 상대를 아직 모르는 외지인이 모엔에게 조건부터 물어봐도 되는지 묻는다. 모엔은 자기 거래라면 값을 묻는 것과 계약은 별개라고 답한다. 에누는 모엔의 답만 확인했다.",
+          "declined": "둘 중 적어도 한 사람은 이번에는 거래 조건을 이야기하지 않기로 한다."
+        },
+        {
+          "id": "focus-27-S13",
+          "actors": [
+            "S13"
+          ],
+          "zone": "U",
+          "label": "다음 돌판 전에",
+          "reason": "나루엔은 누구보다 먼저 일을 끝내고 싶지만, 다음 작업 전에 발을 뗐다가 다시 고정할 자리를 살펴볼 수 있다.",
+          "evidence": "고정 명부의 돌판 운반 생업과 이미 발견한 고정된 발. 공용 마당 U에서 실제 빈 시간이 날 때 자기 몸의 자세만 점검한다. 재료·바닥 상태·새 일감·능력 발견을 가정하지 않는다.",
+          "chances": {
+            "S13": 0.72
+          },
+          "effect": {
+            "type": "observe"
+          },
+          "accepted": "나루엔은 짐 없이 두 발을 고정했다가 풀면서 자세를 한 번 확인한다. 짐을 옮기거나 바닥의 안전을 확인한 것은 아니다.",
+          "declined": "나루엔은 연습 대신 남은 시간을 다음 일감을 찾는 데 쓰기로 한다."
+        }
+      ],
+      "brief": {
+        "minute": 39960,
+        "day": 29,
+        "seed": 606202701,
+        "known": 102,
+        "cash": 310,
+        "stocks": {
+          "E": 12,
+          "U": 30,
+          "V": 10
+        },
+        "daily": [
+          {
+            "day": 28,
+            "minute": 39960,
+            "active": 60,
+            "shortages": 15,
+            "substantiveActors": 15,
+            "substantive": 10,
+            "routines": 211,
+            "moves": 152,
+            "known": 102,
+            "outside": 24,
+            "zones": {
+              "K": 18,
+              "L": 18,
+              "V": 13,
+              "U": 11
+            },
+            "stocks": {
+              "E": 12,
+              "U": 30,
+              "V": 10
+            },
+            "funds": {
+              "H": 1,
+              "S": 1
+            },
+            "debts": {
+              "H": 2,
+              "S": 2,
+              "glass": 0
+            },
+            "escrow": 0
+          }
+        ],
+        "mealDays": [
+          {
+            "day": 28,
+            "unfed": 15,
+            "visits": {
+              "E": 42,
+              "U": 11,
+              "V": 14
+            }
+          }
+        ],
+        "claims": [],
+        "events": [
+          {
+            "t": 38700,
+            "kind": "서사 스포트라이트",
+            "actors": [
+              "에누",
+              "모엔"
+            ],
+            "ids": [
+              "S23",
+              "S06"
+            ],
+            "detail": "외지인이 먼저 물어볼 수 있는 것 — 에누가 거래할 상대를 아직 모르는 외지인이 모엔에게 조건부터 물어봐도 되는지 묻는다. 모엔은 자기 거래라면 값을 묻는 것과 계약은 별개라고 답한다. 에누는 모엔의 답만 확인했다.",
+            "choices": {
+              "S23": true,
+              "S06": true
+            },
+            "dice": null,
+            "status": "accepted"
+          },
+          {
+            "t": 38700,
+            "kind": "서사 스포트라이트",
+            "actors": [
+              "나루엔"
+            ],
+            "ids": [
+              "S13"
+            ],
+            "detail": "다음 돌판 전에 — 나루엔은 짐 없이 두 발을 고정했다가 풀면서 자세를 한 번 확인한다. 짐을 옮기거나 바닥의 안전을 확인한 것은 아니다.",
+            "choices": {
+              "S13": true
+            },
+            "dice": null,
+            "status": "accepted"
+          },
+          {
+            "t": 38700,
+            "kind": "운반비 약속의 선택",
+            "actors": [
+              "누에",
+              "미엘"
+            ],
+            "ids": [
+              "S20",
+              "H11"
+            ],
+            "detail": "미엘은 자기 돈이 필요하다며 정기적 분담을 거절한다."
+          },
+          {
+            "t": 38700,
+            "kind": "배분 경험의 사회적 반응",
+            "actors": [
+              "헤움",
+              "아민"
+            ],
+            "ids": [
+              "H10",
+              "H19"
+            ],
+            "detail": "헤움은 E에서 배분 몫을 받지 못한 자기 경험을 아민에게 말한다. 상대도 자신이 겪은 배분 실패를 이야기한다. 서로의 경험을 알게 되지만 공동 행동은 아직 정하지 않는다.",
+            "type": "compare"
+          },
+          {
+            "t": 38940,
+            "kind": "공구 반환",
+            "actors": [
+              "하렌",
+              "메론",
+              "비엔"
+            ],
+            "ids": [
+              "H01",
+              "S02",
+              "S18"
+            ],
+            "detail": "빌린 공구를 실제 반환한다. 손상 여부는 별도 관찰한다."
+          },
+          {
+            "t": 38940,
+            "kind": "공동 식량 운반비 분담",
+            "actors": [
+              "오벨"
+            ],
+            "ids": [
+              "H28"
+            ],
+            "detail": "오벨은 운반비 0.5 모형 단위를 누에에게 맡긴다. 식량 우선권을 사는 것은 아니다."
+          },
+          {
+            "t": 38940,
+            "kind": "배분 경험의 사회적 반응",
+            "actors": [
+              "오엘",
+              "마이"
+            ],
+            "ids": [
+              "S14",
+              "H29"
+            ],
+            "detail": "오엘은 E에서 배분 몫을 받지 못한 자기 경험을 마이에게 말한다. 상대는 지금 함께 문제를 논의하지 않겠다고 답한다.",
+            "type": "decline"
+          },
+          {
+            "t": 39240,
+            "kind": "지난 합주 재시도",
+            "actors": [
+              "마이",
+              "하문"
+            ],
+            "ids": [
+              "H29",
+              "S19"
+            ],
+            "detail": "두 사람이 이전 합주를 다시 시도할지 따로 정한다. 둘의 뜻이 맞지 않아 평소 연습으로 돌아간다.",
+            "choices": {
+              "H29": false,
+              "S19": true
+            },
+            "dice": null,
+            "status": "declined"
+          },
+          {
+            "t": 39240,
+            "kind": "음악 연습",
+            "actors": [
+              "마이",
+              "하문"
+            ],
+            "ids": [
+              "H29",
+              "S19"
+            ],
+            "detail": "두 친구가 서로 높이가 다른 현과 노래를 맞춘다. 마이는 자신이 친 현의 한 박자 뒤 울림을 되살려 비교한다.",
+            "dice": [
+              1,
+              1
+            ]
+          },
+          {
+            "t": 39240,
+            "kind": "배분 경험의 사회적 반응",
+            "actors": [
+              "메론",
+              "로엠"
+            ],
+            "ids": [
+              "S02",
+              "S11"
+            ],
+            "detail": "메론은 E에서 배분 몫을 받지 못한 자기 경험을 로엠에게 말한다. 상대도 자신이 겪은 배분 실패를 이야기한다. 서로의 경험을 알게 되지만 공동 행동은 아직 정하지 않는다.",
+            "type": "compare"
+          }
+        ],
+        "plans": [
+          {
+            "id": "focus-26-S25",
+            "focus": "S25",
+            "status": "declined",
+            "t": 37260,
+            "label": "삯과 식사 몫은 다른가",
+            "choices": {
+              "S25": false,
+              "S20": true
+            }
+          },
+          {
+            "id": "focus-26-S17",
+            "focus": "S17",
+            "status": "declined",
+            "t": 37800,
+            "label": "자기 이름으로 남기는 첫 문제",
+            "choices": {
+              "S17": false,
+              "S23": false
+            }
+          },
+          {
+            "id": "focus-27-S23",
+            "focus": "S23",
+            "status": "accepted",
+            "t": 38700,
+            "label": "외지인이 먼저 물어볼 수 있는 것",
+            "choices": {
+              "S23": true,
+              "S06": true
+            }
+          },
+          {
+            "id": "focus-27-S13",
+            "focus": "S13",
+            "status": "accepted",
+            "t": 38700,
+            "label": "다음 돌판 전에",
+            "choices": {
+              "S13": true
+            }
+          }
+        ],
+        "offers": [
+          {
+            "id": "focus-28-H19",
+            "focus": "H19",
+            "day": 28,
+            "score": 15,
+            "reason": "실제 행동에서 이어지는 선택 기회",
+            "events": [
+              {
+                "t": 38700,
+                "kind": "배분 경험의 사회적 반응",
+                "actors": [
+                  "H10",
+                  "H19"
+                ],
+                "detail": "헤움은 E에서 배분 몫을 받지 못한 자기 경험을 아민에게 말한다. 상대도 자신이 겪은 배분 실패를 이야기한다. 서로의 경험을 알게 되지만 공동 행동은 아직 정하지 않는다."
+              }
+            ],
+            "person": {
+              "id": "H19",
+              "name": "아민",
+              "job": "서신 배달원",
+              "goal": "여행비를 마련한다",
+              "known": 1,
+              "powers": [
+                "앞날씨:자기 주변 공기가 한 시간 안에 급격히 차가워질 때 귀가 울린다〔탐〕"
+              ],
+              "zone": "L",
+              "profile": [
+                "B",
+                "D",
+                "courier"
+              ],
+              "purse": 5,
+              "needs": {
+                "hunger": 2,
+                "rest": 0
+              },
+              "facts": [
+                "cold_now",
+                "room_question",
+                "door_pending",
+                "inventory_request",
+                "inventory_once",
+                "next_joint",
+                "clamp_ok",
+                "a06_food_experience_38700_H10"
+              ],
+              "experience": [
+                {
+                  "day": 27,
+                  "t": 37980,
+                  "zone": "E",
+                  "kind": "배분 몫 소진"
+                },
+                {
+                  "day": 28,
+                  "t": 39420,
+                  "zone": "E",
+                  "kind": "배분 몫 소진"
+                }
+              ]
+            },
+            "contacts": [
+              {
+                "id": "H10",
+                "name": "헤움",
+                "job": "옛길 기록관",
+                "goal": "서로의 오래된 계약을 남긴다",
+                "known": 2,
+                "powers": [
+                  "차례:직접 겪은 사건들의 순서를 틀리지 않고 기억한다〔파〕",
+                  "덧장:자기 글씨의 일부를 같은 종이에 두 번째로 옮긴다〔유〕"
+                ],
+                "zone": "L",
+                "profile": [
+                  "A",
+                  "F",
+                  "scribe"
+                ],
+                "purse": 7,
+                "needs": {
+                  "hunger": 2,
+                  "rest": 0
+                },
+                "facts": [
+                  "crack",
+                  "pay_yes",
+                  "receipt_partial",
+                  "cold_warning",
+                  "issuer_dispute",
+                  "note_split",
+                  "workers_return",
+                  "a06_food_experience_38700_H10"
+                ],
+                "experience": [
+                  {
+                    "day": 27,
+                    "t": 37980,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 28,
+                    "t": 39420,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              },
+              {
+                "id": "H20",
+                "name": "레하",
+                "job": "약재 상인",
+                "goal": "공동역의 약품 거래권을 지키려 한다",
+                "known": 2,
+                "powers": [
+                  "분별:한 그릇에 담긴 액체에서 자신이 맛본 성분의 유무를 알아본다〔파〕",
+                  "보존:밀폐한 손바닥 크기 용기 하나의 부패를 한 철 늦춘다〔유〕"
+                ],
+                "zone": "V",
+                "profile": [
+                  "D",
+                  "V",
+                  "trade"
+                ],
+                "purse": 3,
+                "needs": {
+                  "hunger": 0,
+                  "rest": 0
+                },
+                "facts": [
+                  "interim",
+                  "cold_warning"
+                ],
+                "experience": [
+                  {
+                    "day": 27,
+                    "t": 37980,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 28,
+                    "t": 39420,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              },
+              {
+                "id": "S20",
+                "name": "누에",
+                "job": "공동 식사 조리인",
+                "goal": "식량을 나눠 먹고 싶다",
+                "known": 2,
+                "powers": [
+                  "같은 익음:한 솥의 자신이 저은 음식이 고르게 익게 한다〔유〕",
+                  "허기의 소리:곁에서 함께 식사했던 사람이 배가 고픈지 가까이서 감각한다〔탐〕"
+                ],
+                "zone": "K",
+                "profile": [
+                  "E",
+                  "D",
+                  "food"
+                ],
+                "purse": 1,
+                "needs": {
+                  "hunger": 4,
+                  "rest": 0
+                },
+                "facts": [
+                  "cold_warning",
+                  "a06_scene_focus-26-S25"
+                ],
+                "experience": [
+                  {
+                    "day": 28,
+                    "t": 39420,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              }
+            ],
+            "coLocated": [
+              {
+                "id": "H02",
+                "name": "세밀",
+                "goal": "새 역에서 일거리를 얻고 싶다",
+                "profile": [
+                  "G",
+                  "C",
+                  "craft"
+                ]
+              },
+              {
+                "id": "H03",
+                "name": "오란",
+                "goal": "옛 거래 상대를 지키려 한다",
+                "profile": [
+                  "D",
+                  "V",
+                  "trade"
+                ]
+              },
+              {
+                "id": "H08",
+                "name": "타렌",
+                "goal": "공동역에 공방을 세우고 싶다",
+                "profile": [
+                  "G",
+                  "D",
+                  "craft"
+                ]
+              },
+              {
+                "id": "H10",
+                "name": "헤움",
+                "goal": "서로의 오래된 계약을 남긴다",
+                "profile": [
+                  "A",
+                  "F",
+                  "scribe"
+                ]
+              },
+              {
+                "id": "H12",
+                "name": "나빈",
+                "goal": "옛길 시설의 신뢰를 되찾는다",
+                "profile": [
+                  "C",
+                  "G",
+                  "repair"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "focus-28-S11",
+            "focus": "S11",
+            "day": 28,
+            "score": 13,
+            "reason": "실제 행동에서 이어지는 선택 기회",
+            "events": [
+              {
+                "t": 39240,
+                "kind": "배분 경험의 사회적 반응",
+                "actors": [
+                  "S02",
+                  "S11"
+                ],
+                "detail": "메론은 E에서 배분 몫을 받지 못한 자기 경험을 로엠에게 말한다. 상대도 자신이 겪은 배분 실패를 이야기한다. 서로의 경험을 알게 되지만 공동 행동은 아직 정하지 않는다."
+              }
+            ],
+            "person": {
+              "id": "S11",
+              "name": "로엠",
+              "job": "공동역 조합원",
+              "goal": "일한 몫을 공평하게 받는다",
+              "known": 2,
+              "powers": [
+                "받아쓰기:자신이 직접 들은 여러 사람의 말을 말한 사람별로 정확히 기억한다〔파〕",
+                "포갬:손에 쥔 얇은 종이들을 같은 크기로 접는다〔유〕"
+              ],
+              "zone": "K",
+              "profile": [
+                "A",
+                "D",
+                "scribe"
+              ],
+              "purse": 5,
+              "needs": {
+                "hunger": 0,
+                "rest": 0
+              },
+              "facts": [
+                "private_result_known",
+                "loan_hold",
+                "recast_wage_offer",
+                "recast_wage_received",
+                "recast_survey",
+                "recast_repair_paid",
+                "recast_wood",
+                "a06_food_experience_39240_S02"
+              ],
+              "experience": [
+                {
+                  "day": 27,
+                  "t": 37980,
+                  "zone": "E",
+                  "kind": "배분 몫 소진"
+                }
+              ]
+            },
+            "contacts": [
+              {
+                "id": "S02",
+                "name": "메론",
+                "job": "공동 창고 장인",
+                "goal": "독립된 창고 운영을 지키려 한다",
+                "known": 3,
+                "powers": [
+                  "건넘턱:자신과 닿아 있는 생명 없는 연속된 바닥 한 판을 한 번에 열 걸음 수평 이동한다. 지난 공사에서 폭 스무 걸음 돌판을 옮겼다〔물〕",
+                  "접은 모서리:손에 쥔 판의 가장자리 한 면만 원하는 모양으로 접는다〔창·물〕",
+                  "곧은 선:거친 바닥에 일정한 폭의 선을 긋는다〔창〕"
+                ],
+                "zone": "U",
+                "profile": [
+                  "G",
+                  "W",
+                  "craft"
+                ],
+                "purse": 5,
+                "needs": {
+                  "hunger": 1,
+                  "rest": 0
+                },
+                "facts": [
+                  "private_released",
+                  "tool_yes",
+                  "loan_record",
+                  "clamp_ok",
+                  "loan_hold",
+                  "recast_loan_open",
+                  "recast_access_attempt_1",
+                  "a06_food_experience_39240_S02"
+                ],
+                "experience": [
+                  {
+                    "day": 27,
+                    "t": 37980,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              },
+              {
+                "id": "H05",
+                "name": "리온",
+                "job": "목재 상인",
+                "goal": "값을 낮추고 가족 가게를 지킨다",
+                "known": 2,
+                "powers": [
+                  "섞임:자신이 손으로 반죽하는 서로 다른 가루가 덩어리 없이 고르게 섞인다〔창·유〕",
+                  "먼지:자기 옷에 묻은 먼지를 한꺼번에 털어낸다〔물〕"
+                ],
+                "zone": "V",
+                "profile": [
+                  "D",
+                  "V",
+                  "trade"
+                ],
+                "purse": 5,
+                "needs": {
+                  "hunger": 0,
+                  "rest": 0
+                },
+                "facts": [
+                  "interim",
+                  "market_voice",
+                  "cold_warning",
+                  "wood_offer",
+                  "wood_quote",
+                  "wood_transfer",
+                  "wood_received",
+                  "recast_wood"
+                ],
+                "experience": [
+                  {
+                    "day": 25,
+                    "t": 35100,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 25,
+                    "t": 35100,
+                    "zone": "V",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              }
+            ],
+            "coLocated": [
+              {
+                "id": "H01",
+                "name": "하렌",
+                "goal": "공동역의 계약권을 유지",
+                "profile": [
+                  "A",
+                  "W",
+                  "admin"
+                ]
+              },
+              {
+                "id": "H07",
+                "name": "보민",
+                "goal": "동생을 집에 데려가고 싶다",
+                "profile": [
+                  "U",
+                  "D",
+                  "search"
+                ]
+              },
+              {
+                "id": "H09",
+                "name": "소린",
+                "goal": "처음으로 먼곳을 구경하고 싶다",
+                "profile": [
+                  "E",
+                  "D",
+                  "food"
+                ]
+              },
+              {
+                "id": "H11",
+                "name": "미엘",
+                "goal": "집을 떠날 비용을 벌고 싶다",
+                "profile": [
+                  "D",
+                  "V",
+                  "labor"
+                ]
+              },
+              {
+                "id": "H15",
+                "name": "라온",
+                "goal": "안전하게 일하고 싶다",
+                "profile": [
+                  "G",
+                  "C",
+                  "repair"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "day": 29,
+      "decisions": [
+        {
+          "id": "focus-28-H19",
+          "actors": [
+            "H19",
+            "S23"
+          ],
+          "zone": "D",
+          "label": "품삯을 먼저 묻는 배달원",
+          "reason": "아민은 여행비를 모으는 배달원이고 에누는 계약 조건을 묻는 문제를 모엔과 이미 이야기했다. 아민이 일을 받아놓고 식사 몫을 추측하는 대신 돈과 식사 약속을 따로 묻는다.",
+          "evidence": "아민의 업무와 목표, 28일 헤움과의 실제 대화, +38700 에누·모엔 대화. 새 배달 계약이나 몫은 가정하지 않는다.",
+          "chances": {
+            "H19": 0.76,
+            "S23": 0.74
+          },
+          "effect": {
+            "type": "conversation"
+          },
+          "accepted": "아민은 다음 서신을 맡을 때 삯과 식사 약속을 따로 물어도 되는지 에누에게 묻는다. 에누는 다음 상대에게 확인할 두 조건을 나눠 말해 준다. 실제 배달이나 선급은 없다.",
+          "declined": "조건을 묻는 대화는 이번에 성립하지 않는다."
+        },
+        {
+          "id": "focus-28-S11",
+          "actors": [
+            "S11"
+          ],
+          "zone": "A",
+          "label": "누가 무슨 말을 했는가",
+          "reason": "일한 몫에 관심 있는 로엠이 자기 경험과 메론에게서 직접 들은 경험을 구분해 기억해 둔다.",
+          "evidence": "28일 메론과 직접 대화. 명부상 로엠의 받아쓰기는 자신이 직접 들은 말만 말한 사람별로 기억한다. 공개, 기록물 생성, 청원은 별개다.",
+          "chances": {
+            "S11": 0.75
+          },
+          "effect": {
+            "type": "observe"
+          },
+          "accepted": "로엠은 자신이 놓친 배분과 메론에게서 직접 들은 경험을 서로 섞지 않도록 떠올린다. 다른 사람에 대해서는 진술할 수 없다고 선을 긋는다.",
+          "declined": "로엠은 그 말을 정리하는 대신 당장의 일을 본다."
+        }
+      ],
+      "brief": {
+        "minute": 41400,
+        "day": 30,
+        "seed": 511317150,
+        "known": 102,
+        "cash": 310,
+        "stocks": {
+          "E": 12,
+          "U": 26,
+          "V": 10
+        },
+        "daily": [
+          {
+            "day": 29,
+            "minute": 41400,
+            "active": 60,
+            "shortages": 15,
+            "substantiveActors": 18,
+            "substantive": 12,
+            "routines": 204,
+            "moves": 150,
+            "known": 102,
+            "outside": 24,
+            "zones": {
+              "L": 18,
+              "V": 14,
+              "K": 18,
+              "U": 10
+            },
+            "stocks": {
+              "E": 12,
+              "U": 26,
+              "V": 10
+            },
+            "funds": {
+              "H": 1,
+              "S": 1
+            },
+            "debts": {
+              "H": 2,
+              "S": 2,
+              "glass": 0
+            },
+            "escrow": 0
+          }
+        ],
+        "mealDays": [
+          {
+            "day": 29,
+            "unfed": 15,
+            "visits": {
+              "E": 43,
+              "U": 8,
+              "V": 15
+            }
+          }
+        ],
+        "claims": [],
+        "events": [
+          {
+            "t": 40140,
+            "kind": "서사 스포트라이트",
+            "actors": [
+              "로엠"
+            ],
+            "ids": [
+              "S11"
+            ],
+            "detail": "누가 무슨 말을 했는가 — 로엠은 그 말을 정리하는 대신 당장의 일을 본다.",
+            "choices": {
+              "S11": false
+            },
+            "dice": null,
+            "status": "declined"
+          },
+          {
+            "t": 40140,
+            "kind": "실제 운반 계약",
+            "actors": [
+              "누에",
+              "파린"
+            ],
+            "ids": [
+              "S20",
+              "S07"
+            ],
+            "detail": "누에와 파린이 6인분 운반에 동의하고 품삯 1단위를 먼저 지급한다."
+          },
+          {
+            "t": 40140,
+            "kind": "배분 경험의 사회적 반응",
+            "actors": [
+              "미엘",
+              "에마"
+            ],
+            "ids": [
+              "H11",
+              "H31"
+            ],
+            "detail": "미엘은 E에서 배분 몫을 받지 못한 자기 경험을 에마에게 말한다. 상대는 지금 함께 문제를 논의하지 않겠다고 답한다.",
+            "type": "decline"
+          },
+          {
+            "t": 40380,
+            "kind": "공구 대여",
+            "actors": [
+              "하렌",
+              "메론",
+              "비엔"
+            ],
+            "ids": [
+              "H01",
+              "S02",
+              "S18"
+            ],
+            "detail": "메론은 실제 죔틀 하나를 빌리고 반환 책임을 진다."
+          },
+          {
+            "t": 40380,
+            "kind": "식량 인수",
+            "actors": [
+              "파린"
+            ],
+            "ids": [
+              "S07"
+            ],
+            "detail": "파린이 공개 배분 몫에서 6인분을 인수했다. 현지 몫 6인분 이상을 남긴다."
+          },
+          {
+            "t": 40380,
+            "kind": "공동 식량 운반비 분담",
+            "actors": [
+              "오벨"
+            ],
+            "ids": [
+              "H28"
+            ],
+            "detail": "오벨은 운반비 0.5 모형 단위를 누에에게 맡긴다. 식량 우선권을 사는 것은 아니다."
+          },
+          {
+            "t": 40380,
+            "kind": "배분 경험의 사회적 반응",
+            "actors": [
+              "다린",
+              "보민"
+            ],
+            "ids": [
+              "H17",
+              "H07"
+            ],
+            "detail": "다린은 E에서 배분 몫을 받지 못한 자기 경험을 보민에게 말한다. 상대도 자신이 겪은 배분 실패를 이야기한다. 서로의 경험을 알게 되지만 공동 행동은 아직 정하지 않는다.",
+            "type": "compare"
+          },
+          {
+            "t": 40680,
+            "kind": "서사 스포트라이트",
+            "actors": [
+              "아민",
+              "에누"
+            ],
+            "ids": [
+              "H19",
+              "S23"
+            ],
+            "detail": "품삯을 먼저 묻는 배달원 — 조건을 묻는 대화는 이번에 성립하지 않는다.",
+            "choices": {
+              "H19": true,
+              "S23": false
+            },
+            "dice": null,
+            "status": "declined"
+          },
+          {
+            "t": 40680,
+            "kind": "식량 운반 완료",
+            "actors": [
+              "파린"
+            ],
+            "ids": [
+              "S07"
+            ],
+            "detail": "파린이 6인분을 실제 부엌에 인도했다."
+          },
+          {
+            "t": 40680,
+            "kind": "공동 식량 운반비 분담",
+            "actors": [
+              "사엘린"
+            ],
+            "ids": [
+              "S10"
+            ],
+            "detail": "사엘린은 운반비 0.5 모형 단위를 누에에게 맡긴다. 식량 우선권을 사는 것은 아니다."
+          },
+          {
+            "t": 40680,
+            "kind": "음악 연습",
+            "actors": [
+              "마이",
+              "하문"
+            ],
+            "ids": [
+              "H29",
+              "S19"
+            ],
+            "detail": "두 친구가 서로 높이가 다른 현과 노래를 맞춘다. 마이는 자신이 친 현의 한 박자 뒤 울림을 되살려 비교한다.",
+            "dice": [
+              2,
+              4
+            ]
+          },
+          {
+            "t": 40680,
+            "kind": "배분 경험의 사회적 반응",
+            "actors": [
+              "네아",
+              "세밀"
+            ],
+            "ids": [
+              "S03",
+              "H02"
+            ],
+            "detail": "네아은 E에서 배분 몫을 받지 못한 자기 경험을 세밀에게 말한다. 상대는 지금 함께 문제를 논의하지 않겠다고 답한다.",
+            "type": "decline"
+          }
+        ],
+        "plans": [
+          {
+            "id": "focus-27-S23",
+            "focus": "S23",
+            "status": "accepted",
+            "t": 38700,
+            "label": "외지인이 먼저 물어볼 수 있는 것",
+            "choices": {
+              "S23": true,
+              "S06": true
+            }
+          },
+          {
+            "id": "focus-27-S13",
+            "focus": "S13",
+            "status": "accepted",
+            "t": 38700,
+            "label": "다음 돌판 전에",
+            "choices": {
+              "S13": true
+            }
+          },
+          {
+            "id": "focus-28-H19",
+            "focus": "H19",
+            "status": "declined",
+            "t": 40680,
+            "label": "품삯을 먼저 묻는 배달원",
+            "choices": {
+              "H19": true,
+              "S23": false
+            }
+          },
+          {
+            "id": "focus-28-S11",
+            "focus": "S11",
+            "status": "declined",
+            "t": 40140,
+            "label": "누가 무슨 말을 했는가",
+            "choices": {
+              "S11": false
+            }
+          }
+        ],
+        "offers": [
+          {
+            "id": "focus-29-H31",
+            "focus": "H31",
+            "day": 29,
+            "score": 14,
+            "reason": "실제 행동에서 이어지는 선택 기회",
+            "events": [
+              {
+                "t": 40140,
+                "kind": "배분 경험의 사회적 반응",
+                "actors": [
+                  "H11",
+                  "H31"
+                ],
+                "detail": "미엘은 E에서 배분 몫을 받지 못한 자기 경험을 에마에게 말한다. 상대는 지금 함께 문제를 논의하지 않겠다고 답한다."
+              }
+            ],
+            "person": {
+              "id": "H31",
+              "name": "에마",
+              "job": "의원",
+              "goal": "양쪽 지인 모두 살리고 싶다",
+              "known": 3,
+              "powers": [
+                "이어짐:살아 있는 사람의 작은 상처 가장자리를 손으로 맞붙여 지혈한다. 큰 조직을 재생시키지는 않는다〔유〕",
+                "고요한 손:자신의 손 떨림을 한동안 멈춘다〔유〕",
+                "다른 맛:쓴 약의 맛을 자신에게만 달게 느낀다〔사〕"
+              ],
+              "zone": "V",
+              "profile": [
+                "E",
+                "B",
+                "care"
+              ],
+              "purse": 2.5,
+              "needs": {
+                "hunger": 0,
+                "rest": 0
+              },
+              "facts": [
+                "cold_warning",
+                "a06_food_experience_40140_H11"
+              ],
+              "experience": [
+                {
+                  "day": 26,
+                  "t": 36540,
+                  "zone": "E",
+                  "kind": "배분 몫 소진"
+                },
+                {
+                  "day": 27,
+                  "t": 37980,
+                  "zone": "E",
+                  "kind": "배분 몫 소진"
+                },
+                {
+                  "day": 29,
+                  "t": 40860,
+                  "zone": "E",
+                  "kind": "배분 몫 소진"
+                }
+              ]
+            },
+            "contacts": [
+              {
+                "id": "H11",
+                "name": "미엘",
+                "job": "이삿짐꾼",
+                "goal": "집을 떠날 비용을 벌고 싶다",
+                "known": 2,
+                "powers": [
+                  "받침:몸에 닿은 짐의 압력을 발밑 넓은 바닥에 고르게 분산한다〔물〕",
+                  "묵직함:손에 쥔 작은 도구를 서너 배 무겁게 유지한다〔물〕"
+                ],
+                "zone": "K",
+                "profile": [
+                  "D",
+                  "V",
+                  "labor"
+                ],
+                "purse": 13.5,
+                "needs": {
+                  "hunger": 0,
+                  "rest": 0
+                },
+                "facts": [
+                  "job_partial",
+                  "old_debt_distinct",
+                  "book_partial",
+                  "glass_damage",
+                  "private_result_known",
+                  "recast_wage_received",
+                  "recast_food_offer",
+                  "a06_food_experience_40140_H11"
+                ],
+                "experience": [
+                  {
+                    "day": 25,
+                    "t": 35100,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 28,
+                    "t": 39420,
+                    "zone": "V",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 28,
+                    "t": 39420,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              },
+              {
+                "id": "H20",
+                "name": "레하",
+                "job": "약재 상인",
+                "goal": "공동역의 약품 거래권을 지키려 한다",
+                "known": 2,
+                "powers": [
+                  "분별:한 그릇에 담긴 액체에서 자신이 맛본 성분의 유무를 알아본다〔파〕",
+                  "보존:밀폐한 손바닥 크기 용기 하나의 부패를 한 철 늦춘다〔유〕"
+                ],
+                "zone": "V",
+                "profile": [
+                  "D",
+                  "V",
+                  "trade"
+                ],
+                "purse": 3,
+                "needs": {
+                  "hunger": 0,
+                  "rest": 0
+                },
+                "facts": [
+                  "interim",
+                  "cold_warning"
+                ],
+                "experience": [
+                  {
+                    "day": 27,
+                    "t": 37980,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 28,
+                    "t": 39420,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              },
+              {
+                "id": "H25",
+                "name": "아로",
+                "job": "공동역 경비",
+                "goal": "월급을 받아 약을 산다",
+                "known": 1,
+                "powers": [
+                  "끌어옴:자신이 소유했고 지금 눈에 보이는 물건 하나를 손으로 끌어당긴다. 자기 체중보다 무거운 것은 움직이지 않는다〔물〕"
+                ],
+                "zone": "L",
+                "profile": [
+                  "V",
+                  "B",
+                  "guard"
+                ],
+                "purse": 3,
+                "needs": {
+                  "hunger": 1,
+                  "rest": 0
+                },
+                "facts": [
+                  "cold_warning",
+                  "door_pending",
+                  "inventory_request",
+                  "inventory_once",
+                  "next_joint",
+                  "key_checked",
+                  "key_leave_request",
+                  "key_haren"
+                ],
+                "experience": [
+                  {
+                    "day": 29,
+                    "t": 40860,
+                    "zone": "V",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 29,
+                    "t": 40860,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              }
+            ],
+            "coLocated": [
+              {
+                "id": "H02",
+                "name": "세밀",
+                "goal": "새 역에서 일거리를 얻고 싶다",
+                "profile": [
+                  "G",
+                  "C",
+                  "craft"
+                ]
+              },
+              {
+                "id": "H04",
+                "name": "나엘",
+                "goal": "자신의 공을 인정받고 싶다",
+                "profile": [
+                  "A",
+                  "D",
+                  "scribe"
+                ]
+              },
+              {
+                "id": "H05",
+                "name": "리온",
+                "goal": "값을 낮추고 가족 가게를 지킨다",
+                "profile": [
+                  "D",
+                  "V",
+                  "trade"
+                ]
+              },
+              {
+                "id": "H13",
+                "name": "에목",
+                "goal": "누구에게도 빚지지 않으려 한다",
+                "profile": [
+                  "V",
+                  "D",
+                  "trade"
+                ]
+              },
+              {
+                "id": "H18",
+                "name": "비르",
+                "goal": "어린 자녀가 사는 골목을 지킨다",
+                "profile": [
+                  "V",
+                  "B",
+                  "guard"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "focus-29-H17",
+            "focus": "H17",
+            "day": 29,
+            "score": 14,
+            "reason": "실제 행동에서 이어지는 선택 기회",
+            "events": [
+              {
+                "t": 40380,
+                "kind": "배분 경험의 사회적 반응",
+                "actors": [
+                  "H17",
+                  "H07"
+                ],
+                "detail": "다린은 E에서 배분 몫을 받지 못한 자기 경험을 보민에게 말한다. 상대도 자신이 겪은 배분 실패를 이야기한다. 서로의 경험을 알게 되지만 공동 행동은 아직 정하지 않는다."
+              }
+            ],
+            "person": {
+              "id": "H17",
+              "name": "다린",
+              "job": "직조공",
+              "goal": "평의회의 약속을 지키고 싶다",
+              "known": 2,
+              "powers": [
+                "그물결:서로 묶인 실의 팽팽함을 각각 손으로 구분한다〔파〕",
+                "덜어냄:입고 있는 옷에서 한 가지 냄새를 없앤다〔유〕"
+              ],
+              "zone": "L",
+              "profile": [
+                "G",
+                "D",
+                "craft"
+              ],
+              "purse": 7,
+              "needs": {
+                "hunger": 0,
+                "rest": 0
+              },
+              "facts": [
+                "cold_now",
+                "a06_food_experience_40380_H17"
+              ],
+              "experience": [
+                {
+                  "day": 25,
+                  "t": 35100,
+                  "zone": "E",
+                  "kind": "배분 몫 소진"
+                },
+                {
+                  "day": 28,
+                  "t": 39420,
+                  "zone": "E",
+                  "kind": "배분 몫 소진"
+                }
+              ]
+            },
+            "contacts": [
+              {
+                "id": "H07",
+                "name": "보민",
+                "job": "짐승 돌봄이",
+                "goal": "동생을 집에 데려가고 싶다",
+                "known": 2,
+                "powers": [
+                  "사이길:자신이 걸었던 두 길의 합류 지점을 눈을 감고 가늠한다〔탐〕",
+                  "깃:손에 올린 가벼운 깃을 바람 없이 세 걸음 띄운다〔물〕"
+                ],
+                "zone": "L",
+                "profile": [
+                  "U",
+                  "D",
+                  "search"
+                ],
+                "purse": 5,
+                "needs": {
+                  "hunger": 0,
+                  "rest": 0
+                },
+                "facts": [
+                  "interim",
+                  "wage_open",
+                  "cold_now",
+                  "a06_food_experience_40380_H17"
+                ],
+                "experience": [
+                  {
+                    "day": 28,
+                    "t": 39420,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              },
+              {
+                "id": "H13",
+                "name": "에목",
+                "job": "천막 장사꾼",
+                "goal": "누구에게도 빚지지 않으려 한다",
+                "known": 1,
+                "powers": [
+                  "미끄럼:자신이 밟은 마른 표면에서만 마찰을 크게 줄인다〔물〕"
+                ],
+                "zone": "V",
+                "profile": [
+                  "V",
+                  "D",
+                  "trade"
+                ],
+                "purse": 3,
+                "needs": {
+                  "hunger": 0,
+                  "rest": 0
+                },
+                "facts": [
+                  "interim",
+                  "cold_warning"
+                ],
+                "experience": [
+                  {
+                    "day": 28,
+                    "t": 39420,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              },
+              {
+                "id": "H06",
+                "name": "에란",
+                "job": "부름관",
+                "goal": "개인 계약을 존중하는 새 명부를 만들고 싶다",
+                "known": 2,
+                "powers": [
+                  "드러남:마주 보고 대화하는 사람이 스스로 확인한 능력의 실제 작용과 적용 조건 하나를 정확히 알아챈다. 한 사람과 한동안 대화하며 여러 능력을 차례로 파악할 수 있고 상대가 밝히지 않아도 된다〔메·파〕",
+                  "가까운 얼굴:지난해 만난 이의 얼굴을 한 번 본 것처럼 기억한다〔파〕"
+                ],
+                "zone": "L",
+                "profile": [
+                  "D",
+                  "F",
+                  "broker"
+                ],
+                "purse": 5,
+                "needs": {
+                  "hunger": 2,
+                  "rest": 0
+                },
+                "facts": [
+                  "private_released",
+                  "job_partial",
+                  "old_debt_distinct",
+                  "book_partial",
+                  "glass_damage",
+                  "private_result_known",
+                  "loan_hold",
+                  "a06_food_experience_36360_H24"
+                ],
+                "experience": [
+                  {
+                    "day": 25,
+                    "t": 35100,
+                    "zone": "V",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 25,
+                    "t": 35100,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 29,
+                    "t": 40860,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              },
+              {
+                "id": "S05",
+                "name": "데린",
+                "job": "짐승 우리 수리공",
+                "goal": "가족과 함께 귀환하려 한다",
+                "known": 1,
+                "powers": [
+                  "펼침:손에 닿은 접힌 천이나 가죽을 찢지 않고 펼친다〔유〕"
+                ],
+                "zone": "U",
+                "profile": [
+                  "U",
+                  "D",
+                  "craft"
+                ],
+                "purse": 3,
+                "needs": {
+                  "hunger": 0,
+                  "rest": 0
+                },
+                "facts": [],
+                "experience": []
+              }
+            ],
+            "coLocated": [
+              {
+                "id": "H01",
+                "name": "하렌",
+                "goal": "공동역의 계약권을 유지",
+                "profile": [
+                  "A",
+                  "W",
+                  "admin"
+                ]
+              },
+              {
+                "id": "H06",
+                "name": "에란",
+                "goal": "개인 계약을 존중하는 새 명부를 만들고 싶다",
+                "profile": [
+                  "D",
+                  "F",
+                  "broker"
+                ]
+              },
+              {
+                "id": "H07",
+                "name": "보민",
+                "goal": "동생을 집에 데려가고 싶다",
+                "profile": [
+                  "U",
+                  "D",
+                  "search"
+                ]
+              },
+              {
+                "id": "H14",
+                "name": "두아",
+                "goal": "짝을 만나러 왔으나 분쟁에 붙잡힘",
+                "profile": [
+                  "V",
+                  "D",
+                  "search"
+                ]
+              },
+              {
+                "id": "H23",
+                "name": "카넨",
+                "goal": "독자적인 지도를 만들고 싶다",
+                "profile": [
+                  "C",
+                  "D",
+                  "route"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "day": 30,
+      "decisions": [
+        {
+          "id": "focus-29-H31",
+          "actors": [
+            "H31",
+            "S18"
+          ],
+          "zone": "B",
+          "label": "교대가 비면 누가 먼저 아는가",
+          "reason": "에마는 비엔에게 야간 피로로 쉬기를 권한 적이 있다. 다친 사람이 없으므로 이번에는 휴식 때문에 일어날 수 있는 연락 공백을 확인한다.",
+          "evidence": "A04 에마의 휴식 권고와 A05 비엔의 실제 낮 휴식. 두 사람의 기존 B 동선. 새 경비·환자·근무 약속은 만들지 않는다.",
+          "chances": {
+            "H31": 0.82,
+            "S18": 0.68
+          },
+          "effect": {
+            "type": "conversation"
+          },
+          "accepted": "에마는 비엔이 쉴 때 누가 먼저 그 사실을 아는지 묻는다. 두 사람은 대체 근무가 확인되지 않았다는 점만 구별한다. 경비를 새로 배정하지 않는다.",
+          "declined": "지금은 교대 문제를 따로 논의하지 않는다."
+        },
+        {
+          "id": "focus-29-H17",
+          "actors": [
+            "H17",
+            "H07"
+          ],
+          "zone": "D",
+          "label": "우리 덮개를 다시 펼쳐 볼 때",
+          "reason": "다린은 배분 이야기를 들은 보민과 다시 만난다면, 그 문제를 공동 주장으로 몰아가기보다 짐승 돌봄에 필요한 덮개 상태를 함께 볼 여지가 있는지 묻는다.",
+          "evidence": "다린의 직조 생업, 보민의 돌봄 생업, A05 다린·데린의 덮개 손질, 29일 두 사람의 실제 대화. 이 덮개의 손상·소유권·새 의뢰는 가정하지 않는다.",
+          "chances": {
+            "H17": 0.7,
+            "H07": 0.6
+          },
+          "effect": {
+            "type": "conversation"
+          },
+          "accepted": "두 사람은 덮개 손질이 필요해지면 손질 전 실제 덮개를 먼저 가져와 보자는 데까지 이야기한다. 작업과 품삯은 정해지지 않았다.",
+          "declined": "둘은 덮개 이야기를 더 이어가지 않는다."
+        }
+      ],
+      "brief": {
+        "minute": 42840,
+        "day": 31,
+        "seed": 3606469390,
+        "known": 102,
+        "cash": 310,
+        "stocks": {
+          "E": 12,
+          "U": 16,
+          "V": 10
+        },
+        "daily": [
+          {
+            "day": 30,
+            "minute": 42840,
+            "active": 60,
+            "shortages": 12,
+            "substantiveActors": 15,
+            "substantive": 10,
+            "routines": 204,
+            "moves": 146,
+            "known": 102,
+            "outside": 25,
+            "zones": {
+              "K": 18,
+              "V": 11,
+              "L": 17,
+              "U": 14
+            },
+            "stocks": {
+              "E": 12,
+              "U": 16,
+              "V": 10
+            },
+            "funds": {
+              "H": 1,
+              "S": 1
+            },
+            "debts": {
+              "H": 2,
+              "S": 2,
+              "glass": 0
+            },
+            "escrow": 0
+          }
+        ],
+        "mealDays": [
+          {
+            "day": 30,
+            "unfed": 12,
+            "visits": {
+              "E": 41,
+              "U": 14,
+              "V": 13
+            }
+          }
+        ],
+        "claims": [],
+        "events": [
+          {
+            "t": 41580,
+            "kind": "서사 스포트라이트",
+            "actors": [
+              "에마",
+              "비엔"
+            ],
+            "ids": [
+              "H31",
+              "S18"
+            ],
+            "detail": "교대가 비면 누가 먼저 아는가 — 에마는 비엔이 쉴 때 누가 먼저 그 사실을 아는지 묻는다. 두 사람은 대체 근무가 확인되지 않았다는 점만 구별한다. 경비를 새로 배정하지 않는다.",
+            "choices": {
+              "H31": true,
+              "S18": true
+            },
+            "dice": null,
+            "status": "accepted"
+          },
+          {
+            "t": 41580,
+            "kind": "실제 운반 계약",
+            "actors": [
+              "누에",
+              "파린"
+            ],
+            "ids": [
+              "S20",
+              "S07"
+            ],
+            "detail": "누에와 파린이 6인분 운반에 동의하고 품삯 1단위를 먼저 지급한다."
+          },
+          {
+            "t": 41580,
+            "kind": "배분 경험의 사회적 반응",
+            "actors": [
+              "나루엔",
+              "사온"
+            ],
+            "ids": [
+              "S13",
+              "S26"
+            ],
+            "detail": "나루엔은 E에서 배분 몫을 받지 못한 자기 경험을 사온에게 말한다. 상대는 지금 함께 문제를 논의하지 않겠다고 답한다.",
+            "type": "decline"
+          },
+          {
+            "t": 41820,
+            "kind": "공구 반환",
+            "actors": [
+              "하렌",
+              "메론",
+              "비엔"
+            ],
+            "ids": [
+              "H01",
+              "S02",
+              "S18"
+            ],
+            "detail": "빌린 공구를 실제 반환한다. 손상 여부는 별도 관찰한다."
+          },
+          {
+            "t": 41820,
+            "kind": "식량 인수",
+            "actors": [
+              "파린"
+            ],
+            "ids": [
+              "S07"
+            ],
+            "detail": "파린이 공개 배분 몫에서 6인분을 인수했다. 현지 몫 6인분 이상을 남긴다."
+          },
+          {
+            "t": 41820,
+            "kind": "개인 작업 계약",
+            "actors": [
+              "티온",
+              "모엔"
+            ],
+            "ids": [
+              "S25",
+              "S06"
+            ],
+            "detail": "직물 묶음 운반. 모엔 → 티온: 의뢰·작업·지급. "
+          },
+          {
+            "t": 41820,
+            "kind": "배분 경험의 사회적 반응",
+            "actors": [
+              "누에",
+              "사엘린"
+            ],
+            "ids": [
+              "S20",
+              "S10"
+            ],
+            "detail": "누에은 E에서 배분 몫을 받지 못한 자기 경험을 사엘린에게 말한다. 상대는 같은 경험이 있더라도 배분 문제의 우선순위에 동의하지 않는다. 고의적 배제나 폭력은 발생하지 않았다.",
+            "type": "disagree"
+          },
+          {
+            "t": 42120,
+            "kind": "식량 운반 완료",
+            "actors": [
+              "파린"
+            ],
+            "ids": [
+              "S07"
+            ],
+            "detail": "파린이 6인분을 실제 부엌에 인도했다."
+          },
+          {
+            "t": 42120,
+            "kind": "음악 연습",
+            "actors": [
+              "마이",
+              "하문"
+            ],
+            "ids": [
+              "H29",
+              "S19"
+            ],
+            "detail": "두 친구가 서로 높이가 다른 현과 노래를 맞춘다. 마이는 자신이 친 현의 한 박자 뒤 울림을 되살려 비교한다.",
+            "dice": [
+              4,
+              3
+            ]
+          },
+          {
+            "t": 42120,
+            "kind": "배분 경험의 사회적 반응",
+            "actors": [
+              "아로",
+              "에목"
+            ],
+            "ids": [
+              "H25",
+              "H13"
+            ],
+            "detail": "아로은 E에서 배분 몫을 받지 못한 자기 경험을 에목에게 말한다. 상대는 지금 함께 문제를 논의하지 않겠다고 답한다.",
+            "type": "decline"
+          }
+        ],
+        "plans": [
+          {
+            "id": "focus-28-H19",
+            "focus": "H19",
+            "status": "declined",
+            "t": 40680,
+            "label": "품삯을 먼저 묻는 배달원",
+            "choices": {
+              "H19": true,
+              "S23": false
+            }
+          },
+          {
+            "id": "focus-28-S11",
+            "focus": "S11",
+            "status": "declined",
+            "t": 40140,
+            "label": "누가 무슨 말을 했는가",
+            "choices": {
+              "S11": false
+            }
+          },
+          {
+            "id": "focus-29-H31",
+            "focus": "H31",
+            "status": "accepted",
+            "t": 41580,
+            "label": "교대가 비면 누가 먼저 아는가",
+            "choices": {
+              "H31": true,
+              "S18": true
+            }
+          },
+          {
+            "id": "focus-29-H17",
+            "focus": "H17",
+            "status": "planned",
+            "label": "우리 덮개를 다시 펼쳐 볼 때"
+          }
+        ],
+        "offers": [
+          {
+            "id": "focus-30-S18",
+            "focus": "S18",
+            "day": 30,
+            "score": 17,
+            "reason": "실제 행동에서 이어지는 선택 기회",
+            "events": [
+              {
+                "t": 41580,
+                "kind": "서사 스포트라이트",
+                "actors": [
+                  "H31",
+                  "S18"
+                ],
+                "detail": "교대가 비면 누가 먼저 아는가 — 에마는 비엔이 쉴 때 누가 먼저 그 사실을 아는지 묻는다. 두 사람은 대체 근무가 확인되지 않았다는 점만 구별한다. 경비를 새로 배정하지 않는다."
+              },
+              {
+                "t": 41820,
+                "kind": "공구 반환",
+                "actors": [
+                  "H01",
+                  "S02",
+                  "S18"
+                ],
+                "detail": "빌린 공구를 실제 반환한다. 손상 여부는 별도 관찰한다."
+              }
+            ],
+            "person": {
+              "id": "S18",
+              "name": "비엔",
+              "job": "창고 경비",
+              "goal": "낯선 사람도 계약대로 대우한다",
+              "known": 1,
+              "powers": [
+                "밀림:자신의 두 손에 동시에 닿은 작은 물체 두 개를 서로 멀어지게 민다. 손으로 버틸 수 있는 무게까지 작용〔물〕"
+              ],
+              "zone": "K",
+              "profile": [
+                "B",
+                "W",
+                "guard"
+              ],
+              "purse": 3.5,
+              "needs": {
+                "hunger": 5,
+                "rest": 0
+              },
+              "facts": [
+                "tools_unassigned",
+                "private_released",
+                "loan_record",
+                "clamp_ok",
+                "recast_loan_open",
+                "recast_access_attempt_1",
+                "rest_requested",
+                "a06_scene_focus-29-H31"
+              ],
+              "experience": [
+                {
+                  "day": 28,
+                  "t": 39420,
+                  "zone": "E",
+                  "kind": "배분 몫 소진"
+                },
+                {
+                  "day": 29,
+                  "t": 40860,
+                  "zone": "E",
+                  "kind": "배분 몫 소진"
+                },
+                {
+                  "day": 30,
+                  "t": 42300,
+                  "zone": "E",
+                  "kind": "배분 몫 소진"
+                }
+              ]
+            },
+            "contacts": [
+              {
+                "id": "H31",
+                "name": "에마",
+                "job": "의원",
+                "goal": "양쪽 지인 모두 살리고 싶다",
+                "known": 3,
+                "powers": [
+                  "이어짐:살아 있는 사람의 작은 상처 가장자리를 손으로 맞붙여 지혈한다. 큰 조직을 재생시키지는 않는다〔유〕",
+                  "고요한 손:자신의 손 떨림을 한동안 멈춘다〔유〕",
+                  "다른 맛:쓴 약의 맛을 자신에게만 달게 느낀다〔사〕"
+                ],
+                "zone": "L",
+                "profile": [
+                  "E",
+                  "B",
+                  "care"
+                ],
+                "purse": 2.5,
+                "needs": {
+                  "hunger": 1,
+                  "rest": 0
+                },
+                "facts": [
+                  "cold_warning",
+                  "a06_food_experience_40140_H11",
+                  "a06_scene_focus-29-H31"
+                ],
+                "experience": [
+                  {
+                    "day": 27,
+                    "t": 37980,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 29,
+                    "t": 40860,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 30,
+                    "t": 42300,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              },
+              {
+                "id": "H01",
+                "name": "하렌",
+                "job": "옛길 평의원",
+                "goal": "공동역의 계약권을 유지",
+                "known": 2,
+                "powers": [
+                  "정돈:흩어진 물건의 가장 안정된 배치가 한눈에 떠오른다〔파·창〕",
+                  "겹뜻:동일 문장에서 양립하는 두 의미를 동시에 기억한다〔파〕"
+                ],
+                "zone": "K",
+                "profile": [
+                  "A",
+                  "W",
+                  "admin"
+                ],
+                "purse": 5,
+                "needs": {
+                  "hunger": 6,
+                  "rest": 0
+                },
+                "facts": [
+                  "book_partial",
+                  "loan_record",
+                  "clamp_ok",
+                  "loan_hold",
+                  "recast_wage_offer",
+                  "recast_loan_open",
+                  "recast_access_attempt_1",
+                  "recast_repair_paid"
+                ],
+                "experience": [
+                  {
+                    "day": 27,
+                    "t": 37980,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 28,
+                    "t": 39420,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 30,
+                    "t": 42300,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              },
+              {
+                "id": "S02",
+                "name": "메론",
+                "job": "공동 창고 장인",
+                "goal": "독립된 창고 운영을 지키려 한다",
+                "known": 3,
+                "powers": [
+                  "건넘턱:자신과 닿아 있는 생명 없는 연속된 바닥 한 판을 한 번에 열 걸음 수평 이동한다. 지난 공사에서 폭 스무 걸음 돌판을 옮겼다〔물〕",
+                  "접은 모서리:손에 쥔 판의 가장자리 한 면만 원하는 모양으로 접는다〔창·물〕",
+                  "곧은 선:거친 바닥에 일정한 폭의 선을 긋는다〔창〕"
+                ],
+                "zone": "U",
+                "profile": [
+                  "G",
+                  "W",
+                  "craft"
+                ],
+                "purse": 5,
+                "needs": {
+                  "hunger": 1,
+                  "rest": 0
+                },
+                "facts": [
+                  "private_released",
+                  "tool_yes",
+                  "loan_record",
+                  "clamp_ok",
+                  "loan_hold",
+                  "recast_loan_open",
+                  "recast_access_attempt_1",
+                  "a06_food_experience_39240_S02"
+                ],
+                "experience": [
+                  {
+                    "day": 27,
+                    "t": 37980,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 29,
+                    "t": 40860,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              },
+              {
+                "id": "S20",
+                "name": "누에",
+                "job": "공동 식사 조리인",
+                "goal": "식량을 나눠 먹고 싶다",
+                "known": 2,
+                "powers": [
+                  "같은 익음:한 솥의 자신이 저은 음식이 고르게 익게 한다〔유〕",
+                  "허기의 소리:곁에서 함께 식사했던 사람이 배가 고픈지 가까이서 감각한다〔탐〕"
+                ],
+                "zone": "K",
+                "profile": [
+                  "E",
+                  "D",
+                  "food"
+                ],
+                "purse": 0,
+                "needs": {
+                  "hunger": 4,
+                  "rest": 0
+                },
+                "facts": [
+                  "cold_warning",
+                  "a06_scene_focus-26-S25",
+                  "a06_food_experience_41820_S20"
+                ],
+                "experience": [
+                  {
+                    "day": 28,
+                    "t": 39420,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 29,
+                    "t": 40860,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              }
+            ],
+            "coLocated": [
+              {
+                "id": "H01",
+                "name": "하렌",
+                "goal": "공동역의 계약권을 유지",
+                "profile": [
+                  "A",
+                  "W",
+                  "admin"
+                ]
+              },
+              {
+                "id": "H02",
+                "name": "세밀",
+                "goal": "새 역에서 일거리를 얻고 싶다",
+                "profile": [
+                  "G",
+                  "C",
+                  "craft"
+                ]
+              },
+              {
+                "id": "H06",
+                "name": "에란",
+                "goal": "개인 계약을 존중하는 새 명부를 만들고 싶다",
+                "profile": [
+                  "D",
+                  "F",
+                  "broker"
+                ]
+              },
+              {
+                "id": "H07",
+                "name": "보민",
+                "goal": "동생을 집에 데려가고 싶다",
+                "profile": [
+                  "U",
+                  "D",
+                  "search"
+                ]
+              },
+              {
+                "id": "H09",
+                "name": "소린",
+                "goal": "처음으로 먼곳을 구경하고 싶다",
+                "profile": [
+                  "E",
+                  "D",
+                  "food"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "focus-30-S06",
+            "focus": "S06",
+            "day": 30,
+            "score": 16,
+            "reason": "실제 행동에서 이어지는 선택 기회",
+            "events": [
+              {
+                "t": 41820,
+                "kind": "개인 작업 계약",
+                "actors": [
+                  "S25",
+                  "S06"
+                ],
+                "detail": "직물 묶음 운반. 모엔 → 티온: 의뢰·작업·지급. "
+              }
+            ],
+            "person": {
+              "id": "S06",
+              "name": "모엔",
+              "job": "직물 수레 상인",
+              "goal": "거래 허가가 자유롭기를 바란다",
+              "known": 2,
+              "powers": [
+                "가벼운 길:자신과 직접 연결된 짐수레 한 대의 구름 저항을 줄인다. 짐과 수레의 무게 자체는 같다〔물〕",
+                "날실:두 실의 길이 차이를 손가락으로 정확히 느낀다〔파〕"
+              ],
+              "zone": "U",
+              "profile": [
+                "U",
+                "D",
+                "trade"
+              ],
+              "purse": 1,
+              "needs": {
+                "hunger": 0,
+                "rest": 0
+              },
+              "facts": [
+                "interim",
+                "market_voice",
+                "cold_warning",
+                "inventory_request",
+                "a04_transfer_meet",
+                "a06_scene_focus-27-S23"
+              ],
+              "experience": []
+            },
+            "contacts": [
+              {
+                "id": "S25",
+                "name": "티온",
+                "job": "짐꾼",
+                "goal": "친구와 함께 돈을 모은다",
+                "known": 1,
+                "powers": [
+                  "자기 그림:자기가 움직이는 모습을 한 사람 떨어진 위치에서 보는 듯 정확히 느낀다〔파〕"
+                ],
+                "zone": "V",
+                "profile": [
+                  "D",
+                  "V",
+                  "labor"
+                ],
+                "purse": 13.5,
+                "needs": {
+                  "hunger": 0,
+                  "rest": 0
+                },
+                "facts": [
+                  "book_partial",
+                  "glass_damage",
+                  "private_result_known",
+                  "recast_wage_received",
+                  "recast_food_offer",
+                  "a04_transfer_meet",
+                  "a06_food_experience_36060_S19",
+                  "a06_scene_focus-26-S25"
+                ],
+                "experience": [
+                  {
+                    "day": 25,
+                    "t": 35100,
+                    "zone": "V",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 26,
+                    "t": 36540,
+                    "zone": "V",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 29,
+                    "t": 40860,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              },
+              {
+                "id": "S03",
+                "name": "네아",
+                "job": "염색공",
+                "goal": "자기 공방을 열 자리를 얻는다",
+                "known": 1,
+                "powers": [
+                  "배색:자신이 고른 두 색과 어울리는 낯선 색 하나를 떠올린다〔창〕"
+                ],
+                "zone": "U",
+                "profile": [
+                  "G",
+                  "D",
+                  "craft"
+                ],
+                "purse": 4,
+                "needs": {
+                  "hunger": 0,
+                  "rest": 0
+                },
+                "facts": [
+                  "interim",
+                  "cold_warning",
+                  "a06_food_experience_40680_S03"
+                ],
+                "experience": [
+                  {
+                    "day": 27,
+                    "t": 37980,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 28,
+                    "t": 39420,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 30,
+                    "t": 42300,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              },
+              {
+                "id": "H30",
+                "name": "라빈",
+                "job": "짐수레 조합원",
+                "goal": "몸을 다치지 않고 일하고 싶다",
+                "known": 1,
+                "powers": [
+                  "굴림:자신이 손으로 밀기 시작한 바퀴 하나의 회전을 서서히 감속시킨다〔물〕"
+                ],
+                "zone": "L",
+                "profile": [
+                  "V",
+                  "D",
+                  "labor"
+                ],
+                "purse": 15,
+                "needs": {
+                  "hunger": 2,
+                  "rest": 0
+                },
+                "facts": [
+                  "interim",
+                  "wage_open",
+                  "fund_dispute",
+                  "repair_yes",
+                  "cold_now",
+                  "room_question",
+                  "recast_food_offer"
+                ],
+                "experience": [
+                  {
+                    "day": 29,
+                    "t": 40860,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 30,
+                    "t": 42300,
+                    "zone": "V",
+                    "kind": "배분 몫 소진"
+                  },
+                  {
+                    "day": 30,
+                    "t": 42300,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              },
+              {
+                "id": "S16",
+                "name": "이마르",
+                "job": "옷감 재단사",
+                "goal": "새 역의 고용 약속을 지키려 한다",
+                "known": 2,
+                "powers": [
+                  "한 번에 맞음:자기 눈으로 잰 사람의 옷 크기를 정확하게 재단한다〔창〕",
+                  "늘어짐:직접 손으로 쥔 직물을 절반만큼 늘리되 손을 놓으면 복귀한다〔물〕"
+                ],
+                "zone": "U",
+                "profile": [
+                  "U",
+                  "D",
+                  "craft"
+                ],
+                "purse": 3,
+                "needs": {
+                  "hunger": 0,
+                  "rest": 0
+                },
+                "facts": [
+                  "interim",
+                  "cold_warning"
+                ],
+                "experience": [
+                  {
+                    "day": 25,
+                    "t": 35100,
+                    "zone": "E",
+                    "kind": "배분 몫 소진"
+                  }
+                ]
+              }
+            ],
+            "coLocated": [
+              {
+                "id": "S02",
+                "name": "메론",
+                "goal": "독립된 창고 운영을 지키려 한다",
+                "profile": [
+                  "G",
+                  "W",
+                  "craft"
+                ]
+              },
+              {
+                "id": "S03",
+                "name": "네아",
+                "goal": "자기 공방을 열 자리를 얻는다",
+                "profile": [
+                  "G",
+                  "D",
+                  "craft"
+                ]
+              },
+              {
+                "id": "S04",
+                "name": "가온",
+                "goal": "새 마을 사람들의 지지를 얻고 싶다",
+                "profile": [
+                  "D",
+                  "U",
+                  "story"
+                ]
+              },
+              {
+                "id": "S05",
+                "name": "데린",
+                "goal": "가족과 함께 귀환하려 한다",
+                "profile": [
+                  "U",
+                  "D",
+                  "craft"
+                ]
+              },
+              {
+                "id": "S08",
+                "name": "셀라",
+                "goal": "능력을 알아보는 일을 싫어하면서도 사람을 돕고 싶다",
+                "profile": [
+                  "D",
+                  "F",
+                  "art"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "stateMinute": 42840
+}

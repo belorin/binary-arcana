@@ -591,6 +591,26 @@
     "proposalWindowDays": 2,
     "mealAlternateProbability": 0.55,
     "mealHomeProbability": 0.65,
-    "policy": "A05 이후만 변경. 배분 실패와 영양 구분. 실제 접근·실물·관계·독립 의사. 스포트라이트는 해석·행동 후보 생성, 결과는 동의와 실제 조건에 의해 제한. 하루 경계에서 정지."
+    "policy": "A05 이후만 변경. 배분 실패와 영양 구분. 실제 접근·실물·관계·독립 의사. 스포트라이트는 해석·행동 후보 생성, 결과는 동의와 실제 조건에 의해 제한. 하루 경계에서 정지.",
+    "followups": {
+      "carrier": {
+        "actor": "S25",
+        "from": 28,
+        "through": 34,
+        "observedAt": 35100,
+        "talkAt": 36060,
+        "acceptChance": 0.55
+      },
+      "music": {
+        "origin": "focus-25-S19",
+        "from": 28,
+        "through": 34,
+        "chances": {
+          "H29": 0.7,
+          "S19": 0.65
+        },
+        "threshold": 8
+      }
+    }
   }
 }

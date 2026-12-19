@@ -294,7 +294,15 @@ function simulate(state,roster,cfg,days=cfg.days){
   const carrier=shuffle(Object.keys(cfg.foodCarry).filter(id=>where(id)==="E"&&!busy.has(id)&&(!lg.orders[id]||lg.orders[id].status==="done")&&!(v5.stay?.members?.[id]&&day>=v5.stay.members[id].start&&day<v5.stay.members[id].end)))[0];
   if(carrier&&m.purse.S20>=1){
    // Willingness is separate from solvency; an experienced well-paid carrier may accept.
-   const yes=rng()<.8;
+   const follow=cfg.a06.followups?.carrier;
+   const earlier=follow&&carrier===follow.actor&&day>=follow.from&&day<=follow.through
+    &&!v6.followups?.carrier&&v6.people[carrier].observed.some(x=>x.zone==="E"&&x.t===follow.observedAt)
+    &&v6.foodTalks.some(x=>x.t===follow.talkAt&&x.zone==="E"&&x.type==="compare"&&[x.from,x.to].includes(carrier));
+   const chance=earlier?follow.acceptChance:.8, yes=rng()<chance;
+   if(earlier){
+    (v6.followups??={}).carrier={t:state.minute,actor:carrier,observedAt:follow.observedAt,talkAt:follow.talkAt,chance,accepted:yes};
+    record("이전 배분 경험이 반영된 운반 선택",["S20",carrier],yes?"티온은 배분 실패를 기억하지만 이번 운반 일감은 맡는다. 식사 몫은 보장되지 않는다.":"티온은 배분 몫을 못 받았던 경험을 감안해 이번 운반을 맡지 않는다. 누에에게 항의한 것으로 기록하지 않는다.",{z:"E",status:yes?"accepted":"declined"});
+   }
    if(yes){money("S20",carrier,1,"식량 운반 선급");const earmark=Math.min(1,v4.foodReserve);v4.foodReserve-=earmark;v4.spending.push({t:state.minute,carrier,earmark,private:1-earmark});lg.orders[carrier]={status:"funded",t:state.minute};lg.funded.push({id:carrier,t:state.minute});fact([carrier],"recast_food_offer");use(["S20",carrier],"E","실제 운반 계약",`누에와 ${roster[carrier].name}이 6인분 운반에 동의하고 품삯 1단위를 먼저 지급한다.`);tie("S20",carrier,"식량 운반 계약");}
    else{use(["S20",carrier],"E","운반 제안 거절",`${roster[carrier].name}은 이번 운반을 맡지 않기로 한다.`);lg.declined.push({id:carrier,t:state.minute});}
   }
@@ -381,9 +389,25 @@ function simulate(state,roster,cfg,days=cfg.days){
  }
  // Music has genuine two pitches; first manifestation and later self-confirmation are distinct.
  if(same(["H29","S19"],"F")&&free(["H29","S19"])&&slot===2){
-  const d=roll();let detail="두 친구가 서로 높이가 다른 현과 노래를 맞춘다. 마이는 자신이 친 현의 한 박자 뒤 울림을 되살려 비교한다.";
-  if(p.S19.known===0&&d.n>=10){if(m.observations.musicSign){p.S19.known=1;detail+=" 하문은 두 음 사이의 음높이를 머릿속에서 조합하는 일을 다른 음으로 재현하고 스스로 확인한다.";fact(["S19","H29"],"recast_between_found");change("between_note","하문 첫불: 두 음 사이");}else{m.observations.musicSign=true;detail+=" 하문에게 중간 음높이가 떠오르지만 자신의 능력인지 모른다.";}}
-  use(["H29","S19"],"F","음악 연습",detail,{dice:[d.a,d.b],powers:[["H29",1]]});tie("H29","S19","음악 친구");
+  const follow=cfg.a06.followups?.music;
+  const source=follow&&day>=follow.from&&day<=follow.through&&!v6.followups?.music
+   &&p.H29.known>=1&&p.S19.known>=1&&["H29","S19"].every(id=>knows(id,"a06_scene_"+follow.origin))
+   &&v6.sceneFacts.find(x=>x.id===follow.origin&&x.status==="accepted"&&x.actors.length===2&&["H29","S19"].every(id=>x.actors.includes(id)));
+  if(source){
+   const actors=["H29","S19"],choices=Object.fromEntries(actors.map(id=>[id,rng()<follow.chances[id]]));
+   const consent=Object.values(choices).every(Boolean),d=consent?roll():null;
+   const status=!consent?"declined":d.n>=follow.threshold?"repeated":"not_repeated";
+   const outcome={origin:source.id,t:state.minute,choices,status,dice:d?[d.a,d.b]:null};
+   (v6.followups??={}).music=outcome;
+   const details={declined:"두 사람이 이전 합주를 다시 시도할지 따로 정한다. 둘의 뜻이 맞지 않아 평소 연습으로 돌아간다.",repeated:"마이가 실제 친 현의 울림을 한 박자 뒤 되살리고, 하문이 실제로 들은 두 음 사이를 자기 목소리로 낸다. 한 번 더 박자가 맞았다. 새 능력이나 연주 약속은 생기지 않는다.",not_repeated:"두 사람이 앞서 맞췄던 방식에 다시 동의했지만, 이번에는 울림과 목소리의 박자가 맞지 않았다."};
+   if(consent)use(actors,"F","지난 합주 재시도",details[status],outcome);
+   else record("지난 합주 재시도",actors,details[status],{z:"F",...outcome});
+  }
+  if(free(["H29","S19"])){
+   const d=roll();let detail="두 친구가 서로 높이가 다른 현과 노래를 맞춘다. 마이는 자신이 친 현의 한 박자 뒤 울림을 되살려 비교한다.";
+   if(p.S19.known===0&&d.n>=10){if(m.observations.musicSign){p.S19.known=1;detail+=" 하문은 두 음 사이의 음높이를 머릿속에서 조합하는 일을 다른 음으로 재현하고 스스로 확인한다.";fact(["S19","H29"],"recast_between_found");change("between_note","하문 첫불: 두 음 사이");}else{m.observations.musicSign=true;detail+=" 하문에게 중간 음높이가 떠오르지만 자신의 능력인지 모른다.";}}
+   use(["H29","S19"],"F","음악 연습",detail,{dice:[d.a,d.b],powers:[["H29",1]]});tie("H29","S19","음악 친구");
+  }
  }
  // Some life choices are not contracts. Each scene has a real motive, a specific local counterpart, and a bounded occurrence.
  const personal=[

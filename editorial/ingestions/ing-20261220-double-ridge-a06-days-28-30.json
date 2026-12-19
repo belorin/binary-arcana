@@ -1,0 +1,40 @@
+{
+  "id": "ing-20261220-double-ridge-a06-days-28-30",
+  "processed_on": "2026-12-20",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "A06 28~30일의 연속 진행과 31일 재개 상태",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-recast-06-days-28-30",
+          "section": "서른한째 날 아침에 넘기는 것"
+        },
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "최신 종료 상태"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "fact",
+      "title": "같은 합주의 재시도 비동의 및 누에 자신의 배분 경험",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-recast-06-days-28-30",
+          "section": "다시 그 음을 맞출 것인가"
+        },
+        {
+          "doc_id": "double-ridge-recast-06-days-28-30",
+          "section": "자기 몫을 놓친 운반비 관리자"
+        }
+      ]
+    }
+  ]
+}
