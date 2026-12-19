@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-roster` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-roster.md](../../../wiki/double-ridge-roster.md) · 12,731자 · 절 4개
+- id: `double-ridge-roster` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-roster.md](../../../wiki/double-ridge-roster.md) · 13,543자 · 절 5개
 - 별칭: 두등 60인 명부
 - 요약: 참가자 60명, 고유 능력 180개, 개인 목적과 발견·공유 상태, 기능 태그가 포함된 출발 장부.
 - 태그: 능력, 인물, 시뮬레이션, 메타 능력
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s00`, `three-gifts`, `ability-functions-and-meta`
+- 관련 문서: `double-ridge-s00`, `three-gifts`, `ability-functions-and-meta`, `double-ridge-s11`
 
 ## 절 목차
 
@@ -18,6 +18,7 @@
 - 옛길 평의회 측 — 34명 · L13–50 · 6,073자 · `d50ec18d` — (표)
 - 새역 공동체 측 — 26명 · L52–81 · 5,094자 · `cf461ef5` — (표)
 - 최초 발견 분포와 기능 관찰 · L83–109 · 614자 · `955d46f1` — (표)
+- 넷째 날 합류 인물 · L111–119 · 795자 · `e1f3f7c4` — 넷째 날 기록에서 양측이 바깥에 사람을 부르는 판정이 나올 경우에만 투입하도록 판정 전에 잠근 세 사람이다.
 
 ## 장부에 기록된 반영 지식
 
@@ -27,3 +28,5 @@
   - 참가자 60명 전원의 180개 능력과 개인 목적 · `ing-20261219-white-ledge-double-ridge`
 - **새역 공동체 측 — 26명**
   - 참가자 60명 전원의 180개 능력과 개인 목적 · `ing-20261219-white-ledge-double-ridge`
+- **넷째 날 합류 인물**
+  - 넷째 날 오전 6시부터 다섯째 날 오전 6시까지 · `ing-20261219-double-ridge-s11`

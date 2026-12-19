@@ -2,11 +2,11 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-engine` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-engine.md](../../../wiki/double-ridge-engine.md) · 222,645자 · 절 41개
+- id: `double-ridge-engine` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-engine.md](../../../wiki/double-ridge-engine.md) · 254,239자 · 절 45개
 - 요약: 실행한 JS 상태 갱신 함수, 행동 선언, 난수, 60인 종료 상태.
 - 태그: 두등, 시뮬레이션, 계산
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s02`, `double-ridge-roster`, `causal-roleplay`, `double-ridge-s03`, `double-ridge-s04`, `double-ridge-s05`, `double-ridge-resume`, `double-ridge-s06`, `double-ridge-s07`, `double-ridge-s08`, `double-ridge-s09`, `double-ridge-s10`
+- 관련 문서: `double-ridge-s02`, `double-ridge-roster`, `causal-roleplay`, `double-ridge-s03`, `double-ridge-s04`, `double-ridge-s05`, `double-ridge-resume`, `double-ridge-s06`, `double-ridge-s07`, `double-ridge-s08`, `double-ridge-s09`, `double-ridge-s10`, `double-ridge-s11`
 
 ## 절 목차
 
@@ -54,6 +54,10 @@
   - 행동 선언 · L445–449 · 20,172자 · `c00f380b` — [{"t":2580,"env":{"light":"셋째 날 아침"},"m":[["H04","A","아침 회의 기록"],["H10","A","아침 회의 기록"],["…
   - 실제 주사위 눈 · L451–455 · 45자 · `b0ce72eb` — [2,3,4,1,6,3,4,6,1,2,4,1,5,4,4,5]
   - 종료 상태 · L457–461 · 14,732자 · `62d4f182` — {"minute":3960,"people":{"H01":{"zone":"A","known":2,"status":"정상","activity":"넷째 날 새벽","f…
+- 정오 5400분 체크포인트 · L463–469 · 271자 · `c1ffff66` — 다섯째 날 새벽 기록.
+  - 행동 선언 · L471–475 · 14,936자 · `6e8106b0` — [{"t":4020,"m":[["S02","A","바깥 소식 문제로 회의"],["H19","A","서신 배달"],["H04","A","회의 기록"],["H10",…
+  - 실제 주사위 눈 · L477–481 · 33자 · `54cfbb10` — [1,5,1,1,5,2,2,2,1,1]
+  - 종료 상태 · L483–487 · 16,291자 · `b8f95ae6` — {"minute":5400,"people":{"H01":{"zone":"A","known":2,"status":"정상","activity":"다섯째 날 새벽","…
 
 ## 장부에 기록된 반영 지식
 

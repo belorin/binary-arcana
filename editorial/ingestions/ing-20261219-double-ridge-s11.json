@@ -1,0 +1,28 @@
+{
+  "id": "ing-20261219-double-ridge-s11",
+  "processed_on": "2026-12-19",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "넷째 날 오전 6시부터 다섯째 날 오전 6시까지",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-s11",
+          "section": "사건과 판정"
+        },
+        {
+          "doc_id": "double-ridge-roster",
+          "section": "넷째 날 합류 인물"
+        },
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "최신 종료 상태"
+        }
+      ]
+    }
+  ]
+}

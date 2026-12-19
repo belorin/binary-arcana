@@ -461,6 +461,9 @@
 - **[두등 공동역 분쟁 — 셋째 날 오전 6시부터 넷째 날 새벽 6시](wiki/double-ridge-s10.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +3960분 · 정본 미채택
   - 셋째 날 문턱 재설계 실패·공구 대여 중지·창고 협의 결렬과 바깥에 알리겠다는 말·일당 미지급·유리 잔금 절반 종결.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s10/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s10.md)
+- **[두등 공동역 분쟁 — 넷째 날 오전 6시부터 다섯째 날 새벽 6시](wiki/double-ridge-s11.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +5400분 · 정본 미채택
+  - 넷째 날 양측이 바깥에 사람을 부르고 평의원 고델·짐꾼 투암·마을 창고 조합장 리세가 합류, 창고 문 앞 첫 몸싸움, 일당 평의회 몫만 전달.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s11/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s11.md)
 
 ## 대국 기록
 

@@ -2,20 +2,20 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-resume` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-resume.md](../../../wiki/double-ridge-resume.md) · 19,140자 · 절 3개
+- id: `double-ridge-resume` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-resume.md](../../../wiki/double-ridge-resume.md) · 21,118자 · 절 3개
 - 요약: 다른 세션에서 재개할 최신 실행 함수와 60인 상태.
 - 태그: 두등, 시뮬레이션, 체크포인트
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s05`, `double-ridge-engine`, `double-ridge-roster`, `double-ridge-s06`, `double-ridge-s07`, `double-ridge-s08`, `double-ridge-s09`, `double-ridge-s10`
+- 관련 문서: `double-ridge-s05`, `double-ridge-engine`, `double-ridge-roster`, `double-ridge-s06`, `double-ridge-s07`, `double-ridge-s08`, `double-ridge-s09`, `double-ridge-s10`, `double-ridge-s11`
 
 ## 절 목차
 
 들여쓰기가 소제목 경로(상위 절 아래의 하위 절)다. `L시작–끝`은 원고 파일에서 그 절 고유 부분(하위 절 제외)의 줄 범위, 글자 수는 그 본문 분량, 8자리 해시는 그 줄들의 내용 지문으로 원고가 바뀌면 달라진다. 첫 문장은 위치 확인용이며 절의 내용을 대표하지 않는다.
 
-- (도입부) · L2–3 · 176자 · `2ab179a2` — 진행자용 · 정본 미채택 · 정오 +3960분(넷째 날 오전 6시).
-- 재개 원칙 · L5–7 · 504자 · `263ae642` — 60인·180개 능력 유지, 발견 100개(H29만 명부 대비 변경).
-- 최신 실행 함수 · L9–50 · 3,662자 · `8a3afca6` — function advance(state,roster,plan,rng=Math.random){
-- 최신 종료 상태 · L52–56 · 14,732자 · `3cf69822` — {"minute":3960,"people":{"H01":{"zone":"A","known":2,"status":"정상","activity":"넷째 날 새벽","f…
+- (도입부) · L2–3 · 177자 · `4e0e7a29` — 진행자용 · 정본 미채택 · 정오 +5400분(다섯째 날 오전 6시).
+- 재개 원칙 · L5–7 · 569자 · `7af96192` — 기존 60인·180개 능력 유지, 발견 100개(H29만 명부 대비 변경).
+- 최신 실행 함수 · L9–51 · 4,015자 · `e7af396f` — function advance(state,roster,plan,rng=Math.random){
+- 최신 종료 상태 · L53–57 · 16,291자 · `696f452f` — {"minute":5400,"people":{"H01":{"zone":"A","known":2,"status":"정상","activity":"다섯째 날 새벽","…
 
 ## 장부에 기록된 반영 지식
 
@@ -26,5 +26,6 @@
   - 둘째 날 오후 2시까지 사건 및 상태 · `ing-20261219-double-ridge-s08`
   - 둘째 날 오후부터 셋째 날 오전 6시까지 · `ing-20261219-double-ridge-s09`
   - 셋째 날 오전 6시부터 넷째 날 오전 6시까지 · `ing-20261219-double-ridge-s10`
+  - 넷째 날 오전 6시부터 다섯째 날 오전 6시까지 · `ing-20261219-double-ridge-s11`
 - **재개 원칙**
   - 다른 세션에서 재개 가능한 최신 체크포인트 · `ing-20261219-double-ridge-s05`
