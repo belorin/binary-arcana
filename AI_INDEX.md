@@ -443,7 +443,7 @@
 - **[두등 공동역 분쟁 — 오후 2시 20분부터 3시 40분](wiki/double-ridge-s05.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +220분 · 정본 미채택
   - 확인서 명의, 창고 권한, 수선 자재와 외곽 생활권 도착.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s05/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s05.md)
-- **[두등 공동역 분쟁 — 최신 재개 장부](wiki/double-ridge-resume.md)** · 수정: 2026-12-19 · 상태: 진행자용 · 활성 재실험 A02
+- **[두등 공동역 분쟁 — 최신 재개 장부](wiki/double-ridge-resume.md)** · 수정: 2026-12-19 · 상태: 진행자용 · 활성 A03
   - 다른 세션에서 재개할 최신 실행 함수와 60인 상태.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-resume/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md)
 - **[두등 공동역 분쟁 — 오후 3시 40분부터 5시 40분](wiki/double-ridge-s06.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +340분 · 정본 미채택
@@ -491,6 +491,12 @@
 - **[두등 공동역 — 병렬 생활 실행 함수](wiki/double-ridge-parallel-engine.md)** · 수정: 2026-12-19 · 상태: 진행자용 · A02 실행 함수
   - 고정 시드와 초기 상태, 독립 행동 후보·거래·식량·갈등 및 재현 실행.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-engine/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-engine.md)
+- **[두등 공동역 — 열째 날부터 열셋째 날 새벽 A03](wiki/double-ridge-recast-03.md)** · 수정: 2026-12-19 · 상태: 활성 A03 · 정본 미채택
+  - 열째 날부터 열셋째 날 새벽까지 실제 운반과 개인 생활의 진행.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-03/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-03.md)
+- **[두등 공동역 — A03 실행 장부](wiki/double-ridge-parallel-a03.md)** · 수정: 2026-12-19 · 상태: 활성 A03 · 정본 미채택
+  - A03 실행 함수, 입력과 결과, 난수 상태.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a03/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-a03.md)
 
 ## 대국 기록
 

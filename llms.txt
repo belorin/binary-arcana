@@ -217,6 +217,8 @@
 - [두등 공동역 분쟁 — 병렬 생활 재실험 A01](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-01/): 전원 일정 실행의 첫 모형 및 한계.
 - [두등 공동역 분쟁 — 병렬 생활 재실험 A02](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-02/): 인물별 선택과 제한 수요·식량·접근 갈등을 반영한 셋째 날부터 열째 날까지의 재실행.
 - [두등 공동역 — 병렬 생활 실행 함수](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-engine/): 고정 시드와 초기 상태, 독립 행동 후보·거래·식량·갈등 및 재현 실행.
+- [두등 공동역 — 열째 날부터 열셋째 날 새벽 A03](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-03/): 열째 날부터 열셋째 날 새벽까지 실제 운반과 개인 생활의 진행.
+- [두등 공동역 — A03 실행 장부](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a03/): A03 실행 함수, 입력과 결과, 난수 상태.
 
 ### 대국 기록
 

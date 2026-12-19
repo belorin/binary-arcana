@@ -7,7 +7,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 167,
+  "document_count": 169,
   "documents": [
     {
       "id": "welcome",
@@ -4848,7 +4848,9 @@
         "double-ridge-review-01",
         "double-ridge-recast-01",
         "double-ridge-recast-02",
-        "double-ridge-parallel-engine"
+        "double-ridge-parallel-engine",
+        "double-ridge-recast-03",
+        "double-ridge-parallel-a03"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s00.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s00.md",
@@ -5109,7 +5111,7 @@
       ],
       "summary": "다른 세션에서 재개할 최신 실행 함수와 60인 상태.",
       "review_state": "unassessed",
-      "review_label": "진행자용 · 활성 재실험 A02",
+      "review_label": "진행자용 · 활성 A03",
       "last_updated_on": "2026-12-19",
       "last_enriched_on": "2026-12-19",
       "related_ids": [
@@ -5130,7 +5132,9 @@
         "double-ridge-review-01",
         "double-ridge-recast-01",
         "double-ridge-recast-02",
-        "double-ridge-parallel-engine"
+        "double-ridge-parallel-engine",
+        "double-ridge-recast-03",
+        "double-ridge-parallel-a03"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-resume.md",
@@ -5555,6 +5559,56 @@
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-parallel-engine.md",
       "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-engine/",
       "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-parallel-engine"
+    },
+    {
+      "id": "double-ridge-recast-03",
+      "title": "두등 공동역 — 열째 날부터 열셋째 날 새벽 A03",
+      "aliases": [],
+      "category": "롤플레잉",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "summary": "열째 날부터 열셋째 날 새벽까지 실제 운반과 개인 생활의 진행.",
+      "review_state": "unassessed",
+      "review_label": "활성 A03 · 정본 미채택",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
+      "related_ids": [
+        "double-ridge-recast-02",
+        "double-ridge-parallel-a03",
+        "double-ridge-resume"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-03.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-recast-03.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-recast-03/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-recast-03"
+    },
+    {
+      "id": "double-ridge-parallel-a03",
+      "title": "두등 공동역 — A03 실행 장부",
+      "aliases": [],
+      "category": "롤플레잉",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "summary": "A03 실행 함수, 입력과 결과, 난수 상태.",
+      "review_state": "unassessed",
+      "review_label": "활성 A03 · 정본 미채택",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
+      "related_ids": [
+        "double-ridge-recast-03",
+        "double-ridge-parallel-engine",
+        "double-ridge-resume"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-a03.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-parallel-a03.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a03/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-parallel-a03"
     }
   ]
 }

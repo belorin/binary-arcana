@@ -94,3 +94,7 @@ S00의 상태에는 개개인의 작용과 발견 상태, 처음 공유된 정�
 ## 활성 재실험 A02 — 셋째 날부터
 
 [셋째 날 시작 상태](./double-ridge-s09.md)에서 [A01](./double-ridge-recast-01.md)과 [A02](./double-ridge-recast-02.md)를 재실행했다. A02를 현재 진행 기준으로 삼는다. S10~S16과 A01은 비활성 비교 분기이며 원래 난수와 기록을 보존한다. [최신 재개 장부](./double-ridge-resume.md)를 따른다.
+
+## 활성 A03 — 열셋째 날 오전 6시
+
+[A03 기록](./double-ridge-recast-03.md)으로 +16920분까지 이어 진행했다. [최신 재개 장부](./double-ridge-resume.md)를 기준으로 한다.

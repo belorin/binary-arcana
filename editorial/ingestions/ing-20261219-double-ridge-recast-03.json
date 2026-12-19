@@ -1,0 +1,28 @@
+{
+  "id": "ing-20261219-double-ridge-recast-03",
+  "processed_on": "2026-12-19",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "concept",
+      "title": "A03 운반·생활·관계 기예 진행",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-recast-03",
+          "section": "실제 변화 사건"
+        },
+        {
+          "doc_id": "double-ridge-parallel-a03",
+          "section": "실행 함수"
+        },
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "최신 종료 상태"
+        }
+      ]
+    }
+  ]
+}
