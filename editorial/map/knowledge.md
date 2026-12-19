@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 327개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 330개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (16)
 
@@ -23,6 +23,78 @@
 - 미발견 능력을 알아보는 메타 능력의 정본 채택 여부 → 반영 위치 없음 · `ing-20261219-white-ledge-double-ridge` · pending — 실험에만 가정했으며 기존 자기 발견 원칙과의 관계를 검토할 필요가 있음
 - 두등 분쟁의 실제 전개와 역사 채택 → 반영 위치 없음 · `ing-20261219-white-ledge-double-ridge` · pending — S00의 인물 장부까지 잠갔고 행동과 판정은 미진행
 - 두등 분쟁의 최종 결과와 정사 채택 → 반영 위치 없음 · `ing-20261219-double-ridge-s01` · pending — 6분 시뮬레이션 진행 중이며 최종 결과와 채택 미정
+
+## 롤플레잉 (67)
+
+분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
+
+- 아렌의 초기 역량과 지식의 한계, 생업과 마법 → `aren-sheet` § 확인된 역량; `aren-sheet` § 인식 장부 · `ing-20261103-low-cape-observer-session`
+- 아렌 첫 시범 서사의 전면 개편에 따라 구조 선택과 샘 손실로 대체된 첫날 → `aren-session-01` § 진행 기록 — 소턴; `aren-session-01` § 세계의 다른 움직임 · `ing-20261103-low-cape-observer-session`
+- 두 해안 붕괴와 세 생존자의 갈등으로 시작하는 새 첫 장 → `aren-session-01` § 소설 — 닫아야 하는 바다 · `ing-20261103-aren-story-rewrite`
+- 자율적인 구조 시도가 남긴 개인의 부상과 마을의 물 손실 → `aren-session-01` § 진행 기록 — 소턴; `aren-sheet` § 성장 기록 · `ing-20261103-aren-story-rewrite`
+- 서로 독립적으로 판단하는 여러 행위자와 제한된 인식 → `aren-session-01` § 세계의 다른 움직임; `aren-sheet` § 인식 장부 · `ing-20261103-aren-story-rewrite`
+- 적은 인구 때문에 큰 다툼을 대리인의 겨룸과 맹약으로 좁히는 관습 → `scenario-great-crossing` § 왜 이 세계에서는 결투로 다투는가 · `ing-20261103-great-crossing-scenario`
+- 맞섬: 관계의 힘으로 겨루며 장소·날·건 것이 승패를 가름 → `scenario-great-crossing` § 맞섬의 방식 · `ing-20261103-great-crossing-scenario`
+- 큰 건넘: 두 태양이 가장 가까워지는 철에만 넓게 열리는 행성 간 길 → `scenario-great-crossing` § 무대: 열두 여울과 큰 건넘 · `ing-20261103-great-crossing-scenario`
+- 길의 지기가 평생의 관계를 대를 이어 물려줌 → `scenario-great-crossing` § 무대: 열두 여울과 큰 건넘 · `ing-20261103-great-crossing-scenario`
+- 악재와 호재가 만나는 네 복합 시나리오 → `route-era-compound-scenarios` § 진행자용 — 인물들은 모름 · `ing-20261106-compound-scenarios`
+- 악재 둘이 만나는 세 복합 시나리오 → `route-era-compound-scenarios` § 진행자용 — 인물들은 모름 · `ing-20261106-compound-scenarios`
+- 복합 사건에서 대세션과 소세션의 독립적 파생 → `route-era-compound-scenarios` § 샘플에서 실제 세션을 열기 전 · `ing-20261106-compound-scenarios`
+- 소엘 세션 방식으로 진행하는 인물 중심 용사물 → `first-crowns-play` § 누가 무엇을 움직이는가; `first-crowns-era` § 캠페인의 범위와 진행의 약속 · `ing-20261108-first-crowns-campaign`
+- 연결되지만 강제 순서가 없는 네 초기 모험 → `first-crowns-missions` § 1. 서쪽 지킴돌이 비었을 때; `first-crowns-missions` § 4. 숲이 돌려주지 않은 칼 · `ing-20261108-first-crowns-campaign`
+- 진행자 비밀과 제3세력의 자율적 시계 및 발견 경로 → `first-crowns-fronts` § S0의 시점과 시작하기 전에 이미 일어난 일; `first-crowns-fronts` § 독립 세력의 목적·지식·행동 시계 · `ing-20261108-first-crowns-campaign`
+- 아렌의 확인된 역량과 미확인 능력 분리 → `aren-sheet` § 고유 능력의 발견 상태 (개고) · `ing-20261218-later-agency`
+- 마왕 대턴의 주민 독립 행위 → `demon-epoch-framework` § 마왕만이 시대를 만드는 것은 아니다 · `ing-20261218-other-histories`
+- 문턱골 판정 규칙 개정 → `first-crowns-play` § 판정과 비용 — 원본에서 지키는 것 · `ing-20261218-other-histories`
+- 열두 여울의 국소적 맞섬 → `scenario-great-crossing` § 왜 이 세계에서는 결투로 다투는가 · `ing-20261218-other-histories`
+- 개별 능력과 발견 및 정보 상태의 사전 잠금 → `double-ridge-roster` § 읽는 법 · `ing-20261219-white-ledge-double-ridge`
+- 참가자 60명 전원의 180개 능력과 개인 목적 → `double-ridge-roster` § 옛길 평의회 측 — 34명; `double-ridge-roster` § 새역 공동체 측 — 26명 · `ing-20261219-white-ledge-double-ridge`
+- 두등 분쟁의 개전 전 상태 → `double-ridge-s00` § 시기와 상황 · `ing-20261219-white-ledge-double-ridge`
+- 공간과 인물 상태를 먼저 잠그고 시간·상호작용을 누적하는 진행 → `double-ridge-s01` § 시간과 공간의 운영 · `ing-20261219-double-ridge-s01`
+- 두등 60인 전원 배치와 첫 여섯 분의 상태 → `double-ridge-s01` § 전원 위치 장부 · `ing-20261219-double-ridge-s01`
+- 미발견 능력의 우발적 발현과 재현의 구별 → `double-ridge-s01` § S01 — 정오 +2분; `double-ridge-s01` § S02 — 정오 +4분 · `ing-20261219-double-ridge-s01`
+- 상태 계산과 서술 판단의 분리 → `double-ridge-s02` § 계산과 서술의 분리 · `ing-20261219-double-ridge-s02`
+- 두등 8~24분의 시간 누적 → `double-ridge-s02` § 사건과 판정의 실행 기록 · `ing-20261219-double-ridge-s02`
+- 실행 함수 및 재생 가능한 체크포인트 → `double-ridge-engine` § 정오 24분 체크포인트 · `ing-20261219-double-ridge-s02`
+- 능력에 한정하지 않는 일상과 정치의 시간 누적 → `double-ridge-s03` § 진행의 범위 · `ing-20261219-double-ridge-s03`
+- 두등 26~60분 사건과 상태 → `double-ridge-s03` § 사건과 판정; `double-ridge-engine` § 정오 60분 체크포인트 · `ing-20261219-double-ridge-s03`
+- 가변 시간과 지속 작업·외곽 경계의 상태 관리 → `double-ridge-s04` § 가변 시간과 지속 작업 · `ing-20261219-double-ridge-s04`
+- 두등 62~140분의 실행 기록과 체크포인트 → `double-ridge-s04` § 사건과 판정; `double-ridge-engine` § 정오 140분 체크포인트 · `ing-20261219-double-ridge-s04`
+- 두등 +150~220분 사건과 상태 → `double-ridge-s05` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s05`
+- 다른 세션에서 재개 가능한 최신 체크포인트 → `double-ridge-resume` § 재개 원칙 · `ing-20261219-double-ridge-s05`
+- 두등 +230~340분 실행과 종료 상태 → `double-ridge-s06` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s06`
+- 첫날 밤과 둘째 날 오전 사건 및 상태 → `double-ridge-s07` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s07`
+- 둘째 날 오후 2시까지 사건 및 상태 → `double-ridge-s08` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s08`
+- 둘째 날 오후부터 셋째 날 오전 6시까지 → `double-ridge-s09` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s09`
+- 셋째 날 오전 6시부터 넷째 날 오전 6시까지 → `double-ridge-s10` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s10`
+- 넷째 날 오전 6시부터 다섯째 날 오전 6시까지 → `double-ridge-s11` § 사건과 판정; `double-ridge-roster` § 넷째 날 합류 인물; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s11`
+- 다섯째 날 오전 6시부터 여섯째 날 오전 6시까지 → `double-ridge-s12` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s12`
+- 여섯째 날 오전 6시부터 일곱째 날 오전 6시까지 → `double-ridge-s13` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s13`
+- 일곱째 날 오전 6시부터 여덟째 날 오전 6시까지 → `double-ridge-s14` § 사건과 판정; `double-ridge-roster` § 바깥 인물 명부; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s14`
+- 여덟째 날 오전 6시부터 아홉째 날 오전 6시까지 → `double-ridge-s15` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s15`
+- 아홉째 날 오전 6시부터 열째 날 오전 6시까지 → `double-ridge-s16` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s16`
+- 셋째 날부터 열째 날까지 재현 검증과 작용 정정 → `double-ridge-review-01` § 실제 검증; `double-ridge-review-01` § 실제 장면의 정정 · `ing-20261219-double-ridge-review-01`
+- 생활·현안 점검과 사이, 보정 근거를 반영한 개작 → `double-ridge-review-01` § 실행 구조의 개작; `double-ridge-resume` § 열째 날 개작 — 우선 적용 · `ing-20261219-double-ridge-review-01`
+- 두등 병렬 생활 재실행과 구조적 한계 수정 → `double-ridge-recast-02` § 실제 변화 사건; `double-ridge-parallel-engine` § 실행 함수; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-recast-02`
+- A03 운반·생활·관계 기예 진행 → `double-ridge-recast-03` § 실제 변화 사건; `double-ridge-parallel-a03` § 실행 함수; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-recast-03`
+- A04 운반·하역·소개 진행 → `double-ridge-recast-04` § 실제 변화 사건; `double-ridge-parallel-a04` § 실행 함수; `double-ridge-resume` § 최신 종료 상태 · `ing-20261220-double-ridge-recast-04`
+- 두등 실험 목적과 다음 진행자 인수 절차 → `double-ridge-why-and-handoff` § 왜 이 시뮬레이션을 하는가; `double-ridge-resume` § 먼저 읽기 · `ing-20261220-double-ridge-handoff`
+- 대화의 핵심 도식 SVG 복원 → `double-ridge-diagrams` § 현장과 두 날의 공통 역사; `double-ridge-recast-03` § 핵심 도식; `double-ridge-recast-04` § 핵심 도식; `double-ridge-s09` § 핵심 도식 · `ing-20261220-double-ridge-handoff`
+- A05 실제 생활 선택 모듈과 연속 진행 → `double-ridge-recast-05` § 실제 변화 사건; `double-ridge-parallel-a05` § 실행 함수; `double-ridge-resume` § 최신 종료 상태 · `ing-20261220-double-ridge-recast-05`
+- A06 사회적 인과 및 개인별 AI 서사 스포트라이트 → `double-ridge-recast-06` § 실제 변화 사건; `double-ridge-parallel-a06` § 실행 함수; `double-ridge-resume` § 최신 종료 상태 · `ing-20261220-double-ridge-recast-06`
+- A06 28~30일의 연속 진행과 31일 재개 상태 → `double-ridge-recast-06-days-28-30` § 서른한째 날 아침에 넘기는 것; `double-ridge-resume` § 최신 종료 상태 · `ing-20261220-double-ridge-a06-days-28-30`
+- 같은 합주의 재시도 비동의 및 누에 자신의 배분 경험 → `double-ridge-recast-06-days-28-30` § 다시 그 음을 맞출 것인가; `double-ridge-recast-06-days-28-30` § 자기 몫을 놓친 운반비 관리자 · `ing-20261220-double-ridge-a06-days-28-30`
+- A07 헌법과 실행 구조: 걸린 것, 흔적, 이유 있는 의지, 세계의 시계 → `double-ridge-a07-design` § 헌법; `double-ridge-a07-design` § 실행 구조 · `ing-20261220-double-ridge-a07`
+- A07 31~36일 진행: 문턱돌 복원, 공동금 소진, 첫 외지인 맡김 계약, 떠남과 남음 → `double-ridge-recast-07` § 엿새의 줄기; `double-ridge-recast-07` § 서른일곱째 날 아침에 넘기는 것 · `ing-20261220-double-ridge-a07`
+- 37일 아침 재개 상태와 다음 실행 절차 → `double-ridge-resume` § 최신 종료 상태; `double-ridge-resume` § 다음 실행 · `ing-20261220-double-ridge-a07`
+- 동쪽 상단 고람·유나의 능력 잠금 → `double-ridge-roster` § 바깥 인물 명부 · `ing-20261220-double-ridge-a07`
+- A08 헌법: 욕망 먼저, 굴린 기질, 원한과 위협의 전파, 기록하는 진행자 → `double-ridge-a08-design` § 헌법; `double-ridge-a08-design` § 욕망 먼저 · `ing-20261220-double-ridge-a08`
+- 시험판 두 번과 정본 39일 뒤의 보정(A08.1) → `double-ridge-a08-design` § 보정의 기록 · `ing-20261220-double-ridge-a08`
+- A08 37~41일 진행: 원본 열람, 공방 다툼, 말의 갈피, 첫눈, 선언과 창고 → `double-ridge-recast-08` § 다섯 날의 도미노; `double-ridge-recast-08` § 마흔둘째 날 아침에 넘기는 것 · `ing-20261220-double-ridge-a08`
+- 42일 아침 재개 상태와 다음 실행 절차 → `double-ridge-resume` § 최신 종료 상태; `double-ridge-resume` § 다음 실행 · `ing-20261220-double-ridge-a08`
+- A08.2 보정: 편의 무게와 굶주림을 행동의 근거로 → `double-ridge-a08-design` § 보정의 기록 · `ing-20261220-double-ridge-a08-2`
+- A08 42~46일 진행: 창고 점거, 선언, 포위, 마론의 위중, 짐짝 → `double-ridge-recast-09` § 다섯 날의 도미노; `double-ridge-recast-09` § 마흔일곱째 날 아침에 넘기는 것 · `ing-20261220-double-ridge-a08-2`
+- 47일 아침 재개 상태 → `double-ridge-resume` § 최신 종료 상태 · `ing-20261220-double-ridge-a08-2`
 
 ## 사물·개념 (67)
 
@@ -95,75 +167,6 @@
 - 행위자별 반응과 위협 변화의 미실현 인과 사례 → `regional-threats` § 지역의 관계가 바뀔 때 — 진행자용 사례 · `ing-20261105-regional-life`
 - 기존 위해체 목록의 비대표성과 새 계통·역사에 대한 개방 → `hostile-beings` § 이 목록이 세계를 채우지는 않는다; `regional-threats` § 이어서 정할 것 · `ing-20261105-regional-life`
 - 비인간 독립 생활의 서술 → `nonhuman-histories` § 누가 자신의 역사를 갖는가 · `ing-20261218-other-histories`
-
-## 롤플레잉 (64)
-
-분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
-
-- 아렌의 초기 역량과 지식의 한계, 생업과 마법 → `aren-sheet` § 확인된 역량; `aren-sheet` § 인식 장부 · `ing-20261103-low-cape-observer-session`
-- 아렌 첫 시범 서사의 전면 개편에 따라 구조 선택과 샘 손실로 대체된 첫날 → `aren-session-01` § 진행 기록 — 소턴; `aren-session-01` § 세계의 다른 움직임 · `ing-20261103-low-cape-observer-session`
-- 두 해안 붕괴와 세 생존자의 갈등으로 시작하는 새 첫 장 → `aren-session-01` § 소설 — 닫아야 하는 바다 · `ing-20261103-aren-story-rewrite`
-- 자율적인 구조 시도가 남긴 개인의 부상과 마을의 물 손실 → `aren-session-01` § 진행 기록 — 소턴; `aren-sheet` § 성장 기록 · `ing-20261103-aren-story-rewrite`
-- 서로 독립적으로 판단하는 여러 행위자와 제한된 인식 → `aren-session-01` § 세계의 다른 움직임; `aren-sheet` § 인식 장부 · `ing-20261103-aren-story-rewrite`
-- 적은 인구 때문에 큰 다툼을 대리인의 겨룸과 맹약으로 좁히는 관습 → `scenario-great-crossing` § 왜 이 세계에서는 결투로 다투는가 · `ing-20261103-great-crossing-scenario`
-- 맞섬: 관계의 힘으로 겨루며 장소·날·건 것이 승패를 가름 → `scenario-great-crossing` § 맞섬의 방식 · `ing-20261103-great-crossing-scenario`
-- 큰 건넘: 두 태양이 가장 가까워지는 철에만 넓게 열리는 행성 간 길 → `scenario-great-crossing` § 무대: 열두 여울과 큰 건넘 · `ing-20261103-great-crossing-scenario`
-- 길의 지기가 평생의 관계를 대를 이어 물려줌 → `scenario-great-crossing` § 무대: 열두 여울과 큰 건넘 · `ing-20261103-great-crossing-scenario`
-- 악재와 호재가 만나는 네 복합 시나리오 → `route-era-compound-scenarios` § 진행자용 — 인물들은 모름 · `ing-20261106-compound-scenarios`
-- 악재 둘이 만나는 세 복합 시나리오 → `route-era-compound-scenarios` § 진행자용 — 인물들은 모름 · `ing-20261106-compound-scenarios`
-- 복합 사건에서 대세션과 소세션의 독립적 파생 → `route-era-compound-scenarios` § 샘플에서 실제 세션을 열기 전 · `ing-20261106-compound-scenarios`
-- 소엘 세션 방식으로 진행하는 인물 중심 용사물 → `first-crowns-play` § 누가 무엇을 움직이는가; `first-crowns-era` § 캠페인의 범위와 진행의 약속 · `ing-20261108-first-crowns-campaign`
-- 연결되지만 강제 순서가 없는 네 초기 모험 → `first-crowns-missions` § 1. 서쪽 지킴돌이 비었을 때; `first-crowns-missions` § 4. 숲이 돌려주지 않은 칼 · `ing-20261108-first-crowns-campaign`
-- 진행자 비밀과 제3세력의 자율적 시계 및 발견 경로 → `first-crowns-fronts` § S0의 시점과 시작하기 전에 이미 일어난 일; `first-crowns-fronts` § 독립 세력의 목적·지식·행동 시계 · `ing-20261108-first-crowns-campaign`
-- 아렌의 확인된 역량과 미확인 능력 분리 → `aren-sheet` § 고유 능력의 발견 상태 (개고) · `ing-20261218-later-agency`
-- 마왕 대턴의 주민 독립 행위 → `demon-epoch-framework` § 마왕만이 시대를 만드는 것은 아니다 · `ing-20261218-other-histories`
-- 문턱골 판정 규칙 개정 → `first-crowns-play` § 판정과 비용 — 원본에서 지키는 것 · `ing-20261218-other-histories`
-- 열두 여울의 국소적 맞섬 → `scenario-great-crossing` § 왜 이 세계에서는 결투로 다투는가 · `ing-20261218-other-histories`
-- 개별 능력과 발견 및 정보 상태의 사전 잠금 → `double-ridge-roster` § 읽는 법 · `ing-20261219-white-ledge-double-ridge`
-- 참가자 60명 전원의 180개 능력과 개인 목적 → `double-ridge-roster` § 옛길 평의회 측 — 34명; `double-ridge-roster` § 새역 공동체 측 — 26명 · `ing-20261219-white-ledge-double-ridge`
-- 두등 분쟁의 개전 전 상태 → `double-ridge-s00` § 시기와 상황 · `ing-20261219-white-ledge-double-ridge`
-- 공간과 인물 상태를 먼저 잠그고 시간·상호작용을 누적하는 진행 → `double-ridge-s01` § 시간과 공간의 운영 · `ing-20261219-double-ridge-s01`
-- 두등 60인 전원 배치와 첫 여섯 분의 상태 → `double-ridge-s01` § 전원 위치 장부 · `ing-20261219-double-ridge-s01`
-- 미발견 능력의 우발적 발현과 재현의 구별 → `double-ridge-s01` § S01 — 정오 +2분; `double-ridge-s01` § S02 — 정오 +4분 · `ing-20261219-double-ridge-s01`
-- 상태 계산과 서술 판단의 분리 → `double-ridge-s02` § 계산과 서술의 분리 · `ing-20261219-double-ridge-s02`
-- 두등 8~24분의 시간 누적 → `double-ridge-s02` § 사건과 판정의 실행 기록 · `ing-20261219-double-ridge-s02`
-- 실행 함수 및 재생 가능한 체크포인트 → `double-ridge-engine` § 정오 24분 체크포인트 · `ing-20261219-double-ridge-s02`
-- 능력에 한정하지 않는 일상과 정치의 시간 누적 → `double-ridge-s03` § 진행의 범위 · `ing-20261219-double-ridge-s03`
-- 두등 26~60분 사건과 상태 → `double-ridge-s03` § 사건과 판정; `double-ridge-engine` § 정오 60분 체크포인트 · `ing-20261219-double-ridge-s03`
-- 가변 시간과 지속 작업·외곽 경계의 상태 관리 → `double-ridge-s04` § 가변 시간과 지속 작업 · `ing-20261219-double-ridge-s04`
-- 두등 62~140분의 실행 기록과 체크포인트 → `double-ridge-s04` § 사건과 판정; `double-ridge-engine` § 정오 140분 체크포인트 · `ing-20261219-double-ridge-s04`
-- 두등 +150~220분 사건과 상태 → `double-ridge-s05` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s05`
-- 다른 세션에서 재개 가능한 최신 체크포인트 → `double-ridge-resume` § 재개 원칙 · `ing-20261219-double-ridge-s05`
-- 두등 +230~340분 실행과 종료 상태 → `double-ridge-s06` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s06`
-- 첫날 밤과 둘째 날 오전 사건 및 상태 → `double-ridge-s07` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s07`
-- 둘째 날 오후 2시까지 사건 및 상태 → `double-ridge-s08` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s08`
-- 둘째 날 오후부터 셋째 날 오전 6시까지 → `double-ridge-s09` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s09`
-- 셋째 날 오전 6시부터 넷째 날 오전 6시까지 → `double-ridge-s10` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s10`
-- 넷째 날 오전 6시부터 다섯째 날 오전 6시까지 → `double-ridge-s11` § 사건과 판정; `double-ridge-roster` § 넷째 날 합류 인물; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s11`
-- 다섯째 날 오전 6시부터 여섯째 날 오전 6시까지 → `double-ridge-s12` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s12`
-- 여섯째 날 오전 6시부터 일곱째 날 오전 6시까지 → `double-ridge-s13` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s13`
-- 일곱째 날 오전 6시부터 여덟째 날 오전 6시까지 → `double-ridge-s14` § 사건과 판정; `double-ridge-roster` § 바깥 인물 명부; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s14`
-- 여덟째 날 오전 6시부터 아홉째 날 오전 6시까지 → `double-ridge-s15` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s15`
-- 아홉째 날 오전 6시부터 열째 날 오전 6시까지 → `double-ridge-s16` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s16`
-- 셋째 날부터 열째 날까지 재현 검증과 작용 정정 → `double-ridge-review-01` § 실제 검증; `double-ridge-review-01` § 실제 장면의 정정 · `ing-20261219-double-ridge-review-01`
-- 생활·현안 점검과 사이, 보정 근거를 반영한 개작 → `double-ridge-review-01` § 실행 구조의 개작; `double-ridge-resume` § 열째 날 개작 — 우선 적용 · `ing-20261219-double-ridge-review-01`
-- 두등 병렬 생활 재실행과 구조적 한계 수정 → `double-ridge-recast-02` § 실제 변화 사건; `double-ridge-parallel-engine` § 실행 함수; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-recast-02`
-- A03 운반·생활·관계 기예 진행 → `double-ridge-recast-03` § 실제 변화 사건; `double-ridge-parallel-a03` § 실행 함수; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-recast-03`
-- A04 운반·하역·소개 진행 → `double-ridge-recast-04` § 실제 변화 사건; `double-ridge-parallel-a04` § 실행 함수; `double-ridge-resume` § 최신 종료 상태 · `ing-20261220-double-ridge-recast-04`
-- 두등 실험 목적과 다음 진행자 인수 절차 → `double-ridge-why-and-handoff` § 왜 이 시뮬레이션을 하는가; `double-ridge-resume` § 먼저 읽기 · `ing-20261220-double-ridge-handoff`
-- 대화의 핵심 도식 SVG 복원 → `double-ridge-diagrams` § 현장과 두 날의 공통 역사; `double-ridge-recast-03` § 핵심 도식; `double-ridge-recast-04` § 핵심 도식; `double-ridge-s09` § 핵심 도식 · `ing-20261220-double-ridge-handoff`
-- A05 실제 생활 선택 모듈과 연속 진행 → `double-ridge-recast-05` § 실제 변화 사건; `double-ridge-parallel-a05` § 실행 함수; `double-ridge-resume` § 최신 종료 상태 · `ing-20261220-double-ridge-recast-05`
-- A06 사회적 인과 및 개인별 AI 서사 스포트라이트 → `double-ridge-recast-06` § 실제 변화 사건; `double-ridge-parallel-a06` § 실행 함수; `double-ridge-resume` § 최신 종료 상태 · `ing-20261220-double-ridge-recast-06`
-- A06 28~30일의 연속 진행과 31일 재개 상태 → `double-ridge-recast-06-days-28-30` § 서른한째 날 아침에 넘기는 것; `double-ridge-resume` § 최신 종료 상태 · `ing-20261220-double-ridge-a06-days-28-30`
-- 같은 합주의 재시도 비동의 및 누에 자신의 배분 경험 → `double-ridge-recast-06-days-28-30` § 다시 그 음을 맞출 것인가; `double-ridge-recast-06-days-28-30` § 자기 몫을 놓친 운반비 관리자 · `ing-20261220-double-ridge-a06-days-28-30`
-- A07 헌법과 실행 구조: 걸린 것, 흔적, 이유 있는 의지, 세계의 시계 → `double-ridge-a07-design` § 헌법; `double-ridge-a07-design` § 실행 구조 · `ing-20261220-double-ridge-a07`
-- A07 31~36일 진행: 문턱돌 복원, 공동금 소진, 첫 외지인 맡김 계약, 떠남과 남음 → `double-ridge-recast-07` § 엿새의 줄기; `double-ridge-recast-07` § 서른일곱째 날 아침에 넘기는 것 · `ing-20261220-double-ridge-a07`
-- 37일 아침 재개 상태와 다음 실행 절차 → `double-ridge-resume` § 최신 종료 상태; `double-ridge-resume` § 다음 실행 · `ing-20261220-double-ridge-a07`
-- 동쪽 상단 고람·유나의 능력 잠금 → `double-ridge-roster` § 바깥 인물 명부 · `ing-20261220-double-ridge-a07`
-- A08 헌법: 욕망 먼저, 굴린 기질, 원한과 위협의 전파, 기록하는 진행자 → `double-ridge-a08-design` § 헌법; `double-ridge-a08-design` § 욕망 먼저 · `ing-20261220-double-ridge-a08`
-- 시험판 두 번과 정본 39일 뒤의 보정(A08.1) → `double-ridge-a08-design` § 보정의 기록 · `ing-20261220-double-ridge-a08`
-- A08 37~41일 진행: 원본 열람, 공방 다툼, 말의 갈피, 첫눈, 선언과 창고 → `double-ridge-recast-08` § 다섯 날의 도미노; `double-ridge-recast-08` § 마흔둘째 날 아침에 넘기는 것 · `ing-20261220-double-ridge-a08`
-- 42일 아침 재개 상태와 다음 실행 절차 → `double-ridge-resume` § 최신 종료 상태; `double-ridge-resume` § 다음 실행 · `ing-20261220-double-ridge-a08`
 
 ## 사건 (28)
 

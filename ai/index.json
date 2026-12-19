@@ -7,7 +7,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 182,
+  "document_count": 183,
   "documents": [
     {
       "id": "welcome",
@@ -5114,9 +5114,9 @@
         "시뮬레이션",
         "체크포인트"
       ],
-      "summary": "42일 아침의 상태, A08 재현과 다음 실행 절차.",
+      "summary": "47일 아침의 상태, A08 재현과 다음 실행 절차.",
       "review_state": "unassessed",
-      "review_label": "활성 A08 · 정본 미채택",
+      "review_label": "활성 A08.2 · 정본 미채택",
       "last_updated_on": "2026-12-20",
       "last_enriched_on": "2026-12-20",
       "related_ids": [
@@ -5152,7 +5152,8 @@
         "double-ridge-a07-design",
         "double-ridge-recast-07",
         "double-ridge-a08-design",
-        "double-ridge-recast-08"
+        "double-ridge-recast-08",
+        "double-ridge-recast-09"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-resume.md",
@@ -5961,7 +5962,8 @@
         "double-ridge-resume",
         "double-ridge-why-and-handoff",
         "double-ridge-roster",
-        "causal-roleplay"
+        "causal-roleplay",
+        "double-ridge-recast-09"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-a08-design.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-a08-design.md",
@@ -5989,12 +5991,40 @@
         "double-ridge-a08-design",
         "double-ridge-recast-07",
         "double-ridge-resume",
-        "double-ridge-roster"
+        "double-ridge-roster",
+        "double-ridge-recast-09"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-08.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-recast-08.md",
       "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-recast-08/",
       "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-recast-08"
+    },
+    {
+      "id": "double-ridge-recast-09",
+      "title": "두등 공동역 — 마흔둘째 날부터 마흔일곱째 날 새벽 A08.2",
+      "aliases": [
+        "A08 42~46일"
+      ],
+      "category": "롤플레잉",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "A08"
+      ],
+      "summary": "42~46일: 창고 점거와 공동 재산 선언, 포위, 마론의 위중, 굶주린 점거자들이 외지인의 짐을 먹기까지.",
+      "review_state": "unassessed",
+      "review_label": "활성 A08.2 · 정본 미채택",
+      "last_updated_on": "2026-12-20",
+      "last_enriched_on": null,
+      "related_ids": [
+        "double-ridge-a08-design",
+        "double-ridge-recast-08",
+        "double-ridge-resume"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-09.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-recast-09.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-recast-09/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-recast-09"
     }
   ]
 }

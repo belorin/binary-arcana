@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-recast-08` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-recast-08.md](../../../wiki/double-ridge-recast-08.md) · 6,480자 · 절 7개
+- id: `double-ridge-recast-08` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-recast-08.md](../../../wiki/double-ridge-recast-08.md) · 6,526자 · 절 7개
 - 별칭: A08 첫 다섯 날
 - 요약: 37~41일: 원본 열람에서 공방 몸싸움, 말의 갈피의 휴전, 첫눈, 허가서와 문간, 선언 전날의 창고 계획까지.
 - 태그: 두등, 시뮬레이션, A08
 - 수정일: 2026-12-20 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `double-ridge-a08-design`, `double-ridge-recast-07`, `double-ridge-resume`, `double-ridge-roster`
+- 관련 문서: `double-ridge-a08-design`, `double-ridge-recast-07`, `double-ridge-resume`, `double-ridge-roster`, `double-ridge-recast-09`
 
 ## 절 목차
 
@@ -20,7 +20,7 @@
 - 서른아홉째 날 — 문간, 갈피, 혼자 들어간 사람 · L39–51 · 1,287자 · `f81ee111` — 끌림. 새벽, 소문이 동쪽 생활권에 닿았다.
 - 마흔째 날 — 첫눈, 허가서, 문간의 두 사람 · L53–65 · 903자 · `1dd38a5a` — 첫눈. 새벽에 고개가 닫혔다.
 - 마흔한째 날 — 거절과 선언, 창고 · L67–75 · 694자 · `2f61e917` — 봄까지 기다리라는 답.
-- 마흔둘째 날 아침에 넘기는 것 · L77–86 · 560자 · `5be9f8d7` — +58680분, 마흔둘째 날 오전 6시.
+- 마흔둘째 날 아침에 넘기는 것 · L77–88 · 606자 · `d7f94d66` — +58680분, 마흔둘째 날 오전 6시.
 
 ## 장부에 기록된 반영 지식
 

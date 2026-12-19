@@ -11,7 +11,7 @@
     "challenges": "반론 제기",
     "supports": "논거 제공"
   },
-  "edge_count": 1344,
+  "edge_count": 1350,
   "edges": [
     {
       "from": "welcome",
@@ -6962,6 +6962,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-resume",
+      "to": "double-ridge-recast-09",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-s06",
       "to": "double-ridge-s00",
       "type": "related_to",
@@ -7880,6 +7886,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-a08-design",
+      "to": "double-ridge-recast-09",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-recast-08",
       "to": "double-ridge-a08-design",
       "type": "related_to",
@@ -7900,6 +7912,30 @@
     {
       "from": "double-ridge-recast-08",
       "to": "double-ridge-roster",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-recast-08",
+      "to": "double-ridge-recast-09",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-recast-09",
+      "to": "double-ridge-a08-design",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-recast-09",
+      "to": "double-ridge-recast-08",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-recast-09",
+      "to": "double-ridge-resume",
       "type": "related_to",
       "basis": "manifest.related"
     },

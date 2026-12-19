@@ -5091,9 +5091,9 @@
       "id": "double-ridge-resume",
       "title": "두등 공동역 분쟁 — 최신 재개 장부",
       "category": "롤플레잉",
-      "status": "활성 A08 · 정본 미채택",
+      "status": "활성 A08.2 · 정본 미채택",
       "updated": "2026-12-20",
-      "summary": "42일 아침의 상태, A08 재현과 다음 실행 절차.",
+      "summary": "47일 아침의 상태, A08 재현과 다음 실행 절차.",
       "tags": [
         "두등",
         "시뮬레이션",
@@ -5133,7 +5133,8 @@
         "double-ridge-a07-design",
         "double-ridge-recast-07",
         "double-ridge-a08-design",
-        "double-ridge-recast-08"
+        "double-ridge-recast-08",
+        "double-ridge-recast-09"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5940,7 +5941,8 @@
         "double-ridge-resume",
         "double-ridge-why-and-handoff",
         "double-ridge-roster",
-        "causal-roleplay"
+        "causal-roleplay",
+        "double-ridge-recast-09"
       ],
       "aliases": [
         "A08 설계"
@@ -5968,10 +5970,38 @@
         "double-ridge-a08-design",
         "double-ridge-recast-07",
         "double-ridge-resume",
-        "double-ridge-roster"
+        "double-ridge-roster",
+        "double-ridge-recast-09"
       ],
       "aliases": [
         "A08 첫 다섯 날"
+      ],
+      "review_state": "unassessed",
+      "last_enriched_on": null
+    },
+    {
+      "path": "wiki/double-ridge-recast-09.md",
+      "publish": true,
+      "order": 171,
+      "id": "double-ridge-recast-09",
+      "title": "두등 공동역 — 마흔둘째 날부터 마흔일곱째 날 새벽 A08.2",
+      "category": "롤플레잉",
+      "status": "활성 A08.2 · 정본 미채택",
+      "updated": "2026-12-20",
+      "summary": "42~46일: 창고 점거와 공동 재산 선언, 포위, 마론의 위중, 굶주린 점거자들이 외지인의 짐을 먹기까지.",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "A08"
+      ],
+      "source": "",
+      "related": [
+        "double-ridge-a08-design",
+        "double-ridge-recast-08",
+        "double-ridge-resume"
+      ],
+      "aliases": [
+        "A08 42~46일"
       ],
       "review_state": "unassessed",
       "last_enriched_on": null

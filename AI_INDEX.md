@@ -443,8 +443,8 @@
 - **[두등 공동역 분쟁 — 오후 2시 20분부터 3시 40분](wiki/double-ridge-s05.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +220분 · 정본 미채택
   - 확인서 명의, 창고 권한, 수선 자재와 외곽 생활권 도착.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s05/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s05.md)
-- **[두등 공동역 분쟁 — 최신 재개 장부](wiki/double-ridge-resume.md)** · 수정: 2026-12-20 · 상태: 활성 A08 · 정본 미채택
-  - 42일 아침의 상태, A08 재현과 다음 실행 절차.
+- **[두등 공동역 분쟁 — 최신 재개 장부](wiki/double-ridge-resume.md)** · 수정: 2026-12-20 · 상태: 활성 A08.2 · 정본 미채택
+  - 47일 아침의 상태, A08 재현과 다음 실행 절차.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-resume/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md)
 - **[두등 공동역 분쟁 — 오후 3시 40분부터 5시 40분](wiki/double-ridge-s06.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +340분 · 정본 미채택
   - 오후 3시40분~5시40분 창고 열쇠·목재 지급·임시 안전 작업·회의 종료.
@@ -536,6 +536,9 @@
 - **[두등 공동역 — 서른일곱째 날부터 마흔둘째 날 새벽 A08](wiki/double-ridge-recast-08.md)** · 별칭: A08 첫 다섯 날 · 수정: 2026-12-20 · 상태: 활성 A08 · 정본 미채택
   - 37~41일: 원본 열람에서 공방 몸싸움, 말의 갈피의 휴전, 첫눈, 허가서와 문간, 선언 전날의 창고 계획까지.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-08/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-08.md)
+- **[두등 공동역 — 마흔둘째 날부터 마흔일곱째 날 새벽 A08.2](wiki/double-ridge-recast-09.md)** · 별칭: A08 42~46일 · 수정: 2026-12-20 · 상태: 활성 A08.2 · 정본 미채택
+  - 42~46일: 창고 점거와 공동 재산 선언, 포위, 마론의 위중, 굶주린 점거자들이 외지인의 짐을 먹기까지.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-09/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-09.md)
 
 ## 대국 기록
 

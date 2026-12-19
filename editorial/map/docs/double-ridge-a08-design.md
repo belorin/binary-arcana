@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-a08-design` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-a08-design.md](../../../wiki/double-ridge-a08-design.md) · 4,427자 · 절 11개
+- id: `double-ridge-a08-design` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-a08-design.md](../../../wiki/double-ridge-a08-design.md) · 5,576자 · 절 11개
 - 별칭: A08 설계
 - 요약: 욕망 먼저·굴린 기질·원한과 위협의 전파·기록하는 진행자로 다시 짠 A08의 헌법, 보정 기록, 실행 구조와 한계.
 - 태그: 두등, 시뮬레이션, 설계
 - 수정일: 2026-12-20 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `double-ridge-recast-08`, `double-ridge-a07-design`, `double-ridge-resume`, `double-ridge-why-and-handoff`, `double-ridge-roster`, `causal-roleplay`
+- 관련 문서: `double-ridge-recast-08`, `double-ridge-a07-design`, `double-ridge-resume`, `double-ridge-why-and-handoff`, `double-ridge-roster`, `causal-roleplay`, `double-ridge-recast-09`
 
 ## 절 목차
 
@@ -22,9 +22,9 @@
 - 아는 만큼의 세계 · L41–43 · 152자 · `f50d225e` — 대상의 상태가 바뀌면, 그것을 아는 사람의 걸린 것에 깃발이 선다.
 - 세계는 증폭한다 · L45–47 · 129자 · `6d278fdf` — 서리와 첫눈은 사람을 달래지 않는다.
 - 폭력도 인과다 · L49–51 · 163자 · `b2e93290` — 밀침, 몸싸움, 부상, 죽음은 조건이 맞으면 성립한다.
-- 보정의 기록 · L53–70 · 987자 · `3a3f4851` — 사용자의 제안에 따라, 고칠 것을 찾으면 시험판을 굴려 고친 뒤 정본을 이어 가는 순서로 진행했다.
-- 실행 구조 · L72–77 · 795자 · `df06e80f` — engine.mjs, run.mjs, lock.json
-- 남은 한계 · L79–84 · 277자 · `38e69032` — 편의 걸린 것이 원한을 따라 오르기만 해서, 여러 사람이 상한 10에 닿았다.
+- 보정의 기록 · L53–78 · 1,855자 · `5913bcbf` — 사용자의 제안에 따라, 고칠 것을 찾으면 시험판을 굴려 고친 뒤 정본을 이어 가는 순서로 진행했다.
+- 실행 구조 · L80–85 · 795자 · `df06e80f` — engine.mjs, run.mjs, lock.json
+- 남은 한계 · L87–98 · 558자 · `fcc814a1` — 편의 걸린 것이 원한을 따라 오르기만 해서, 여러 사람이 상한 10에 닿았다.
 
 ## 장부에 기록된 반영 지식
 
@@ -34,3 +34,4 @@
   - A08 헌법: 욕망 먼저, 굴린 기질, 원한과 위협의 전파, 기록하는 진행자 · `ing-20261220-double-ridge-a08`
 - **보정의 기록**
   - 시험판 두 번과 정본 39일 뒤의 보정(A08.1) · `ing-20261220-double-ridge-a08`
+  - A08.2 보정: 편의 무게와 굶주림을 행동의 근거로 · `ing-20261220-double-ridge-a08-2`

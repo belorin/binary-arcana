@@ -1,0 +1,48 @@
+{
+  "id": "ing-20261220-double-ridge-a08-2",
+  "processed_on": "2026-12-20",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "A08.2 보정: 편의 무게와 굶주림을 행동의 근거로",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-a08-design",
+          "section": "보정의 기록"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "fact",
+      "title": "A08 42~46일 진행: 창고 점거, 선언, 포위, 마론의 위중, 짐짝",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-recast-09",
+          "section": "다섯 날의 도미노"
+        },
+        {
+          "doc_id": "double-ridge-recast-09",
+          "section": "마흔일곱째 날 아침에 넘기는 것"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "fact",
+      "title": "47일 아침 재개 상태",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "최신 종료 상태"
+        }
+      ]
+    }
+  ]
+}
