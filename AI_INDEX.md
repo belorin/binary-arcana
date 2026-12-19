@@ -455,7 +455,7 @@
 - **[두등 공동역 분쟁 — 둘째 날 오전 8시 30분부터 오후 2시](wiki/double-ridge-s08.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +1560분 · 정본 미채택
   - 둘째 날 개인 운반 계약, 공용 공구 대여, 에란의 일거리 기록 및 외곽 이동.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s08/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s08.md)
-- **[두등 공동역 분쟁 — 둘째 날 오후 2시부터 셋째 날 새벽 6시](wiki/double-ridge-s09.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +2520분 · 정본 미채택
+- **[두등 공동역 분쟁 — 둘째 날 오후 2시부터 셋째 날 새벽 6시](wiki/double-ridge-s09.md)** · 수정: 2026-12-20 · 상태: 진행 중 · 정오 +2520분 · 정본 미채택
   - 둘째 날 유리 개봉·공구 대여 및 반환·야간 교대·셋째 날 아침.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s09/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s09.md)
 - **[두등 공동역 분쟁 — 셋째 날 오전 6시부터 넷째 날 새벽 6시](wiki/double-ridge-s10.md)** · 수정: 2026-12-19 · 상태: 종전 비교 분기 · 비활성 · 정본 미채택
@@ -485,24 +485,30 @@
 - **[두등 공동역 분쟁 — 병렬 생활 재실험 A01](wiki/double-ridge-recast-01.md)** · 수정: 2026-12-19 · 상태: 종전 비교 분기 · 비활성 · 정본 미채택
   - 전원 일정 실행의 첫 모형 및 한계.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-01/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-01.md)
-- **[두등 공동역 분쟁 — 병렬 생활 재실험 A02](wiki/double-ridge-recast-02.md)** · 수정: 2026-12-19 · 상태: 활성 재실험 A02 · 정본 미채택
+- **[두등 공동역 분쟁 — 병렬 생활 재실험 A02](wiki/double-ridge-recast-02.md)** · 수정: 2026-12-19 · 상태: 활성 계보 · A02 과거 실행 · 정본 미채택
   - 인물별 선택과 제한 수요·식량·접근 갈등을 반영한 셋째 날부터 열째 날까지의 재실행.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-02/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-02.md)
-- **[두등 공동역 — 병렬 생활 실행 함수](wiki/double-ridge-parallel-engine.md)** · 수정: 2026-12-19 · 상태: 진행자용 · A02 실행 함수
+- **[두등 공동역 — 병렬 생활 실행 함수](wiki/double-ridge-parallel-engine.md)** · 수정: 2026-12-19 · 상태: 진행자용 · A02 과거 재현 자료
   - 고정 시드와 초기 상태, 독립 행동 후보·거래·식량·갈등 및 재현 실행.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-engine/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-engine.md)
-- **[두등 공동역 — 열째 날부터 열셋째 날 새벽 A03](wiki/double-ridge-recast-03.md)** · 수정: 2026-12-19 · 상태: 활성 A03 · 정본 미채택
+- **[두등 공동역 — 열째 날부터 열셋째 날 새벽 A03](wiki/double-ridge-recast-03.md)** · 수정: 2026-12-20 · 상태: 활성 계보 · A03 과거 실행 · 정본 미채택
   - 열째 날부터 열셋째 날 새벽까지 실제 운반과 개인 생활의 진행.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-03/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-03.md)
-- **[두등 공동역 — A03 실행 장부](wiki/double-ridge-parallel-a03.md)** · 수정: 2026-12-19 · 상태: 활성 A03 · 정본 미채택
+- **[두등 공동역 — A03 실행 장부](wiki/double-ridge-parallel-a03.md)** · 수정: 2026-12-19 · 상태: 진행자용 · A03 과거 재현 자료
   - A03 실행 함수, 입력과 결과, 난수 상태.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a03/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-a03.md)
-- **[두등 공동역 — 열셋째 날부터 열일곱째 날 새벽 A04](wiki/double-ridge-recast-04.md)** · 수정: 2026-12-20 · 상태: 활성 A04 · 정본 미채택
+- **[두등 공동역 — 열셋째 날부터 열일곱째 날 새벽 A04](wiki/double-ridge-recast-04.md)** · 수정: 2026-12-20 · 상태: 활성 계보 · A04 인수 시점 · 정본 미채택
   - 열셋째 날부터 열일곱째 날까지 운반·하역·고용 소개의 진행.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-04/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-04.md)
-- **[두등 공동역 — A04 실행 장부](wiki/double-ridge-parallel-a04.md)** · 수정: 2026-12-20 · 상태: 활성 A04 · 정본 미채택
+- **[두등 공동역 — A04 실행 장부](wiki/double-ridge-parallel-a04.md)** · 수정: 2026-12-20 · 상태: 진행자용 · A04 최신 실행 함수 (인수 시점)
   - A04 실행 함수와 입력·결과.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a04/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-a04.md)
+- **[두등 공동역 — 실험의 목적과 다음 진행자 인수 안내](wiki/double-ridge-why-and-handoff.md)** · 수정: 2026-12-20 · 상태: 진행자용 · 정본 미채택
+  - 실험 목적·활성 분기·최소 읽기 순서·재현 절차·새 세션 인수 프롬프트.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-why-and-handoff/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-why-and-handoff.md)
+- **[두등 공동역 — 시뮬레이션 핵심 도식](wiki/double-ridge-diagrams.md)** · 수정: 2026-12-20 · 상태: 진행자용 · 정본 미채택
+  - 공통 초기 역사와 A03·A04의 핵심 SVG 일곱 점.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-diagrams/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-diagrams.md)
 
 ## 대국 기록
 

@@ -2,11 +2,11 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-s09` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-s09.md](../../../wiki/double-ridge-s09.md) · 18,458자 · 절 5개
+- id: `double-ridge-s09` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-s09.md](../../../wiki/double-ridge-s09.md) · 18,602자 · 절 6개
 - 요약: 둘째 날 유리 개봉·공구 대여 및 반환·야간 교대·셋째 날 아침.
 - 태그: 두등, 시뮬레이션, 정치, 생활
-- 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s00`, `double-ridge-s08`, `double-ridge-engine`, `double-ridge-resume`, `double-ridge-s10`
+- 수정일: 2026-12-20 · 실제 증보일: 2026-12-20 · 검토: unassessed
+- 관련 문서: `double-ridge-s00`, `double-ridge-s08`, `double-ridge-engine`, `double-ridge-resume`, `double-ridge-s10`, `double-ridge-diagrams`
 
 ## 절 목차
 
@@ -18,8 +18,11 @@
 - 사건과 판정 · L23–160 · 7,076자 · `e0796cc0` — (표)
 - 종료 상태 · L162–211 · 1,389자 · `c6d22896` — contract: 진위 미결
 - 전원 장부 · L213–276 · 8,563자 · `b39a47c8` — (표)
+- 핵심 도식 · L278–282 · 132자 · `2a9994c4` — 유리 두 장 손상과 정상 반환된 죔틀 — 실제 상태 관찰과 법적 책임은 별개.
 
 ## 장부에 기록된 반영 지식
 
 - **사건과 판정**
   - 둘째 날 오후부터 셋째 날 오전 6시까지 · `ing-20261219-double-ridge-s09`
+- **핵심 도식**
+  - 대화의 핵심 도식 SVG 복원 · `ing-20261220-double-ridge-handoff`

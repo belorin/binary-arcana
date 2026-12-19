@@ -221,6 +221,8 @@
 - [두등 공동역 — A03 실행 장부](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a03/): A03 실행 함수, 입력과 결과, 난수 상태.
 - [두등 공동역 — 열셋째 날부터 열일곱째 날 새벽 A04](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-04/): 열셋째 날부터 열일곱째 날까지 운반·하역·고용 소개의 진행.
 - [두등 공동역 — A04 실행 장부](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a04/): A04 실행 함수와 입력·결과.
+- [두등 공동역 — 실험의 목적과 다음 진행자 인수 안내](https://belorin.github.io/binary-arcana/notes/double-ridge-why-and-handoff/): 실험 목적·활성 분기·최소 읽기 순서·재현 절차·새 세션 인수 프롬프트.
+- [두등 공동역 — 시뮬레이션 핵심 도식](https://belorin.github.io/binary-arcana/notes/double-ridge-diagrams/): 공통 초기 역사와 A03·A04의 핵심 SVG 일곱 점.
 
 ### 대국 기록
 

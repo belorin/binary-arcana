@@ -2,11 +2,11 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-recast-04` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-recast-04.md](../../../wiki/double-ridge-recast-04.md) · 5,306자 · 절 4개
+- id: `double-ridge-recast-04` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-recast-04.md](../../../wiki/double-ridge-recast-04.md) · 5,593자 · 절 5개
 - 요약: 열셋째 날부터 열일곱째 날까지 운반·하역·고용 소개의 진행.
 - 태그: 두등, 시뮬레이션, 병렬 생활
 - 수정일: 2026-12-20 · 실제 증보일: 2026-12-20 · 검토: unassessed
-- 관련 문서: `double-ridge-recast-03`, `double-ridge-parallel-a04`, `double-ridge-resume`
+- 관련 문서: `double-ridge-recast-03`, `double-ridge-parallel-a04`, `double-ridge-resume`, `double-ridge-diagrams`
 
 ## 절 목차
 
@@ -17,8 +17,11 @@
 - 날짜별 진행 · L9–16 · 226자 · `66b7a460` — (표)
 - 실제 변화 사건 · L18–72 · 4,026자 · `000f72a8` — (표)
 - 종료 상태 · L74–76 · 476자 · `281f96f7` — 이번 운반 6건 36인분, 위탁금 잔액 1, 추가 위탁 3건.
+- 핵심 도식 · L78–86 · 275자 · `629c17eb` — 에란의 세 소개 계약.
 
 ## 장부에 기록된 반영 지식
 
 - **실제 변화 사건**
   - A04 운반·하역·소개 진행 · `ing-20261220-double-ridge-recast-04`
+- **핵심 도식**
+  - 대화의 핵심 도식 SVG 복원 · `ing-20261220-double-ridge-handoff`

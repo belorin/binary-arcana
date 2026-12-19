@@ -2,11 +2,11 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-recast-03` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-recast-03.md](../../../wiki/double-ridge-recast-03.md) · 4,616자 · 절 4개
+- id: `double-ridge-recast-03` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-recast-03.md](../../../wiki/double-ridge-recast-03.md) · 4,817자 · 절 5개
 - 요약: 열째 날부터 열셋째 날 새벽까지 실제 운반과 개인 생활의 진행.
 - 태그: 두등, 시뮬레이션, 병렬 생활
-- 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-recast-02`, `double-ridge-parallel-a03`, `double-ridge-resume`
+- 수정일: 2026-12-20 · 실제 증보일: 2026-12-20 · 검토: unassessed
+- 관련 문서: `double-ridge-recast-02`, `double-ridge-parallel-a03`, `double-ridge-resume`, `double-ridge-diagrams`
 
 ## 절 목차
 
@@ -17,8 +17,11 @@
 - 날짜별 진행 · L13–19 · 190자 · `98981ce1` — (표)
 - 실제 변화 사건 · L21–65 · 3,106자 · `becd1caf` — (표)
 - 종료 상태 · L67–69 · 461자 · `9242d341` — 식량 실제 운반 4건, 운반 완료량 24인분.
+- 핵심 도식 · L71–77 · 189자 · `db4f705f` — 최초 식량 운반망: 열두째 날 종료까지 24인분 인도.
 
 ## 장부에 기록된 반영 지식
 
 - **실제 변화 사건**
   - A03 운반·생활·관계 기예 진행 · `ing-20261219-double-ridge-recast-03`
+- **핵심 도식**
+  - 대화의 핵심 도식 SVG 복원 · `ing-20261220-double-ridge-handoff`

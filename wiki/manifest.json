@@ -4831,7 +4831,9 @@
         "double-ridge-recast-03",
         "double-ridge-parallel-a03",
         "double-ridge-recast-04",
-        "double-ridge-parallel-a04"
+        "double-ridge-parallel-a04",
+        "double-ridge-why-and-handoff",
+        "double-ridge-diagrams"
       ],
       "aliases": [
         "두등 공동역 분쟁"
@@ -5119,7 +5121,9 @@
         "double-ridge-recast-03",
         "double-ridge-parallel-a03",
         "double-ridge-recast-04",
-        "double-ridge-parallel-a04"
+        "double-ridge-parallel-a04",
+        "double-ridge-why-and-handoff",
+        "double-ridge-diagrams"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5214,7 +5218,7 @@
       "title": "두등 공동역 분쟁 — 둘째 날 오후 2시부터 셋째 날 새벽 6시",
       "category": "롤플레잉",
       "status": "진행 중 · 정오 +2520분 · 정본 미채택",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "summary": "둘째 날 유리 개봉·공구 대여 및 반환·야간 교대·셋째 날 아침.",
       "tags": [
         "두등",
@@ -5228,11 +5232,12 @@
         "double-ridge-s08",
         "double-ridge-engine",
         "double-ridge-resume",
-        "double-ridge-s10"
+        "double-ridge-s10",
+        "double-ridge-diagrams"
       ],
       "aliases": [],
       "review_state": "unassessed",
-      "last_enriched_on": "2026-12-19"
+      "last_enriched_on": "2026-12-20"
     },
     {
       "path": "wiki/double-ridge-s10.md",
@@ -5500,7 +5505,7 @@
       "id": "double-ridge-recast-02",
       "title": "두등 공동역 분쟁 — 병렬 생활 재실험 A02",
       "category": "롤플레잉",
-      "status": "활성 재실험 A02 · 정본 미채택",
+      "status": "활성 계보 · A02 과거 실행 · 정본 미채택",
       "updated": "2026-12-19",
       "summary": "인물별 선택과 제한 수요·식량·접근 갈등을 반영한 셋째 날부터 열째 날까지의 재실행.",
       "tags": [
@@ -5526,7 +5531,7 @@
       "id": "double-ridge-parallel-engine",
       "title": "두등 공동역 — 병렬 생활 실행 함수",
       "category": "롤플레잉",
-      "status": "진행자용 · A02 실행 함수",
+      "status": "진행자용 · A02 과거 재현 자료",
       "updated": "2026-12-19",
       "summary": "고정 시드와 초기 상태, 독립 행동 후보·거래·식량·갈등 및 재현 실행.",
       "tags": [
@@ -5551,8 +5556,8 @@
       "id": "double-ridge-recast-03",
       "title": "두등 공동역 — 열째 날부터 열셋째 날 새벽 A03",
       "category": "롤플레잉",
-      "status": "활성 A03 · 정본 미채택",
-      "updated": "2026-12-19",
+      "status": "활성 계보 · A03 과거 실행 · 정본 미채택",
+      "updated": "2026-12-20",
       "summary": "열째 날부터 열셋째 날 새벽까지 실제 운반과 개인 생활의 진행.",
       "tags": [
         "두등",
@@ -5563,11 +5568,12 @@
       "related": [
         "double-ridge-recast-02",
         "double-ridge-parallel-a03",
-        "double-ridge-resume"
+        "double-ridge-resume",
+        "double-ridge-diagrams"
       ],
       "aliases": [],
       "review_state": "unassessed",
-      "last_enriched_on": "2026-12-19"
+      "last_enriched_on": "2026-12-20"
     },
     {
       "path": "wiki/double-ridge-parallel-a03.md",
@@ -5576,7 +5582,7 @@
       "id": "double-ridge-parallel-a03",
       "title": "두등 공동역 — A03 실행 장부",
       "category": "롤플레잉",
-      "status": "활성 A03 · 정본 미채택",
+      "status": "진행자용 · A03 과거 재현 자료",
       "updated": "2026-12-19",
       "summary": "A03 실행 함수, 입력과 결과, 난수 상태.",
       "tags": [
@@ -5601,7 +5607,7 @@
       "id": "double-ridge-recast-04",
       "title": "두등 공동역 — 열셋째 날부터 열일곱째 날 새벽 A04",
       "category": "롤플레잉",
-      "status": "활성 A04 · 정본 미채택",
+      "status": "활성 계보 · A04 인수 시점 · 정본 미채택",
       "updated": "2026-12-20",
       "summary": "열셋째 날부터 열일곱째 날까지 운반·하역·고용 소개의 진행.",
       "tags": [
@@ -5613,7 +5619,8 @@
       "related": [
         "double-ridge-recast-03",
         "double-ridge-parallel-a04",
-        "double-ridge-resume"
+        "double-ridge-resume",
+        "double-ridge-diagrams"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5626,7 +5633,7 @@
       "id": "double-ridge-parallel-a04",
       "title": "두등 공동역 — A04 실행 장부",
       "category": "롤플레잉",
-      "status": "활성 A04 · 정본 미채택",
+      "status": "진행자용 · A04 최신 실행 함수 (인수 시점)",
       "updated": "2026-12-20",
       "summary": "A04 실행 함수와 입력·결과.",
       "tags": [
@@ -5639,6 +5646,60 @@
         "double-ridge-recast-04",
         "double-ridge-parallel-a03",
         "double-ridge-resume"
+      ],
+      "aliases": [],
+      "review_state": "unassessed",
+      "last_enriched_on": "2026-12-20"
+    },
+    {
+      "path": "wiki/double-ridge-why-and-handoff.md",
+      "publish": true,
+      "order": 160,
+      "id": "double-ridge-why-and-handoff",
+      "title": "두등 공동역 — 실험의 목적과 다음 진행자 인수 안내",
+      "category": "롤플레잉",
+      "status": "진행자용 · 정본 미채택",
+      "updated": "2026-12-20",
+      "summary": "실험 목적·활성 분기·최소 읽기 순서·재현 절차·새 세션 인수 프롬프트.",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "인수"
+      ],
+      "source": "",
+      "related": [
+        "double-ridge-resume",
+        "double-ridge-s00",
+        "double-ridge-roster",
+        "double-ridge-recast-04",
+        "double-ridge-diagrams",
+        "double-ridge-review-01"
+      ],
+      "aliases": [],
+      "review_state": "unassessed",
+      "last_enriched_on": "2026-12-20"
+    },
+    {
+      "path": "wiki/double-ridge-diagrams.md",
+      "publish": true,
+      "order": 161,
+      "id": "double-ridge-diagrams",
+      "title": "두등 공동역 — 시뮬레이션 핵심 도식",
+      "category": "롤플레잉",
+      "status": "진행자용 · 정본 미채택",
+      "updated": "2026-12-20",
+      "summary": "공통 초기 역사와 A03·A04의 핵심 SVG 일곱 점.",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "인수"
+      ],
+      "source": "",
+      "related": [
+        "double-ridge-why-and-handoff",
+        "double-ridge-s09",
+        "double-ridge-recast-03",
+        "double-ridge-recast-04"
       ],
       "aliases": [],
       "review_state": "unassessed",

@@ -102,3 +102,7 @@ S00의 상태에는 개개인의 작용과 발견 상태, 처음 공유된 정�
 ## 활성 A04 — 열일곱째 날 오전 6시
 
 [A04 기록](./double-ridge-recast-04.md)으로 +22680분까지 진행했다. [최신 재개 장부](./double-ridge-resume.md)를 기준으로 한다.
+
+## 다음 진행자 안내
+
+[실험 목적과 인수 안내](./double-ridge-why-and-handoff.md)를 먼저 읽고 [최신 재개 장부](./double-ridge-resume.md)에서 시작한다. [핵심 도식](./double-ridge-diagrams.md)은 실제 진행의 관계와 조건을 그림으로 보존한다.

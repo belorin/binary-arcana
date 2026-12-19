@@ -74,3 +74,13 @@
 ## 종료 상태
 
 이번 운반 6건 36인분, 위탁금 잔액 1, 추가 위탁 3건. 하역 조사 {"seen":true,"plan":true}, 시험 {"status":"unplanned","invited":[],"consent":[],"result":null}. 명부 소개 3건, 실제 성립 3건. 관계 기예 {"status":"temporary_hold","t":17100,"actors":["H21","S06"],"dice":[5,2],"cost":"손에 남은 당김; 작업을 멈추고 정상 매듭 사용"}. 비엔 피로 2. 발견 101/180, 60명. 기존 일당과 수선의 미결 상태 유지. 고정 시작 상태와 난수로 재실행해 전체 동일, 모형 돈 310→310 보존 확인. 식량 배분 부족은 실제 기아가 아니며 외곽의 실경제와 가족 관계, 대규모 정치조직, 보편 관계 마법은 여전히 제한적 모형이다. [실행 장부](./double-ridge-parallel-a04.md).
+
+## 핵심 도식
+
+![에란의 세 소개 계약. 정치 소속과 실제 노동 관계는 다르다.](./images/double-ridge-a04-eran-network.svg)
+
+![줄과 매듭의 사이 — 잠시 붙듦과 호란의 손에 남은 당김.](./images/double-ridge-a04-rope-relation.svg)
+
+![하역 대안: 현장 조사 완료, 빈 상자 시험 미실행.](./images/double-ridge-a04-transfer.svg)
+
+[도식 모음](./double-ridge-diagrams.md).

@@ -1,0 +1,48 @@
+{
+  "id": "ing-20261220-double-ridge-handoff",
+  "processed_on": "2026-12-20",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "concept",
+      "title": "두등 실험 목적과 다음 진행자 인수 절차",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-why-and-handoff",
+          "section": "왜 이 시뮬레이션을 하는가"
+        },
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "먼저 읽기"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "curation",
+      "title": "대화의 핵심 도식 SVG 복원",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-diagrams",
+          "section": "현장과 두 날의 공통 역사"
+        },
+        {
+          "doc_id": "double-ridge-recast-03",
+          "section": "핵심 도식"
+        },
+        {
+          "doc_id": "double-ridge-recast-04",
+          "section": "핵심 도식"
+        },
+        {
+          "doc_id": "double-ridge-s09",
+          "section": "핵심 도식"
+        }
+      ]
+    }
+  ]
+}

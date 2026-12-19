@@ -274,3 +274,9 @@
 | S24 | 마론 | G | 2 | 정상 | 생활이 이어지는 공방 | interim, crack, wage_open, fund_dispute, avoid_threshold, repair_yes, cold_now, room_question, repair_scope, wood_received, fix_no |
 | S25 | 티온 | V | 1 | 정상 | 새 일거리를 끝낸 저녁 | interim, wage_open, fund_dispute, pay_request, pay_yes, workers_return, paid_none, new_job, private_released, job_partial, old_debt_distinct, book_partial, glass_damage, private_result_known |
 | S26 | 사온 | A | 2 | 정상 | 새 날의 공구 | interim, copies, wage_open, fund_dispute, pay_yes, lease_partial, cross_demands, voice_partial, repair_request, repair_yes, cold_warning, issuer_dispute, note_split, inventory_once, fix_no, next_joint, key_leave_request, key_haren, tools_unassigned, tool_request, tool_yes, book_partial, loan_hold |
+
+## 핵심 도식
+
+![유리 두 장 손상과 정상 반환된 죔틀 — 실제 상태 관찰과 법적 책임은 별개.](./images/double-ridge-day2-glass-and-clamp.svg)
+
+[도식 모음](./double-ridge-diagrams.md).
