@@ -6,7 +6,7 @@
 - 요약: 스물다섯~스물일곱째 날의 실제 사회적 반응과 합주.
 - 태그: 두등, 시뮬레이션, 서사 스포트라이트
 - 수정일: 2026-12-20 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `double-ridge-recast-05`, `double-ridge-parallel-a06`, `double-ridge-resume`, `double-ridge-diagrams`
+- 관련 문서: `double-ridge-recast-05`, `double-ridge-parallel-a06`, `double-ridge-resume`, `double-ridge-diagrams`, `double-ridge-recast-06-days-28-30`
 
 ## 절 목차
 

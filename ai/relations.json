@@ -11,7 +11,7 @@
     "challenges": "반론 제기",
     "supports": "논거 제공"
   },
-  "edge_count": 1305,
+  "edge_count": 1311,
   "edges": [
     {
       "from": "welcome",
@@ -6926,6 +6926,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-resume",
+      "to": "double-ridge-recast-06-days-28-30",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-s06",
       "to": "double-ridge-s00",
       "type": "related_to",
@@ -7652,6 +7658,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-recast-06",
+      "to": "double-ridge-recast-06-days-28-30",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-parallel-a06",
       "to": "double-ridge-parallel-a05",
       "type": "related_to",
@@ -7665,6 +7677,30 @@
     },
     {
       "from": "double-ridge-parallel-a06",
+      "to": "double-ridge-resume",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-parallel-a06",
+      "to": "double-ridge-recast-06-days-28-30",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-recast-06-days-28-30",
+      "to": "double-ridge-recast-06",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-recast-06-days-28-30",
+      "to": "double-ridge-parallel-a06",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-recast-06-days-28-30",
       "to": "double-ridge-resume",
       "type": "related_to",
       "basis": "manifest.related"

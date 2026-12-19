@@ -7,7 +7,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 177,
+  "document_count": 178,
   "documents": [
     {
       "id": "welcome",
@@ -5113,9 +5113,9 @@
         "시뮬레이션",
         "체크포인트"
       ],
-      "summary": "최신 시점·기계 체크포인트·다음 인물별 스포트라이트 안내.",
+      "summary": "31일 아침의 기계 상태와 다음 검토 후보.",
       "review_state": "unassessed",
-      "review_label": "활성 A06 · 정본 미채택",
+      "review_label": "활성 A06 · 두등 시뮬레이션 정본",
       "last_updated_on": "2026-12-20",
       "last_enriched_on": "2026-12-20",
       "related_ids": [
@@ -5146,7 +5146,8 @@
         "double-ridge-recast-05",
         "double-ridge-parallel-a05",
         "double-ridge-recast-06",
-        "double-ridge-parallel-a06"
+        "double-ridge-parallel-a06",
+        "double-ridge-recast-06-days-28-30"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-resume.md",
@@ -5807,7 +5808,8 @@
         "double-ridge-recast-05",
         "double-ridge-parallel-a06",
         "double-ridge-resume",
-        "double-ridge-diagrams"
+        "double-ridge-diagrams",
+        "double-ridge-recast-06-days-28-30"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-06.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-recast-06.md",
@@ -5826,18 +5828,44 @@
       ],
       "summary": "별도 실행 모듈, 기계 상태 및 개인별 서사 스포트라이트.",
       "review_state": "unassessed",
-      "review_label": "활성 계보 · A06 · 정본 미채택",
+      "review_label": "활성 A06 · 실행 장부",
       "last_updated_on": "2026-12-20",
       "last_enriched_on": null,
       "related_ids": [
         "double-ridge-parallel-a05",
         "double-ridge-recast-06",
-        "double-ridge-resume"
+        "double-ridge-resume",
+        "double-ridge-recast-06-days-28-30"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-a06.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-parallel-a06.md",
       "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a06/",
       "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-parallel-a06"
+    },
+    {
+      "id": "double-ridge-recast-06-days-28-30",
+      "title": "두등 공동역 — 스물여덟째 날부터 서른한째 날 새벽 A06",
+      "aliases": [],
+      "category": "롤플레잉",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "서사 스포트라이트"
+      ],
+      "summary": "28~30일의 합주 재시도 비동의와 배분 경험, 31일 아침 재개 상태.",
+      "review_state": "unassessed",
+      "review_label": "활성 계보 · 두등 시뮬레이션 정본",
+      "last_updated_on": "2026-12-20",
+      "last_enriched_on": null,
+      "related_ids": [
+        "double-ridge-recast-06",
+        "double-ridge-parallel-a06",
+        "double-ridge-resume"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-06-days-28-30.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-recast-06-days-28-30.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-recast-06-days-28-30/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-recast-06-days-28-30"
     }
   ]
 }

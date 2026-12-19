@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 317개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 319개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (16)
 
@@ -96,7 +96,7 @@
 - 기존 위해체 목록의 비대표성과 새 계통·역사에 대한 개방 → `hostile-beings` § 이 목록이 세계를 채우지는 않는다; `regional-threats` § 이어서 정할 것 · `ing-20261105-regional-life`
 - 비인간 독립 생활의 서술 → `nonhuman-histories` § 누가 자신의 역사를 갖는가 · `ing-20261218-other-histories`
 
-## 롤플레잉 (54)
+## 롤플레잉 (56)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -154,6 +154,8 @@
 - 대화의 핵심 도식 SVG 복원 → `double-ridge-diagrams` § 현장과 두 날의 공통 역사; `double-ridge-recast-03` § 핵심 도식; `double-ridge-recast-04` § 핵심 도식; `double-ridge-s09` § 핵심 도식 · `ing-20261220-double-ridge-handoff`
 - A05 실제 생활 선택 모듈과 연속 진행 → `double-ridge-recast-05` § 실제 변화 사건; `double-ridge-parallel-a05` § 실행 함수; `double-ridge-resume` § 최신 종료 상태 · `ing-20261220-double-ridge-recast-05`
 - A06 사회적 인과 및 개인별 AI 서사 스포트라이트 → `double-ridge-recast-06` § 실제 변화 사건; `double-ridge-parallel-a06` § 실행 함수; `double-ridge-resume` § 최신 종료 상태 · `ing-20261220-double-ridge-recast-06`
+- A06 28~30일의 연속 진행과 31일 재개 상태 → `double-ridge-recast-06-days-28-30` § 서른한째 날 아침에 넘기는 것; `double-ridge-resume` § 최신 종료 상태 · `ing-20261220-double-ridge-a06-days-28-30`
+- 같은 합주의 재시도 비동의 및 누에 자신의 배분 경험 → `double-ridge-recast-06-days-28-30` § 다시 그 음을 맞출 것인가; `double-ridge-recast-06-days-28-30` § 자기 몫을 놓친 운반비 관리자 · `ing-20261220-double-ridge-a06-days-28-30`
 
 ## 사건 (28)
 

@@ -443,8 +443,8 @@
 - **[두등 공동역 분쟁 — 오후 2시 20분부터 3시 40분](wiki/double-ridge-s05.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +220분 · 정본 미채택
   - 확인서 명의, 창고 권한, 수선 자재와 외곽 생활권 도착.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s05/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s05.md)
-- **[두등 공동역 분쟁 — 최신 재개 장부](wiki/double-ridge-resume.md)** · 수정: 2026-12-20 · 상태: 활성 A06 · 정본 미채택
-  - 최신 시점·기계 체크포인트·다음 인물별 스포트라이트 안내.
+- **[두등 공동역 분쟁 — 최신 재개 장부](wiki/double-ridge-resume.md)** · 수정: 2026-12-20 · 상태: 활성 A06 · 두등 시뮬레이션 정본
+  - 31일 아침의 기계 상태와 다음 검토 후보.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-resume/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md)
 - **[두등 공동역 분쟁 — 오후 3시 40분부터 5시 40분](wiki/double-ridge-s06.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +340분 · 정본 미채택
   - 오후 3시40분~5시40분 창고 열쇠·목재 지급·임시 안전 작업·회의 종료.
@@ -518,9 +518,12 @@
 - **[두등 공동역 — 스물다섯째 날부터 스물여덟째 날 새벽 A06](wiki/double-ridge-recast-06.md)** · 수정: 2026-12-20 · 상태: 활성 계보 · A06 · 정본 미채택
   - 스물다섯~스물일곱째 날의 실제 사회적 반응과 합주.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-06/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-06.md)
-- **[두등 공동역 — A06 실행 장부와 스포트라이트](wiki/double-ridge-parallel-a06.md)** · 수정: 2026-12-20 · 상태: 활성 계보 · A06 · 정본 미채택
+- **[두등 공동역 — A06 실행 장부와 스포트라이트](wiki/double-ridge-parallel-a06.md)** · 수정: 2026-12-20 · 상태: 활성 A06 · 실행 장부
   - 별도 실행 모듈, 기계 상태 및 개인별 서사 스포트라이트.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a06/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-a06.md)
+- **[두등 공동역 — 스물여덟째 날부터 서른한째 날 새벽 A06](wiki/double-ridge-recast-06-days-28-30.md)** · 수정: 2026-12-20 · 상태: 활성 계보 · 두등 시뮬레이션 정본
+  - 28~30일의 합주 재시도 비동의와 배분 경험, 31일 아침 재개 상태.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-06-days-28-30/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-06-days-28-30.md)
 
 ## 대국 기록
 
