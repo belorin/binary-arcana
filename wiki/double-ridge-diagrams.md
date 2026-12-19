@@ -27,3 +27,11 @@
 ![오엘·카넨의 하역 후보 조사 완료. 빈 상자 시험 미실행.](./images/double-ridge-a04-transfer.svg)
 
 [A04 기록](./double-ridge-recast-04.md). 이 도식들은 열일곱째 날 오전 6시의 기록까지를 나타내며 미래의 조직·기술이 확정되었다는 의미가 아니다.
+
+## A05 — 생활 선택과 부엌
+
+![A05 실제 선택의 시간축](./images/double-ridge-a05-choices.svg)
+
+![실제 식량 운반 누적](./images/double-ridge-a05-food.svg)
+
+[진행 기록](./double-ridge-recast-05.md).

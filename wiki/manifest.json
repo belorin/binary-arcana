@@ -5090,7 +5090,7 @@
       "id": "double-ridge-resume",
       "title": "두등 공동역 분쟁 — 최신 재개 장부",
       "category": "롤플레잉",
-      "status": "진행자용 · 활성 A04",
+      "status": "활성 A05 · 정본 미채택",
       "updated": "2026-12-20",
       "summary": "다른 세션에서 재개할 최신 실행 함수와 60인 상태.",
       "tags": [
@@ -5123,7 +5123,9 @@
         "double-ridge-recast-04",
         "double-ridge-parallel-a04",
         "double-ridge-why-and-handoff",
-        "double-ridge-diagrams"
+        "double-ridge-diagrams",
+        "double-ridge-recast-05",
+        "double-ridge-parallel-a05"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5607,7 +5609,7 @@
       "id": "double-ridge-recast-04",
       "title": "두등 공동역 — 열셋째 날부터 열일곱째 날 새벽 A04",
       "category": "롤플레잉",
-      "status": "활성 계보 · A04 인수 시점 · 정본 미채택",
+      "status": "활성 계보 · A04 이력 · 정본 미채택",
       "updated": "2026-12-20",
       "summary": "열셋째 날부터 열일곱째 날까지 운반·하역·고용 소개의 진행.",
       "tags": [
@@ -5620,7 +5622,8 @@
         "double-ridge-recast-03",
         "double-ridge-parallel-a04",
         "double-ridge-resume",
-        "double-ridge-diagrams"
+        "double-ridge-diagrams",
+        "double-ridge-recast-05"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5633,7 +5636,7 @@
       "id": "double-ridge-parallel-a04",
       "title": "두등 공동역 — A04 실행 장부",
       "category": "롤플레잉",
-      "status": "진행자용 · A04 최신 실행 함수 (인수 시점)",
+      "status": "활성 계보 · A04 이력 · 정본 미채택",
       "updated": "2026-12-20",
       "summary": "A04 실행 함수와 입력·결과.",
       "tags": [
@@ -5645,7 +5648,8 @@
       "related": [
         "double-ridge-recast-04",
         "double-ridge-parallel-a03",
-        "double-ridge-resume"
+        "double-ridge-resume",
+        "double-ridge-parallel-a05"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5699,11 +5703,63 @@
         "double-ridge-why-and-handoff",
         "double-ridge-s09",
         "double-ridge-recast-03",
-        "double-ridge-recast-04"
+        "double-ridge-recast-04",
+        "double-ridge-recast-05"
       ],
       "aliases": [],
       "review_state": "unassessed",
       "last_enriched_on": "2026-12-20"
+    },
+    {
+      "path": "wiki/double-ridge-recast-05.md",
+      "publish": true,
+      "order": 162,
+      "id": "double-ridge-recast-05",
+      "title": "두등 공동역 — 열일곱째 날부터 스물다섯째 날 새벽 A05",
+      "category": "롤플레잉",
+      "status": "활성 계보 · A05 · 정본 미채택",
+      "updated": "2026-12-20",
+      "summary": "열일곱째~스물넷째 날의 실제 생활 선택과 운반·계약.",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "source": "",
+      "related": [
+        "double-ridge-recast-04",
+        "double-ridge-parallel-a05",
+        "double-ridge-resume",
+        "double-ridge-diagrams"
+      ],
+      "aliases": [],
+      "review_state": "unassessed",
+      "last_enriched_on": null
+    },
+    {
+      "path": "wiki/double-ridge-parallel-a05.md",
+      "publish": true,
+      "order": 163,
+      "id": "double-ridge-parallel-a05",
+      "title": "두등 공동역 — A05 실행 장부",
+      "category": "롤플레잉",
+      "status": "활성 계보 · A05 · 정본 미채택",
+      "updated": "2026-12-20",
+      "summary": "A05 연속 실행 함수, 설정, 시작·종료 상태 및 판정.",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "source": "",
+      "related": [
+        "double-ridge-parallel-a04",
+        "double-ridge-recast-05",
+        "double-ridge-resume"
+      ],
+      "aliases": [],
+      "review_state": "unassessed",
+      "last_enriched_on": null
     }
   ]
 }

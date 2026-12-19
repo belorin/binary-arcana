@@ -6,7 +6,7 @@
 - 요약: 열셋째 날부터 열일곱째 날까지 운반·하역·고용 소개의 진행.
 - 태그: 두등, 시뮬레이션, 병렬 생활
 - 수정일: 2026-12-20 · 실제 증보일: 2026-12-20 · 검토: unassessed
-- 관련 문서: `double-ridge-recast-03`, `double-ridge-parallel-a04`, `double-ridge-resume`, `double-ridge-diagrams`
+- 관련 문서: `double-ridge-recast-03`, `double-ridge-parallel-a04`, `double-ridge-resume`, `double-ridge-diagrams`, `double-ridge-recast-05`
 
 ## 절 목차
 

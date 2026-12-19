@@ -7,7 +7,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 173,
+  "document_count": 175,
   "documents": [
     {
       "id": "welcome",
@@ -5115,7 +5115,7 @@
       ],
       "summary": "다른 세션에서 재개할 최신 실행 함수와 60인 상태.",
       "review_state": "unassessed",
-      "review_label": "진행자용 · 활성 A04",
+      "review_label": "활성 A05 · 정본 미채택",
       "last_updated_on": "2026-12-20",
       "last_enriched_on": "2026-12-20",
       "related_ids": [
@@ -5142,7 +5142,9 @@
         "double-ridge-recast-04",
         "double-ridge-parallel-a04",
         "double-ridge-why-and-handoff",
-        "double-ridge-diagrams"
+        "double-ridge-diagrams",
+        "double-ridge-recast-05",
+        "double-ridge-parallel-a05"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-resume.md",
@@ -5632,14 +5634,15 @@
       ],
       "summary": "열셋째 날부터 열일곱째 날까지 운반·하역·고용 소개의 진행.",
       "review_state": "unassessed",
-      "review_label": "활성 계보 · A04 인수 시점 · 정본 미채택",
+      "review_label": "활성 계보 · A04 이력 · 정본 미채택",
       "last_updated_on": "2026-12-20",
       "last_enriched_on": "2026-12-20",
       "related_ids": [
         "double-ridge-recast-03",
         "double-ridge-parallel-a04",
         "double-ridge-resume",
-        "double-ridge-diagrams"
+        "double-ridge-diagrams",
+        "double-ridge-recast-05"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-04.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-recast-04.md",
@@ -5658,13 +5661,14 @@
       ],
       "summary": "A04 실행 함수와 입력·결과.",
       "review_state": "unassessed",
-      "review_label": "진행자용 · A04 최신 실행 함수 (인수 시점)",
+      "review_label": "활성 계보 · A04 이력 · 정본 미채택",
       "last_updated_on": "2026-12-20",
       "last_enriched_on": "2026-12-20",
       "related_ids": [
         "double-ridge-recast-04",
         "double-ridge-parallel-a03",
-        "double-ridge-resume"
+        "double-ridge-resume",
+        "double-ridge-parallel-a05"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-a04.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-parallel-a04.md",
@@ -5718,12 +5722,64 @@
         "double-ridge-why-and-handoff",
         "double-ridge-s09",
         "double-ridge-recast-03",
-        "double-ridge-recast-04"
+        "double-ridge-recast-04",
+        "double-ridge-recast-05"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-diagrams.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-diagrams.md",
       "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-diagrams/",
       "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-diagrams"
+    },
+    {
+      "id": "double-ridge-recast-05",
+      "title": "두등 공동역 — 열일곱째 날부터 스물다섯째 날 새벽 A05",
+      "aliases": [],
+      "category": "롤플레잉",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "summary": "열일곱째~스물넷째 날의 실제 생활 선택과 운반·계약.",
+      "review_state": "unassessed",
+      "review_label": "활성 계보 · A05 · 정본 미채택",
+      "last_updated_on": "2026-12-20",
+      "last_enriched_on": null,
+      "related_ids": [
+        "double-ridge-recast-04",
+        "double-ridge-parallel-a05",
+        "double-ridge-resume",
+        "double-ridge-diagrams"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-05.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-recast-05.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-recast-05/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-recast-05"
+    },
+    {
+      "id": "double-ridge-parallel-a05",
+      "title": "두등 공동역 — A05 실행 장부",
+      "aliases": [],
+      "category": "롤플레잉",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "summary": "A05 연속 실행 함수, 설정, 시작·종료 상태 및 판정.",
+      "review_state": "unassessed",
+      "review_label": "활성 계보 · A05 · 정본 미채택",
+      "last_updated_on": "2026-12-20",
+      "last_enriched_on": null,
+      "related_ids": [
+        "double-ridge-parallel-a04",
+        "double-ridge-recast-05",
+        "double-ridge-resume"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-a05.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-parallel-a05.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a05/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-parallel-a05"
     }
   ]
 }

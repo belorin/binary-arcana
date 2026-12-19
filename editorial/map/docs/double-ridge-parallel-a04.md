@@ -6,7 +6,7 @@
 - 요약: A04 실행 함수와 입력·결과.
 - 태그: 두등, 시뮬레이션, 병렬 생활
 - 수정일: 2026-12-20 · 실제 증보일: 2026-12-20 · 검토: unassessed
-- 관련 문서: `double-ridge-recast-04`, `double-ridge-parallel-a03`, `double-ridge-resume`
+- 관련 문서: `double-ridge-recast-04`, `double-ridge-parallel-a03`, `double-ridge-resume`, `double-ridge-parallel-a05`
 
 ## 절 목차
 
