@@ -4,13 +4,13 @@
 
 마지막 정비: **M003** (2026-11-06) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 180개 · 변경 문서 142 · 고립 0 · 한쪽 연결 475 · 보류 16 · 열린 교차 제안 0
+원고 182개 · 변경 문서 144 · 고립 0 · 한쪽 연결 479 · 보류 16 · 열린 교차 제안 0
 
-## 1. 지난 정비 이후 변경된 문서 (142)
+## 1. 지난 정비 이후 변경된 문서 (144)
 
 manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
-- **롤플레잉** (44): `aren-sheet`, `scenario-great-crossing`, `demon-epoch-framework`, `route-era-compound-scenarios`, `first-crowns-play`, `first-crowns-missions`, `first-crowns-fronts`, `double-ridge-s00`, `double-ridge-roster`, `double-ridge-s01`, `double-ridge-s02`, `double-ridge-engine`, `double-ridge-s03`, `double-ridge-s04`, `double-ridge-s05`, `double-ridge-resume`, `double-ridge-s06`, `double-ridge-s07`, `double-ridge-s08`, `double-ridge-s09`, `double-ridge-s10`, `double-ridge-s11`, `double-ridge-s12`, `double-ridge-s13`, `double-ridge-s14`, `double-ridge-s15`, `double-ridge-s16`, `double-ridge-review-01`, `double-ridge-recast-01`, `double-ridge-recast-02`, `double-ridge-parallel-engine`, `double-ridge-recast-03`, `double-ridge-parallel-a03`, `double-ridge-recast-04`, `double-ridge-parallel-a04`, `double-ridge-why-and-handoff`, `double-ridge-diagrams`, `double-ridge-recast-05`, `double-ridge-parallel-a05`, `double-ridge-recast-06`, `double-ridge-parallel-a06`, `double-ridge-recast-06-days-28-30`, `double-ridge-a07-design`, `double-ridge-recast-07`
+- **롤플레잉** (46): `aren-sheet`, `scenario-great-crossing`, `demon-epoch-framework`, `route-era-compound-scenarios`, `first-crowns-play`, `first-crowns-missions`, `first-crowns-fronts`, `double-ridge-s00`, `double-ridge-roster`, `double-ridge-s01`, `double-ridge-s02`, `double-ridge-engine`, `double-ridge-s03`, `double-ridge-s04`, `double-ridge-s05`, `double-ridge-resume`, `double-ridge-s06`, `double-ridge-s07`, `double-ridge-s08`, `double-ridge-s09`, `double-ridge-s10`, `double-ridge-s11`, `double-ridge-s12`, `double-ridge-s13`, `double-ridge-s14`, `double-ridge-s15`, `double-ridge-s16`, `double-ridge-review-01`, `double-ridge-recast-01`, `double-ridge-recast-02`, `double-ridge-parallel-engine`, `double-ridge-recast-03`, `double-ridge-parallel-a03`, `double-ridge-recast-04`, `double-ridge-parallel-a04`, `double-ridge-why-and-handoff`, `double-ridge-diagrams`, `double-ridge-recast-05`, `double-ridge-parallel-a05`, `double-ridge-recast-06`, `double-ridge-parallel-a06`, `double-ridge-recast-06-days-28-30`, `double-ridge-a07-design`, `double-ridge-recast-07`, `double-ridge-a08-design`, `double-ridge-recast-08`
 - **시대의 흐름** (27): `route-era-long-arcs`, `arc-seven-gates`, `arc-empty-shifts`, `arc-grey-promises`, `arc-drifting-routes`, `arc-quiet-harvest`, `route-era-outside-pressures`, `outside-nine-sails`, `outside-no-return-gate`, `outside-black-ice`, `outside-walking-sea`, `outside-returning-stone`, `route-era-seven-fractures`, `fracture-harmony`, `fracture-oath`, `fracture-resonance`, `fracture-shedding`, `fracture-branching`, `fracture-hospitality`, `fracture-dream`, `route-era-bright-turns`, `bright-maren`, `bright-craft-revolution`, `bright-hero`, `bright-open-knowledge`, `bright-many-neighbors`, `bright-living-harvest`
 - **소설** (18): `rival-gc-finale-fiction`, `demon-epoch-fiction-pillars`, `mulsae-archivist`, `mulsae-archivist-01`, `mulsae-archivist-02`, `mulsae-archivist-03`, `mulsae-archivist-04`, `mulsae-archivist-05`, `mulsae-archivist-06`, `mulsae-archivist-07`, `mulsae-archivist-08`, `mulsae-archivist-09`, `mulsae-archivist-10`, `mulsae-archivist-11`, `mulsae-archivist-12`, `mulsae-archivist-13`, `mulsae-archivist-14`, `mulsae-archivist-15`
 - **인물** (13): `demon-epoch-harmony`, `demon-epoch-oath`, `demon-epoch-resonance`, `demon-epoch-shedding`, `demon-epoch-branching`, `demon-epoch-hospitality`, `demon-epoch-dream`, `archmage-maren`, `lian`, `doha`, `kai`, `baram-end-people`, `first-crowns-people`
@@ -30,7 +30,7 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 다른 문서의 관련 문서·본문 링크·확인된 관계 어디에도 등장하지 않는다. 직접 관련 문서가 있는지 본문을 읽고 확인한다.
 
 
-## 3. 한쪽에서만 건 관련 문서 (475)
+## 3. 한쪽에서만 건 관련 문서 (479)
 
 `A → B`는 A의 관련 문서에 B가 있으나 B에는 A가 없다는 뜻이다. 반대 방향도 직접 관련일 때만 맞춘다.
 
@@ -507,8 +507,12 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - `double-ridge-why-and-handoff` → `double-ridge-recast-06`
 - `double-ridge-why-and-handoff` → `double-ridge-parallel-a06`
 - `double-ridge-why-and-handoff` → `double-ridge-recast-07`
+- `double-ridge-why-and-handoff` → `double-ridge-recast-08`
 - `double-ridge-a07-design` → `causal-roleplay`
 - `double-ridge-recast-07` → `double-ridge-roster`
+- `double-ridge-a08-design` → `double-ridge-roster`
+- `double-ridge-a08-design` → `causal-roleplay`
+- `double-ridge-recast-08` → `double-ridge-roster`
 
 ## 4. 관련 문서가 없는 문서 (0)
 
@@ -566,5 +570,5 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 
 ## 9. 분류 참고
 
-분류 17개: 롤플레잉 48, 시대의 흐름 27, 소설 20, 탐사대 16, 인물 13, 대국 기록 10, 운영 원칙 7, 사건 7, 마법 6, 사물·개념 6, 세력 4, 시작하기 3, 개요 3, 장소 3, 천체 3, 안내 2, 마법 공예·항행 2
+분류 17개: 롤플레잉 50, 시대의 흐름 27, 소설 20, 탐사대 16, 인물 13, 대국 기록 10, 운영 원칙 7, 사건 7, 마법 6, 사물·개념 6, 세력 4, 시작하기 3, 개요 3, 장소 3, 천체 3, 안내 2, 마법 공예·항행 2
 문서가 하나뿐인 분류 0개. 분류 체계 변경은 제안만 한다.

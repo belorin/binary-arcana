@@ -443,8 +443,8 @@
 - **[두등 공동역 분쟁 — 오후 2시 20분부터 3시 40분](wiki/double-ridge-s05.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +220분 · 정본 미채택
   - 확인서 명의, 창고 권한, 수선 자재와 외곽 생활권 도착.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s05/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s05.md)
-- **[두등 공동역 분쟁 — 최신 재개 장부](wiki/double-ridge-resume.md)** · 수정: 2026-12-20 · 상태: 활성 A07 · 정본 미채택
-  - 37일 아침의 상태, A07 재현과 다음 실행 절차.
+- **[두등 공동역 분쟁 — 최신 재개 장부](wiki/double-ridge-resume.md)** · 수정: 2026-12-20 · 상태: 활성 A08 · 정본 미채택
+  - 42일 아침의 상태, A08 재현과 다음 실행 절차.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-resume/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md)
 - **[두등 공동역 분쟁 — 오후 3시 40분부터 5시 40분](wiki/double-ridge-s06.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +340분 · 정본 미채택
   - 오후 3시40분~5시40분 창고 열쇠·목재 지급·임시 안전 작업·회의 종료.
@@ -524,12 +524,18 @@
 - **[두등 공동역 — 스물여덟째 날부터 서른한째 날 새벽 A06](wiki/double-ridge-recast-06-days-28-30.md)** · 수정: 2026-12-20 · 상태: 활성 계보 A06 · 정본 미채택
   - 28~30일의 합주 재시도 비동의와 배분 경험, 31일 아침 재개 상태.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-06-days-28-30/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-06-days-28-30.md)
-- **[두등 공동역 — A07 설계: 걸린 것과 흔적](wiki/double-ridge-a07-design.md)** · 별칭: A07 설계 · 수정: 2026-12-20 · 상태: 활성 A07 · 설계
+- **[두등 공동역 — A07 설계: 걸린 것과 흔적](wiki/double-ridge-a07-design.md)** · 별칭: A07 설계 · 수정: 2026-12-20 · 상태: A07 설계 · 종료
   - 걸린 것·흔적·이유 있는 의지·세계의 시계로 다시 짠 A07의 헌법, 실행 구조와 한계.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-a07-design/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-a07-design.md)
-- **[두등 공동역 — 서른한째 날부터 서른일곱째 날 새벽 A07](wiki/double-ridge-recast-07.md)** · 별칭: A07 첫 엿새 · 수정: 2026-12-20 · 상태: 활성 A07 · 정본 미채택
+- **[두등 공동역 — 서른한째 날부터 서른일곱째 날 새벽 A07](wiki/double-ridge-recast-07.md)** · 별칭: A07 첫 엿새 · 수정: 2026-12-20 · 상태: 활성 계보 A07 · 정본 미채택
   - 31~36일: 문턱돌 복원, 공동금 소진, 첫 외지인 맡김 계약, 떠난 사람과 남은 사람, 부엌의 첫 규칙.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-07/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-07.md)
+- **[두등 공동역 — A08 설계: 욕망 먼저, 기록하는 진행자](wiki/double-ridge-a08-design.md)** · 별칭: A08 설계 · 수정: 2026-12-20 · 상태: 활성 A08 · 설계
+  - 욕망 먼저·굴린 기질·원한과 위협의 전파·기록하는 진행자로 다시 짠 A08의 헌법, 보정 기록, 실행 구조와 한계.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-a08-design/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-a08-design.md)
+- **[두등 공동역 — 서른일곱째 날부터 마흔둘째 날 새벽 A08](wiki/double-ridge-recast-08.md)** · 별칭: A08 첫 다섯 날 · 수정: 2026-12-20 · 상태: 활성 A08 · 정본 미채택
+  - 37~41일: 원본 열람에서 공방 몸싸움, 말의 갈피의 휴전, 첫눈, 허가서와 문간, 선언 전날의 창고 계획까지.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-08/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-08.md)
 
 ## 대국 기록
 

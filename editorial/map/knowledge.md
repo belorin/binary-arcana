@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 323개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 327개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (16)
 
@@ -96,7 +96,7 @@
 - 기존 위해체 목록의 비대표성과 새 계통·역사에 대한 개방 → `hostile-beings` § 이 목록이 세계를 채우지는 않는다; `regional-threats` § 이어서 정할 것 · `ing-20261105-regional-life`
 - 비인간 독립 생활의 서술 → `nonhuman-histories` § 누가 자신의 역사를 갖는가 · `ing-20261218-other-histories`
 
-## 롤플레잉 (60)
+## 롤플레잉 (64)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -160,6 +160,10 @@
 - A07 31~36일 진행: 문턱돌 복원, 공동금 소진, 첫 외지인 맡김 계약, 떠남과 남음 → `double-ridge-recast-07` § 엿새의 줄기; `double-ridge-recast-07` § 서른일곱째 날 아침에 넘기는 것 · `ing-20261220-double-ridge-a07`
 - 37일 아침 재개 상태와 다음 실행 절차 → `double-ridge-resume` § 최신 종료 상태; `double-ridge-resume` § 다음 실행 · `ing-20261220-double-ridge-a07`
 - 동쪽 상단 고람·유나의 능력 잠금 → `double-ridge-roster` § 바깥 인물 명부 · `ing-20261220-double-ridge-a07`
+- A08 헌법: 욕망 먼저, 굴린 기질, 원한과 위협의 전파, 기록하는 진행자 → `double-ridge-a08-design` § 헌법; `double-ridge-a08-design` § 욕망 먼저 · `ing-20261220-double-ridge-a08`
+- 시험판 두 번과 정본 39일 뒤의 보정(A08.1) → `double-ridge-a08-design` § 보정의 기록 · `ing-20261220-double-ridge-a08`
+- A08 37~41일 진행: 원본 열람, 공방 다툼, 말의 갈피, 첫눈, 선언과 창고 → `double-ridge-recast-08` § 다섯 날의 도미노; `double-ridge-recast-08` § 마흔둘째 날 아침에 넘기는 것 · `ing-20261220-double-ridge-a08`
+- 42일 아침 재개 상태와 다음 실행 절차 → `double-ridge-resume` § 최신 종료 상태; `double-ridge-resume` § 다음 실행 · `ing-20261220-double-ridge-a08`
 
 ## 사건 (28)
 

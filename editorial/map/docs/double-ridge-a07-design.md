@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-a07-design` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-a07-design.md](../../../wiki/double-ridge-a07-design.md) · 4,571자 · 절 11개
+- id: `double-ridge-a07-design` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-a07-design.md](../../../wiki/double-ridge-a07-design.md) · 4,660자 · 절 11개
 - 별칭: A07 설계
 - 요약: 걸린 것·흔적·이유 있는 의지·세계의 시계로 다시 짠 A07의 헌법, 실행 구조와 한계.
 - 태그: 두등, 시뮬레이션, 설계
 - 수정일: 2026-12-20 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `double-ridge-recast-07`, `double-ridge-resume`, `double-ridge-why-and-handoff`, `double-ridge-roster`, `double-ridge-parallel-a06`, `causal-roleplay`
+- 관련 문서: `double-ridge-recast-07`, `double-ridge-resume`, `double-ridge-why-and-handoff`, `double-ridge-roster`, `double-ridge-parallel-a06`, `causal-roleplay`, `double-ridge-a08-design`
 
 ## 절 목차
 
@@ -24,7 +24,7 @@
 - 미정으로 남기지 않는다 · L50–52 · 249자 · `87b80f77` — 장면에서 누가 왜 그랬는지, 사람의 소재와 사물의 실제 상태는 그 자리에서 정한다.
 - 능력 · L54–56 · 202자 · `247ce90a` — 발견한 능력만 의식적으로 쓴다.
 - 실행 구조 · L58–74 · 1,264자 · `8122d2f1` — engine.mjs: 돈·위치·발견·압력·시계·주사위만 계산한다.
-- 한계 · L76–81 · 286자 · `7563c6ec` — 세계가 걸린 것을 풀어도, 장면에 나오지 않은 사람의 걸린 것은 저절로 바뀌지 않는다.
+- 한계 · L76–83 · 375자 · `33178ec5` — 세계가 걸린 것을 풀어도, 장면에 나오지 않은 사람의 걸린 것은 저절로 바뀌지 않는다.
 
 ## 장부에 기록된 반영 지식
 

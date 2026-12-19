@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-recast-07` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-recast-07.md](../../../wiki/double-ridge-recast-07.md) · 9,829자 · 절 10개
+- id: `double-ridge-recast-07` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-recast-07.md](../../../wiki/double-ridge-recast-07.md) · 9,931자 · 절 10개
 - 별칭: A07 첫 엿새
 - 요약: 31~36일: 문턱돌 복원, 공동금 소진, 첫 외지인 맡김 계약, 떠난 사람과 남은 사람, 부엌의 첫 규칙.
 - 태그: 두등, 시뮬레이션, A07
 - 수정일: 2026-12-20 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `double-ridge-a07-design`, `double-ridge-recast-06-days-28-30`, `double-ridge-resume`, `double-ridge-roster`
+- 관련 문서: `double-ridge-a07-design`, `double-ridge-recast-06-days-28-30`, `double-ridge-resume`, `double-ridge-roster`, `double-ridge-recast-08`
 
 ## 절 목차
 
@@ -23,7 +23,7 @@
 - 서른여섯째 날 — 남는 사람의 이유 · L83–91 · 1,150자 · `268acbfd` — 두 길의 출발. 새벽에 두아와 아민이 서쪽 길로 떠났다.
 - 세계의 시계 · L93–104 · 302자 · `1bec11f5` — (표)
 - 흔적이 바꾼 것 · L106–112 · 572자 · `92cda8aa` — 티온. A06 26일 삯과 식사 몫을 따지지 못하고 삼켰다(시작 시 이유 확정).
-- 서른일곱째 날 아침에 넘기는 것 · L114–122 · 804자 · `85fab7bb` — +51480분, 서른일곱째 날 오전 6시.
+- 서른일곱째 날 아침에 넘기는 것 · L114–124 · 906자 · `fbd27b84` — +51480분, 서른일곱째 날 오전 6시.
 
 ## 장부에 기록된 반영 지식
 

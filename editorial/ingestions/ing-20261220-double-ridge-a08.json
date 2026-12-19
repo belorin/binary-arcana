@@ -1,0 +1,68 @@
+{
+  "id": "ing-20261220-double-ridge-a08",
+  "processed_on": "2026-12-20",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "A08 헌법: 욕망 먼저, 굴린 기질, 원한과 위협의 전파, 기록하는 진행자",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-a08-design",
+          "section": "헌법"
+        },
+        {
+          "doc_id": "double-ridge-a08-design",
+          "section": "욕망 먼저"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "fact",
+      "title": "시험판 두 번과 정본 39일 뒤의 보정(A08.1)",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-a08-design",
+          "section": "보정의 기록"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "fact",
+      "title": "A08 37~41일 진행: 원본 열람, 공방 다툼, 말의 갈피, 첫눈, 선언과 창고",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-recast-08",
+          "section": "다섯 날의 도미노"
+        },
+        {
+          "doc_id": "double-ridge-recast-08",
+          "section": "마흔둘째 날 아침에 넘기는 것"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "fact",
+      "title": "42일 아침 재개 상태와 다음 실행 절차",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "최신 종료 상태"
+        },
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "다음 실행"
+        }
+      ]
+    }
+  ]
+}

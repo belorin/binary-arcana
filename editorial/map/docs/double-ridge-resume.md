@@ -2,23 +2,23 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-resume` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-resume.md](../../../wiki/double-ridge-resume.md) · 2,593자 · 절 6개
-- 요약: 37일 아침의 상태, A07 재현과 다음 실행 절차.
+- id: `double-ridge-resume` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-resume.md](../../../wiki/double-ridge-resume.md) · 2,818자 · 절 6개
+- 요약: 42일 아침의 상태, A08 재현과 다음 실행 절차.
 - 태그: 두등, 시뮬레이션, 체크포인트
 - 수정일: 2026-12-20 · 실제 증보일: 2026-12-20 · 검토: unassessed
-- 관련 문서: `double-ridge-s05`, `double-ridge-engine`, `double-ridge-roster`, `double-ridge-s06`, `double-ridge-s07`, `double-ridge-s08`, `double-ridge-s09`, `double-ridge-s10`, `double-ridge-s11`, `double-ridge-s12`, `double-ridge-s13`, `double-ridge-s14`, `double-ridge-s15`, `double-ridge-s16`, `double-ridge-review-01`, `double-ridge-recast-01`, `double-ridge-recast-02`, `double-ridge-parallel-engine`, `double-ridge-recast-03`, `double-ridge-parallel-a03`, `double-ridge-recast-04`, `double-ridge-parallel-a04`, `double-ridge-why-and-handoff`, `double-ridge-diagrams`, `double-ridge-recast-05`, `double-ridge-parallel-a05`, `double-ridge-recast-06`, `double-ridge-parallel-a06`, `double-ridge-recast-06-days-28-30`, `double-ridge-a07-design`, `double-ridge-recast-07`
+- 관련 문서: `double-ridge-s05`, `double-ridge-engine`, `double-ridge-roster`, `double-ridge-s06`, `double-ridge-s07`, `double-ridge-s08`, `double-ridge-s09`, `double-ridge-s10`, `double-ridge-s11`, `double-ridge-s12`, `double-ridge-s13`, `double-ridge-s14`, `double-ridge-s15`, `double-ridge-s16`, `double-ridge-review-01`, `double-ridge-recast-01`, `double-ridge-recast-02`, `double-ridge-parallel-engine`, `double-ridge-recast-03`, `double-ridge-parallel-a03`, `double-ridge-recast-04`, `double-ridge-parallel-a04`, `double-ridge-why-and-handoff`, `double-ridge-diagrams`, `double-ridge-recast-05`, `double-ridge-parallel-a05`, `double-ridge-recast-06`, `double-ridge-parallel-a06`, `double-ridge-recast-06-days-28-30`, `double-ridge-a07-design`, `double-ridge-recast-07`, `double-ridge-a08-design`, `double-ridge-recast-08`
 
 ## 절 목차
 
 들여쓰기가 소제목 경로(상위 절 아래의 하위 절)다. `L시작–끝`은 원고 파일에서 그 절 고유 부분(하위 절 제외)의 줄 범위, 글자 수는 그 본문 분량, 8자리 해시는 그 줄들의 내용 지문으로 원고가 바뀌면 달라진다. 첫 문장은 위치 확인용이며 절의 내용을 대표하지 않는다.
 
-- (도입부) · L2–3 · 173자 · `37215874` — 진행자용 · 활성 계보 A07 · 정본 미채택 · +51480분(서른일곱째 날 오전 6시).
-- 먼저 읽기 · L5–7 · 249자 · `c97f0642` — 실험 목적과 인수 안내, 이 짧은 장부, A07 설계를 먼저 읽는다.
-- 재개 원칙 · L9–14 · 257자 · `531c60ed` — 60명과 180개 고정 능력, 공통 역사 S00~S09, 활성 계보 A02~A06, 그리고 A07을 이어 간다.
-- 열째 날 개작 — 우선 적용 · L16–18 · 138자 · `13b4976e` — 기존 운영 검토의 질적 원칙을 유지한다.
-- 다음 실행 · L20–28 · 535자 · `75a155f2` — node scripts/double-ridge/a07/run.mjs replay로 최신 상태가 재현되는지 확인한다.
-- 최신 종료 상태 · L30–36 · 755자 · `5708b7f9` — 기계 정본: scripts/double-ridge/a07/state.json.
-- 이전 활성 계보 · L38–42 · 374자 · `c8ccb6c6` — A06 25~27일 · A06 28~30일 · A06 실행 장부
+- (도입부) · L2–3 · 174자 · `e004a805` — 진행자용 · 활성 계보 A08 · 정본 미채택 · +58680분(마흔둘째 날 오전 6시).
+- 먼저 읽기 · L5–7 · 282자 · `bfae8138` — 실험 목적과 인수 안내, 이 짧은 장부, A08 설계를 먼저 읽는다.
+- 재개 원칙 · L9–15 · 356자 · `2acea086` — 60명과 180개 고정 능력, 공통 역사 S00~S09, 활성 계보 A02~A07, 그리고 A08을 이어 간다.
+- 열째 날 개작 — 우선 적용 · L17–19 · 143자 · `8af93f03` — 기존 운영 검토의 질적 원칙을 유지한다.
+- 다음 실행 · L21–29 · 554자 · `b1e44ba7` — node scripts/double-ridge/a08/run.mjs replay로 최신 상태가 재현되는지 확인한다.
+- 최신 종료 상태 · L31–38 · 738자 · `362bf365` — 기계 정본: scripts/double-ridge/a08/state.json.
+- 이전 활성 계보 · L40–45 · 459자 · `628ede66` — A07 설계 · A07 31~36일
 
 ## 장부에 기록된 반영 지식
 
@@ -42,6 +42,7 @@
   - A06 사회적 인과 및 개인별 AI 서사 스포트라이트 · `ing-20261220-double-ridge-recast-06`
   - A06 28~30일의 연속 진행과 31일 재개 상태 · `ing-20261220-double-ridge-a06-days-28-30`
   - 37일 아침 재개 상태와 다음 실행 절차 · `ing-20261220-double-ridge-a07`
+  - 42일 아침 재개 상태와 다음 실행 절차 · `ing-20261220-double-ridge-a08`
 - **재개 원칙**
   - 다른 세션에서 재개 가능한 최신 체크포인트 · `ing-20261219-double-ridge-s05`
 - **열째 날 개작 — 우선 적용**
@@ -50,3 +51,4 @@
   - 두등 실험 목적과 다음 진행자 인수 절차 · `ing-20261220-double-ridge-handoff`
 - **다음 실행**
   - 37일 아침 재개 상태와 다음 실행 절차 · `ing-20261220-double-ridge-a07`
+  - 42일 아침 재개 상태와 다음 실행 절차 · `ing-20261220-double-ridge-a08`
