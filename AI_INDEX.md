@@ -446,6 +446,9 @@
 - **[두등 공동역 분쟁 — 최신 재개 장부](wiki/double-ridge-resume.md)** · 수정: 2026-12-19 · 상태: 진행자용 · 최신 체크포인트
   - 다른 세션에서 재개할 최신 실행 함수와 60인 상태.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-resume/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md)
+- **[두등 공동역 분쟁 — 오후 3시 40분부터 5시 40분](wiki/double-ridge-s06.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +340분 · 정본 미채택
+  - 오후 3시40분~5시40분 창고 열쇠·목재 지급·임시 안전 작업·회의 종료.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s06/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s06.md)
 
 ## 대국 기록
 
