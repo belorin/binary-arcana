@@ -23,7 +23,7 @@ function scheduleA06(state,events,roster){
   const goalPressure=p.failStreak>=2?2:0;
   const ignored=p.lastFocus?Math.min(3,Math.floor((day-p.lastFocus)/3)):3;
   const special=mine.filter(e=>exceptional.has(e.kind)).length;
-  const score=p.credit+Math.min(3,special*2)+ignored+goalPressure;
+  const overdue=day-(p.lastFocus||24);const score=p.credit+Math.min(3,special*2)+ignored+goalPressure+(overdue>=15?100+overdue:0);
   const tie=((Math.imul((id.charCodeAt(0)*100+Number(id.slice(1)))^m.seed,2654435761)>>>0)%1000)/1000;
   queue.push({id,score:score+tie,mine});
  }
@@ -52,7 +52,7 @@ function submitA06(state,decisions){
   for(const id of actors)if(typeof d.chances?.[id]!=="number"||d.chances[id]<0||d.chances[id]>1)throw Error("independent choice probability");
   const ef=d.effect??{type:"observe"};if(!["observe","conversation","request","meeting","pay","disclose","ability"].includes(ef.type))throw Error("effect");
   if(["conversation","request","meeting","pay","disclose"].includes(ef.type)&&actors.length<2)throw Error("counterpart");
-  if(ef.type==="request"&&!str(ef.issue,120))throw Error("request");
+  if(ef.type==="request"&&(actors.length!==2||!str(ef.issue,120)))throw Error("request");
   if(ef.type==="meeting"&&(!validZones.includes(ef.zone)||![0,1,2].includes(ef.slot)||![1,2,3].includes(ef.after)||!str(ef.label,200)))throw Error("meeting");
   if(ef.type==="pay"&&(!actors.includes(ef.from)||!actors.includes(ef.to)||ef.from===ef.to||!Number.isFinite(ef.n)||ef.n<=0||ef.n>3))throw Error("pay");
   if(["ability","disclose"].includes(ef.type)&&(!actors.includes(ef.actor)||!Number.isInteger(ef.power)||ef.power<1||ef.power>state.people[ef.actor].known||!str(ef.condition)))throw Error("known power condition");
@@ -74,7 +74,7 @@ function briefA06(result,roster,cfg){
  const cash=Object.values(m.purse).reduce((a,b)=>a+b,0)+Object.values(m.funds).reduce((a,b)=>a+b,0)+m.escrow;
  const notable=events.filter(e=>!e.routine&&!["이동","야간 이동","식량 부족","식사 자리 이동","생업보다 식량 확인","배분 경로 확인"].includes(e.kind));
  const describe=id=>({id,name:n(id),job:roster[id].job,goal:roster[id].goal,known:state.people[id].known,powers:roster[id].powers.slice(0,state.people[id].known),zone:state.people[id].zone,profile:cfg.profiles[id],purse:m.purse[id],needs:m.needs[id],facts:state.people[id].facts.slice(-8),experience:q.people[id].observed.slice(-3)});
- return {minute:state.minute,day:m.day,seed:m.seed,known:Object.values(state.people).reduce((a,b)=>a+b.known,0),cash,stocks:m.stocks,daily,mealDays:q.mealDays.slice(-daily.length),claims:q.claims.slice(-8),events:notable.map(e=>({t:e.t,kind:e.kind,actors:e.actors.map(n),ids:e.actors,detail:e.detail,choices:e.choices,dice:e.dice,status:e.status,type:e.type})),plans:q.plans.filter(x=>x.status==="planned"||x.t>=state.minute-2880).map(x=>({id:x.id,focus:x.focus,status:x.status,t:x.t,label:x.label,choices:x.choices})),offers:q.offers.map(o=>{const related=new Set(o.events.flatMap(e=>e.actors));for(const key of Object.keys(m.ties))if(key.split(":").includes(o.focus))key.split(":").forEach(id=>related.add(id));related.delete(o.focus);return {...o,person:describe(o.focus),contacts:[...related].slice(0,8).map(describe),coLocated:Object.keys(state.people).filter(id=>id!==o.focus&&state.people[id].zone===state.people[o.focus].zone).slice(0,8).map(id=>({id,name:n(id),goal:roster[id].goal,profile:cfg.profiles[id]}))};})};
+ return {minute:state.minute,day:m.day,seed:m.seed,known:Object.values(state.people).reduce((a,b)=>a+b.known,0),cash,stocks:m.stocks,daily,mealDays:daily.length?q.mealDays.slice(-daily.length):[],claims:q.claims.slice(-8),events:notable.map(e=>({t:e.t,kind:e.kind,actors:e.actors.map(n),ids:e.actors,detail:e.detail,choices:e.choices,dice:e.dice,status:e.status,type:e.type})),plans:q.plans.filter(x=>x.status==="planned"||x.t>=state.minute-2880).map(x=>({id:x.id,focus:x.focus,status:x.status,t:x.t,label:x.label,choices:x.choices})),offers:q.offers.map(o=>{const related=new Set(o.events.flatMap(e=>e.actors));for(const key of Object.keys(m.ties))if(key.split(":").includes(o.focus))key.split(":").forEach(id=>related.add(id));related.delete(o.focus);return {...o,person:describe(o.focus),contacts:[...related].slice(0,4).map(describe),coLocated:Object.keys(state.people).filter(id=>id!==o.focus&&state.people[id].zone===state.people[o.focus].zone).slice(0,5).map(id=>({id,name:n(id),goal:roster[id].goal,profile:cfg.profiles[id]}))};})};
 }
 
 function simulate(state,roster,cfg,days=cfg.days){
@@ -544,14 +544,14 @@ function simulate(state,roster,cfg,days=cfg.days){
      if(p[ef.actor].known<ef.power)throw Error("unknown power");
      const d=roll();dice=[d.a,d.b];detail=d.n>=ef.threshold?q.accepted:q.failed;q.status=d.n>=ef.threshold?"accepted":"failed";
     }else if(ef.type==="pay"){
-     if(m.purse[ef.from]-(ef.from==="S20"?v4.foodReserve:0)<ef.n){q.status="blocked";continue;}
+     if(m.purse[ef.from]-(ef.from==="S20"?v4.foodReserve:0)<ef.n){q.status="blocked";record("스포트라이트 조건 불충족",q.actors,"실제 자유자금이 부족하여 지출하지 않았다.",{plan:q.id,routine:true});continue;}
      money(ef.from,ef.to,ef.n,"스포트라이트: "+q.label);q.status="accepted";
     }else if(ef.type==="disclose"){
      if(p[ef.actor].known<ef.power)throw Error("unknown power");fact(q.actors.filter(id=>id!==ef.actor),"a06_shared_"+ef.actor+"_"+ef.power);q.status="accepted";
     }else if(ef.type==="meeting"){
      v6.meetings.push({origin:q.id,actors:[...q.actors],day:day+ef.after,slot:ef.slot,zone:ef.zone,label:ef.label,status:"planned"});q.status="accepted";
     }else if(ef.type==="request"){
-     v6.claims.push({id:q.id,from:q.focus,to:q.actors.find(id=>id!==q.focus),issue:ef.issue,status:"open",t:state.minute});q.status="accepted";
+     v6.claims.push({id:q.id,from:q.focus,to:q.actors.find(id=>id!==q.focus),issue:ef.issue,zone:q.zone,status:"open",t:state.minute});q.status="accepted";
     }else q.status="accepted";
    }else q.status="declined";
    use(q.actors,q.zone,kind,q.label+" — "+detail,{plan:q.id,choices,dice,status:q.status});
@@ -645,4 +645,9 @@ function simulate(state,roster,cfg,days=cfg.days){
  // All physical/financial claims remain candidate-model facts, not canon.
  return {state,events:m.events.slice(baseEvents),daily:m.daily.filter(d=>d.day>=start)}
 }
-export {simulate,parseRoster,submitA06,compactA06,briefA06,initA06};
+function personA06(state,roster,cfg,id){
+ if(!state.people[id])throw Error("unknown actor");
+ const p=state.people[id],m=state.parallel,q=m.extra.a06;
+ return {id,...roster[id],known:p.known,knownPowers:roster[id].powers.slice(0,p.known),latentPowers:roster[id].powers.slice(p.known),zone:p.zone,purse:m.purse[id],needs:m.needs[id],profile:cfg.profiles[id],facts:p.facts,experience:q?.people[id],ties:Object.entries(m.ties).filter(([k])=>k.split(":").includes(id)),claims:q?.claims.filter(x=>x.from===id||x.to===id),scenes:q?.sceneFacts.filter(x=>x.actors.includes(id))};
+}
+export {simulate,parseRoster,submitA06,compactA06,briefA06,initA06,personA06};
