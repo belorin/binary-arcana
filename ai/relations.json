@@ -11,7 +11,7 @@
     "challenges": "반론 제기",
     "supports": "논거 제공"
   },
-  "edge_count": 1184,
+  "edge_count": 1193,
   "edges": [
     {
       "from": "welcome",
@@ -6392,6 +6392,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-s00",
+      "to": "double-ridge-s14",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-roster",
       "to": "double-ridge-s00",
       "type": "related_to",
@@ -6418,6 +6424,12 @@
     {
       "from": "double-ridge-roster",
       "to": "double-ridge-s13",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-roster",
+      "to": "double-ridge-s14",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6584,6 +6596,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-engine",
+      "to": "double-ridge-s14",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-s03",
       "to": "double-ridge-s00",
       "type": "related_to",
@@ -6722,6 +6740,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-resume",
+      "to": "double-ridge-s14",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-s06",
       "to": "double-ridge-s00",
       "type": "related_to",
@@ -6939,6 +6963,36 @@
     },
     {
       "from": "double-ridge-s13",
+      "to": "double-ridge-resume",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s13",
+      "to": "double-ridge-s14",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s14",
+      "to": "double-ridge-s00",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s14",
+      "to": "double-ridge-s13",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s14",
+      "to": "double-ridge-engine",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s14",
       "to": "double-ridge-resume",
       "type": "related_to",
       "basis": "manifest.related"

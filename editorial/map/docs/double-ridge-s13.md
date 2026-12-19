@@ -6,7 +6,7 @@
 - 요약: 여섯째 날 새 목재 승인과 우회 지지 부분 설치, 고델 평의회 보고차 귀환, 마을이 창고 문제를 이유로 새역 몫 거절, 두 벌 장부 이틀째 시험.
 - 태그: 두등, 시뮬레이션, 정치, 생활
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s00`, `double-ridge-s12`, `double-ridge-engine`, `double-ridge-resume`
+- 관련 문서: `double-ridge-s00`, `double-ridge-s12`, `double-ridge-engine`, `double-ridge-resume`, `double-ridge-s14`
 
 ## 절 목차
 
