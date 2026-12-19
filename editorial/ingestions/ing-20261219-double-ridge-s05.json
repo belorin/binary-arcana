@@ -1,0 +1,36 @@
+{
+  "id": "ing-20261219-double-ridge-s05",
+  "processed_on": "2026-12-19",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "두등 +150~220분 사건과 상태",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-s05",
+          "section": "사건과 판정"
+        },
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "최신 종료 상태"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "concept",
+      "title": "다른 세션에서 재개 가능한 최신 체크포인트",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "재개 원칙"
+        }
+      ]
+    }
+  ]
+}

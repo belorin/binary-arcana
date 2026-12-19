@@ -7,7 +7,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 150,
+  "document_count": 152,
   "documents": [
     {
       "id": "welcome",
@@ -4831,7 +4831,9 @@
         "double-ridge-s02",
         "double-ridge-engine",
         "double-ridge-s03",
-        "double-ridge-s04"
+        "double-ridge-s04",
+        "double-ridge-s05",
+        "double-ridge-resume"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s00.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s00.md",
@@ -4974,7 +4976,9 @@
         "double-ridge-roster",
         "causal-roleplay",
         "double-ridge-s03",
-        "double-ridge-s04"
+        "double-ridge-s04",
+        "double-ridge-s05",
+        "double-ridge-resume"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-engine.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-engine.md",
@@ -5036,6 +5040,58 @@
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s04.md",
       "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-s04/",
       "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-s04"
+    },
+    {
+      "id": "double-ridge-s05",
+      "title": "두등 공동역 분쟁 — 오후 2시 20분부터 3시 40분",
+      "aliases": [],
+      "category": "롤플레잉",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "정치",
+        "생활"
+      ],
+      "summary": "확인서 명의, 창고 권한, 수선 자재와 외곽 생활권 도착.",
+      "review_state": "unassessed",
+      "review_label": "진행 중 · 정오 +220분 · 정본 미채택",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
+      "related_ids": [
+        "double-ridge-s00",
+        "double-ridge-s04",
+        "double-ridge-engine",
+        "double-ridge-resume"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s05.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s05.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-s05/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-s05"
+    },
+    {
+      "id": "double-ridge-resume",
+      "title": "두등 공동역 분쟁 — 최신 재개 장부",
+      "aliases": [],
+      "category": "롤플레잉",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "체크포인트"
+      ],
+      "summary": "다른 세션에서 재개할 최신 실행 함수와 60인 상태.",
+      "review_state": "unassessed",
+      "review_label": "진행자용 · 최신 체크포인트",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
+      "related_ids": [
+        "double-ridge-s05",
+        "double-ridge-engine",
+        "double-ridge-roster"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-resume.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-resume/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-resume"
     }
   ]
 }
