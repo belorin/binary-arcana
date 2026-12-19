@@ -35,3 +35,5 @@
 ![실제 식량 운반 누적](./images/double-ridge-a05-food.svg)
 
 [진행 기록](./double-ridge-recast-05.md).
+
+![A05 세 장면 — 독립적 체류 결정, 잠든 재, 미실행 하역](./images/double-ridge-a05-scenes.svg)
