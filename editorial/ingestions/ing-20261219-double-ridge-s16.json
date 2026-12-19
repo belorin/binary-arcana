@@ -1,0 +1,24 @@
+{
+  "id": "ing-20261219-double-ridge-s16",
+  "processed_on": "2026-12-19",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "아홉째 날 오전 6시부터 열째 날 오전 6시까지",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-s16",
+          "section": "사건과 판정"
+        },
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "최신 종료 상태"
+        }
+      ]
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 307개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 308개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (16)
 
@@ -96,7 +96,7 @@
 - 기존 위해체 목록의 비대표성과 새 계통·역사에 대한 개방 → `hostile-beings` § 이 목록이 세계를 채우지는 않는다; `regional-threats` § 이어서 정할 것 · `ing-20261105-regional-life`
 - 비인간 독립 생활의 서술 → `nonhuman-histories` § 누가 자신의 역사를 갖는가 · `ing-20261218-other-histories`
 
-## 롤플레잉 (44)
+## 롤플레잉 (45)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -144,6 +144,7 @@
 - 여섯째 날 오전 6시부터 일곱째 날 오전 6시까지 → `double-ridge-s13` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s13`
 - 일곱째 날 오전 6시부터 여덟째 날 오전 6시까지 → `double-ridge-s14` § 사건과 판정; `double-ridge-roster` § 바깥 인물 명부; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s14`
 - 여덟째 날 오전 6시부터 아홉째 날 오전 6시까지 → `double-ridge-s15` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s15`
+- 아홉째 날 오전 6시부터 열째 날 오전 6시까지 → `double-ridge-s16` § 사건과 판정; `double-ridge-resume` § 최신 종료 상태 · `ing-20261219-double-ridge-s16`
 
 ## 사건 (28)
 

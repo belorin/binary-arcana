@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-s00` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-s00.md](../../../wiki/double-ridge-s00.md) · 3,693자 · 절 18개
+- id: `double-ridge-s00` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-s00.md](../../../wiki/double-ridge-s00.md) · 3,812자 · 절 19개
 - 별칭: 두등 공동역 분쟁
 - 요약: 흰턱 전쟁 12년 뒤 두등 공동역 분쟁 후보. 60명 전원의 능력 잠금, 조직·개인 목적과 진행 전제.
 - 태그: 건너별, 시뮬레이션, 전쟁, 능력
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `white-ledge-war`, `double-ridge-roster`, `ability-functions-and-meta`, `causal-roleplay`, `double-ridge-s01`, `double-ridge-s02`, `double-ridge-engine`, `double-ridge-s03`, `double-ridge-s04`, `double-ridge-s05`, `double-ridge-resume`, `double-ridge-s06`, `double-ridge-s07`, `double-ridge-s08`, `double-ridge-s09`, `double-ridge-s10`, `double-ridge-s11`, `double-ridge-s12`, `double-ridge-s13`, `double-ridge-s14`, `double-ridge-s15`
+- 관련 문서: `white-ledge-war`, `double-ridge-roster`, `ability-functions-and-meta`, `causal-roleplay`, `double-ridge-s01`, `double-ridge-s02`, `double-ridge-engine`, `double-ridge-s03`, `double-ridge-s04`, `double-ridge-s05`, `double-ridge-resume`, `double-ridge-s06`, `double-ridge-s07`, `double-ridge-s08`, `double-ridge-s09`, `double-ridge-s10`, `double-ridge-s11`, `double-ridge-s12`, `double-ridge-s13`, `double-ridge-s14`, `double-ridge-s15`, `double-ridge-s16`
 
 ## 절 목차
 
@@ -32,6 +32,7 @@
 - 진행 기록 — 정오 8280분 · L74–76 · 96자 · `4b48c693` — 일곱째 날 오전 6시 기록까지 진행했다.
 - 진행 기록 — 정오 9720분 · L78–80 · 96자 · `67134b61` — 여덟째 날 오전 6시 기록까지 진행했다.
 - 진행 기록 — 정오 11160분 · L82–84 · 96자 · `24b3bde9` — 아홉째 날 오전 6시 기록까지 진행했다.
+- 진행 기록 — 정오 12600분 · L86–88 · 95자 · `28d53181` — 열째 날 오전 6시 기록까지 진행했다.
 
 ## 장부에 기록된 반영 지식
 
