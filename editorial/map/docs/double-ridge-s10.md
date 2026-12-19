@@ -2,11 +2,11 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-s10` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-s10.md](../../../wiki/double-ridge-s10.md) · 21,989자 · 절 5개
+- id: `double-ridge-s10` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-s10.md](../../../wiki/double-ridge-s10.md) · 22,219자 · 절 6개
 - 요약: 셋째 날 문턱 재설계 실패·공구 대여 중지·창고 협의 결렬과 바깥에 알리겠다는 말·일당 미지급·유리 잔금 절반 종결.
 - 태그: 두등, 시뮬레이션, 정치, 생활
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s00`, `double-ridge-s09`, `double-ridge-engine`, `double-ridge-resume`, `double-ridge-s11`
+- 관련 문서: `double-ridge-s00`, `double-ridge-s09`, `double-ridge-engine`, `double-ridge-resume`, `double-ridge-s11`, `double-ridge-review-01`
 
 ## 절 목차
 
@@ -15,9 +15,10 @@
 - (도입부) · L2–3 · 116자 · `0dfdefa6` — 제2회 역사 시뮬레이션 · 정본 미채택.
 - 범위와 가정 · L5–7 · 402자 · `10e0003f` — 셋째 날 하루와 그 밤을 한 차례로 실행했다.
 - 시간별 인원 · L9–23 · 1,134자 · `0da556ff` — (표)
-- 사건과 판정 · L25–188 · 9,108자 · `de39a567` — (표)
+- 사건과 판정 · L25–188 · 9,154자 · `e180410d` — (표)
 - 종료 상태 · L190–243 · 1,553자 · `4ea90a69` — contract: 진위 미결
 - 전원 장부 · L245–308 · 9,574자 · `45baa71c` — (표)
+- 검토에 따른 장면 정정 · L311–313 · 164자 · `f3049ce4` — 열째 날 운영 검토에 따라 +2640분의 음높이와 반복 울림의 묘사를 보완했다.
 
 ## 장부에 기록된 반영 지식
 

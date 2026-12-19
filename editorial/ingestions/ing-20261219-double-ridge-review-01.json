@@ -1,0 +1,40 @@
+{
+  "id": "ing-20261219-double-ridge-review-01",
+  "processed_on": "2026-12-19",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "셋째 날부터 열째 날까지 재현 검증과 작용 정정",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-review-01",
+          "section": "실제 검증"
+        },
+        {
+          "doc_id": "double-ridge-review-01",
+          "section": "실제 장면의 정정"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "concept",
+      "title": "생활·현안 점검과 사이, 보정 근거를 반영한 개작",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-review-01",
+          "section": "실행 구조의 개작"
+        },
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "열째 날 개작 — 우선 적용"
+        }
+      ]
+    }
+  ]
+}

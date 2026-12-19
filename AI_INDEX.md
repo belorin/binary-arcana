@@ -479,6 +479,9 @@
 - **[두등 공동역 분쟁 — 아홉째 날 오전 6시부터 열째 날 새벽 6시](wiki/double-ridge-s16.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +12600분 · 정본 미채택
   - 아홉째 날 중복분 상계안은 평의회 문의로 넘어가고 공용 공구 관리 명의는 다시 갈림.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s16/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s16.md)
+- **[두등 공동역 — 열째 날 운영 검토와 개작](wiki/double-ridge-review-01.md)** · 수정: 2026-12-19 · 상태: 진행자용 · 운영 개작 · 정본 미채택
+  - S10~S16 재현 검사, 능력 해석 정정과 열째 날부터의 생활·현안·사이 운영 개선.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-review-01/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-review-01.md)
 
 ## 대국 기록
 

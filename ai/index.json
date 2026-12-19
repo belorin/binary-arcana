@@ -7,7 +7,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 163,
+  "document_count": 164,
   "documents": [
     {
       "id": "welcome",
@@ -4844,7 +4844,8 @@
         "double-ridge-s13",
         "double-ridge-s14",
         "double-ridge-s15",
-        "double-ridge-s16"
+        "double-ridge-s16",
+        "double-ridge-review-01"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s00.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s00.md",
@@ -5122,7 +5123,8 @@
         "double-ridge-s13",
         "double-ridge-s14",
         "double-ridge-s15",
-        "double-ridge-s16"
+        "double-ridge-s16",
+        "double-ridge-review-01"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-resume.md",
@@ -5259,7 +5261,8 @@
         "double-ridge-s09",
         "double-ridge-engine",
         "double-ridge-resume",
-        "double-ridge-s11"
+        "double-ridge-s11",
+        "double-ridge-review-01"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s10.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s10.md",
@@ -5316,7 +5319,8 @@
         "double-ridge-s11",
         "double-ridge-engine",
         "double-ridge-resume",
-        "double-ridge-s13"
+        "double-ridge-s13",
+        "double-ridge-review-01"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s12.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s12.md",
@@ -5433,6 +5437,35 @@
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s16.md",
       "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-s16/",
       "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-s16"
+    },
+    {
+      "id": "double-ridge-review-01",
+      "title": "두등 공동역 — 열째 날 운영 검토와 개작",
+      "aliases": [],
+      "category": "롤플레잉",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "검토",
+        "계산"
+      ],
+      "summary": "S10~S16 재현 검사, 능력 해석 정정과 열째 날부터의 생활·현안·사이 운영 개선.",
+      "review_state": "unassessed",
+      "review_label": "진행자용 · 운영 개작 · 정본 미채택",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
+      "related_ids": [
+        "double-ridge-resume",
+        "double-ridge-engine",
+        "double-ridge-s10",
+        "double-ridge-s12",
+        "double-ridge-s16",
+        "three-gifts"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-review-01.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-review-01.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-review-01/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-review-01"
     }
   ]
 }

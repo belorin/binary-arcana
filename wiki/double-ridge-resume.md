@@ -20,6 +20,11 @@
 - **새 인물:** 시작 전 설정 원칙에 따라, 바깥 사람이 들어올 가능성이 있으면 미리 바깥 인물 명부를 잠가 두고 거기서만 등장시킨다. 넷째 날의 고델·투암·리세는 판정 전에 잠갔지만 시작 전 설정은 아닌 예외로 표시해 둔다.
 - **기록과 보고:** 최신 재개 장부에서 잇고 과거를 다시 계산하지 않는다. 결과는 정사가 아니며, 새 가정과 정본 사실을 구분한다.
 
+
+## 열째 날 개작 — 우선 적용
+
+[운영 검토 및 개작](./double-ridge-review-01.md)을 먼저 읽는다. 위의 기존 원칙을 대체하는 것이 아니라 구체화한다. 특히 24시간마다 전원 상태 검토(관측·일상·미관측을 구별), 미결 현안의 다음 검토 기한, 실제 효과와 보정의 연결, 사이의 별도 적용을 지킨다. 나루엔의 회복 완료는 미확인이다. 기존 난수와 상태를 재굴림하지 않는다. 최신 실행 함수의 `reviewClock`과 `followups`는 다음 실행에서 초기화되는 진행 메타데이터이며 역사적 사실이 아니다. 첫 실행에서 미결 현안의 기한을 명시한다. 과거 +12600 상태는 그대로다.
+
 ## 최신 실행 함수
 
 ```javascript
@@ -35,6 +40,14 @@ function advance(state,roster,plan,rng=Math.random){
   for(const [id,q] of due){q.status="ready";log(tick.t,"due",q.label,{id})}
   if(tick.env){Object.assign(state.environment,tick.env);log(tick.t,"environment",JSON.stringify(tick.env))}
   const moved=new Set();
+  // Review deadlines are not automatic outcomes. They require an explicit review, including an honest unobserved status.
+  state.reviewClock??={};state.followups??={};
+  for(const [id,p] of Object.entries(P))state.reviewClock[id]??=state.minute;
+  for(const [id,when] of Object.entries(state.reviewClock))check(tick.t-when<=1440,"person review overdue "+id);
+  for(const [id,q] of Object.entries(state.followups))if(q.status==="open")check(q.next>=tick.t,"missed followup "+id);
+  for(const x of tick.review||[]){check(Array.isArray(x.ids)&&x.ids.length>0&&["routine","observed","unobserved","unchanged"].includes(x.kind)&&typeof x.note==="string"&&x.note.trim(),"review declaration");for(const id of x.ids){check(P[id],"review unknown "+id);state.reviewClock[id]=tick.t}log(tick.t,"review",x.note,{ids:x.ids,reviewKind:x.kind})}
+  for(const [id,next] of Object.entries(tick.followups||{})){check(next&&["open","closed"].includes(next.status)&&typeof next.note==="string"&&next.note.trim()&&(next.status==="closed"||Number.isInteger(next.next)&&next.next>tick.t),"followup declaration "+id);state.followups[id]=next}
+  for(const [id,q] of Object.entries(state.followups))if(q.status==="open")check(q.next>tick.t,"unreviewed due followup "+id);
   for(const j of tick.join||[]){if(j.if&&state.objects[j.if[0]]!==j.if[1])continue;check(roster[j.id]&&!P[j.id],"join "+j.id);P[j.id]={zone:j.z,known:roster[j.id].known,status:"정상",activity:j.why,facts:[...(j.facts||[])]};log(tick.t,"join",j.why,{id:j.id,z:j.z})}
   for(const [id,to,why,cond] of tick.m||[]){if(cond&&state.objects[cond[0]]!==cond[1])continue;const p=P[id];check(p&&!moved.has(id)&&p.zone!==to,"move "+id);const route=path(p.zone,to);check(route.slice(1).reduce((n,z,i)=>n+(["UY","VZ"].includes([route[i],z].sort().join(""))?20:2),0)<=dt,"travel "+id+" "+route.join("→"));check(!Object.values(state.tasks).some(q=>["running","ready"].includes(q.status)&&q.workers.includes(id)),"busy "+id);log(tick.t,"move",why,{id,route});p.zone=to;p.activity=why;moved.add(id)}
   for(const a of tick.a||[]){
@@ -46,6 +59,7 @@ function advance(state,roster,plan,rng=Math.random){
    for(const [id,n] of a.use||[])check(actors.includes(id)&&P[id].known>=n,"ability "+a.id);
    if(a.exp)check(actors.includes(a.exp[0])&&P[a.exp[0]].known+1===a.exp[1],"latent");
    if(a.complete){const q=state.tasks[a.complete];check(q?.status==="ready"&&q.workers.every(id=>actors.includes(id)),"completion "+a.id);q.status="complete"}
+   if(a.roll&&a.mod){check(Number.isInteger(a.mod)&&typeof a.modWhy==="string"&&a.modWhy.trim(),"modifier reason "+a.id);check((a.use||[]).length>0||typeof a.circumstance==="string"&&a.circumstance.trim(),"modifier source "+a.id)}
    let dice=null,key="certain";if(a.roll){dice=[1+Math.floor(rng()*6),1+Math.floor(rng()*6)];const n=dice[0]+dice[1]+(a.mod||0);key=n>=10?"success":n>=7?"partial":"failure"}
    const out=a.o[key];check(out,"result "+a.id+" "+key);
    Object.assign(state.objects,out.obj||{});
@@ -58,6 +72,8 @@ function advance(state,roster,plan,rng=Math.random){
   }
   check(Object.values(state.tasks).every(q=>q.status!=="ready"),"unfinished due event");state.minute=tick.t;
   const c={};for(const p of Object.values(P))c[p.zone]=(c[p.zone]||0)+1;check(Object.keys(P).every(id=>roster[id])&&Object.values(c).reduce((s,n)=>s+n,0)===Object.keys(P).length,"population");
+  check((c.K||0)<=18&&(c.L||0)<=18,"lodging capacity");
+  for(const [id,p] of Object.entries(P))state.reviewClock[id]??=tick.t;
   counts.push({t:tick.t,dt,c,known:Object.values(P).reduce((s,p)=>s+p.known,0)})
  }
  return {state,events,counts}

@@ -58,7 +58,7 @@
 | +2640 | G 재지지 설계 결론 | H12, S09, S24, H24, H23, H15 / 2+3=5 | 보관 목재는 결 방향 때문에 하중을 받을 수 없다. 새 목재가 필요하다. 둘째 날까지의 공동부담 약속은 새 지출을 자동 승인하지 않으므로 오늘 착수는 없다. |
 | +2640 | A 공구 대여 재개 여부 | H01, S01, H34, S26, S11, S02 / 4+1=5 | 하렌은 관리 명의가 정해지기 전에는 대여를 다시 열 수 없다고 한다. 이르안은 그것이 창고 인수 문제와 같은 뿌리라고 받는다. 대여 중지가 이어진다. |
 | +2640 | A 일당 장부 다시 맞추기 | S11, H28, H10, H04, S23 / 6+3=9 | 두 확인서의 합과 오벨이 기억하는 합계가 다르다는 것은 확인된다. 어느 줄에서 어긋났는지는 원래 작업 기록이 부족해 짚지 못한다. |
-| +2640 | F 두 줄 사이의 음 | S19 → H29 / 4+6=10 | 마이가 친 현과 한 박자 뒤의 울림 사이에서, 하문은 아무도 치지 않은 음 하나를 머릿속에 분명히 듣는다. 따라 불러 보니 두 음 사이에 정확히 들어맞는다. 하문은 귀가 좋아진 것인지 자기 안에서 나는 것인지 마이에게 묻는다. |
+| +2640 | F 두 줄 사이의 음 | S19 → H29 / 4+6=10 | 마이가 낮은 현을 치고 다른 높은 현을 이어 친다. 낮은 현의 울림이 한 박자 뒤 되돌아오자 하문은 두 높이를 다시 비교할 수 있었다. 그때 아무도 내지 않은 중간 높이의 음 하나가 머릿속에 떠오른다. 따라 불러 보니 두 음 사이에 든다. 하문은 귀가 좋아진 것인지 자기 안에서 나는 것인지 마이에게 묻는다. |
 | +2640 | D 장터가 열림 | H06, H16, H22, H20, S21, S15, S06, S08 | 상인들은 창고에 맡긴 물건을 오늘도 꺼낼 수 있는지부터 묻는다. 에란은 원하는 사람의 일거리 희망만 받는다. 셀라는 그림을 펼친다. |
 | +2700 | 이동 | S24 G→A | 재설계 결과 보고 |
 | +2700 | 이동 | S17 E→A | 회의 심부름 대기 |
@@ -306,3 +306,8 @@
 | S24 | 마론 | G | 2 | 정상 | 공방의 새벽 | interim, crack, wage_open, fund_dispute, avoid_threshold, repair_yes, cold_now, room_question, repair_scope, wood_received, fix_no, refit_wood, refit_report |
 | S25 | 티온 | V | 1 | 정상 | 귀가한 두 친구 | interim, wage_open, fund_dispute, pay_request, pay_yes, workers_return, paid_none, new_job, private_released, job_partial, old_debt_distinct, book_partial, glass_damage, private_result_known, wage_news, paid_none2, glass_half |
 | S26 | 사온 | A | 2 | 정상 | 넷째 날 새벽 | interim, copies, wage_open, fund_dispute, pay_yes, lease_partial, cross_demands, voice_partial, repair_request, repair_yes, cold_warning, issuer_dispute, note_split, inventory_once, fix_no, next_joint, key_leave_request, key_haren, tools_unassigned, tool_request, tool_yes, book_partial, loan_hold, agenda3, loan_denied, ware_escalate, lease_log, day3_close |
+
+
+## 검토에 따른 장면 정정
+
+[열째 날 운영 검토](./double-ridge-review-01.md)에 따라 +2640분의 음높이와 반복 울림의 묘사를 보완했다. 서로 다른 높이의 현 두 개는 기존 악기 장면의 편집 가안이며 주사위, 인물 지식, 발견 수와 사건 결과는 그대로다. 최초 실행 선언은 계산 장부에 보존한다.

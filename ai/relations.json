@@ -11,7 +11,7 @@
     "challenges": "반론 제기",
     "supports": "논거 제공"
   },
-  "edge_count": 1209,
+  "edge_count": 1219,
   "edges": [
     {
       "from": "welcome",
@@ -6410,6 +6410,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-s00",
+      "to": "double-ridge-review-01",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-roster",
       "to": "double-ridge-s00",
       "type": "related_to",
@@ -6782,6 +6788,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-resume",
+      "to": "double-ridge-review-01",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-s06",
       "to": "double-ridge-s00",
       "type": "related_to",
@@ -6914,6 +6926,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-s10",
+      "to": "double-ridge-review-01",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-s11",
       "to": "double-ridge-s00",
       "type": "related_to",
@@ -6976,6 +6994,12 @@
     {
       "from": "double-ridge-s12",
       "to": "double-ridge-s13",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s12",
+      "to": "double-ridge-review-01",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -7090,6 +7114,42 @@
     {
       "from": "double-ridge-s16",
       "to": "double-ridge-resume",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-review-01",
+      "to": "double-ridge-resume",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-review-01",
+      "to": "double-ridge-engine",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-review-01",
+      "to": "double-ridge-s10",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-review-01",
+      "to": "double-ridge-s12",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-review-01",
+      "to": "double-ridge-s16",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-review-01",
+      "to": "three-gifts",
       "type": "related_to",
       "basis": "manifest.related"
     },
