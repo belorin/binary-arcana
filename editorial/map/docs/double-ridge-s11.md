@@ -6,7 +6,7 @@
 - 요약: 넷째 날 양측이 바깥에 사람을 부르고 평의원 고델·짐꾼 투암·마을 창고 조합장 리세가 합류, 창고 문 앞 첫 몸싸움, 일당 평의회 몫만 전달.
 - 태그: 두등, 시뮬레이션, 정치, 생활
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s00`, `double-ridge-s10`, `double-ridge-engine`, `double-ridge-resume`, `double-ridge-roster`
+- 관련 문서: `double-ridge-s00`, `double-ridge-s10`, `double-ridge-engine`, `double-ridge-resume`, `double-ridge-roster`, `double-ridge-s12`
 
 ## 절 목차
 
