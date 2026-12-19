@@ -6,7 +6,7 @@
 - 요약: 둘째 날 유리 개봉·공구 대여 및 반환·야간 교대·셋째 날 아침.
 - 태그: 두등, 시뮬레이션, 정치, 생활
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s00`, `double-ridge-s08`, `double-ridge-engine`, `double-ridge-resume`
+- 관련 문서: `double-ridge-s00`, `double-ridge-s08`, `double-ridge-engine`, `double-ridge-resume`, `double-ridge-s10`
 
 ## 절 목차
 

@@ -458,6 +458,9 @@
 - **[두등 공동역 분쟁 — 둘째 날 오후 2시부터 셋째 날 새벽 6시](wiki/double-ridge-s09.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +2520분 · 정본 미채택
   - 둘째 날 유리 개봉·공구 대여 및 반환·야간 교대·셋째 날 아침.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s09/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s09.md)
+- **[두등 공동역 분쟁 — 셋째 날 오전 6시부터 넷째 날 새벽 6시](wiki/double-ridge-s10.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +3960분 · 정본 미채택
+  - 셋째 날 문턱 재설계 실패·공구 대여 중지·창고 협의 결렬과 바깥에 알리겠다는 말·일당 미지급·유리 잔금 절반 종결.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s10/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s10.md)
 
 ## 대국 기록
 

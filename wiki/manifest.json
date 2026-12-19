@@ -4816,7 +4816,8 @@
         "double-ridge-s06",
         "double-ridge-s07",
         "double-ridge-s08",
-        "double-ridge-s09"
+        "double-ridge-s09",
+        "double-ridge-s10"
       ],
       "aliases": [
         "두등 공동역 분쟁"
@@ -4967,7 +4968,8 @@
         "double-ridge-s06",
         "double-ridge-s07",
         "double-ridge-s08",
-        "double-ridge-s09"
+        "double-ridge-s09",
+        "double-ridge-s10"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5079,7 +5081,8 @@
         "double-ridge-s06",
         "double-ridge-s07",
         "double-ridge-s08",
-        "double-ridge-s09"
+        "double-ridge-s09",
+        "double-ridge-s10"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5186,6 +5189,34 @@
       "related": [
         "double-ridge-s00",
         "double-ridge-s08",
+        "double-ridge-engine",
+        "double-ridge-resume",
+        "double-ridge-s10"
+      ],
+      "aliases": [],
+      "review_state": "unassessed",
+      "last_enriched_on": "2026-12-19"
+    },
+    {
+      "path": "wiki/double-ridge-s10.md",
+      "publish": true,
+      "order": 145,
+      "id": "double-ridge-s10",
+      "title": "두등 공동역 분쟁 — 셋째 날 오전 6시부터 넷째 날 새벽 6시",
+      "category": "롤플레잉",
+      "status": "진행 중 · 정오 +3960분 · 정본 미채택",
+      "updated": "2026-12-19",
+      "summary": "셋째 날 문턱 재설계 실패·공구 대여 중지·창고 협의 결렬과 바깥에 알리겠다는 말·일당 미지급·유리 잔금 절반 종결.",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "정치",
+        "생활"
+      ],
+      "source": "",
+      "related": [
+        "double-ridge-s00",
+        "double-ridge-s09",
         "double-ridge-engine",
         "double-ridge-resume"
       ],
