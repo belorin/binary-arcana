@@ -64,6 +64,11 @@ export function initA08(a07, lock) {
 export function applyDay(s, dec, lock) {
   need(dec.day === s.day, `결정 파일의 날 ${dec.day} ≠ 상태의 날 ${s.day}`);
   if (lock.patch1 && s.day === lock.patch1.fromDay) applyPatch1(s, lock.patch1.fromDay);
+  if (lock.patch2 && s.day === lock.patch2.fromDay && !s.patch2) {
+    s.patch2 = { fromDay: lock.patch2.fromDay };
+    for (const [id, p] of Object.entries(s.people)) if (p.traits) p.hunger = (lock.patch2.initialHunger || {})[id] ?? 0;
+    s.objects.kitchen.portions = lock.patch2.initialPortions ?? 0;
+  }
   const before = total(s) + s.external.out - s.external.in;
   const dayStart = s.minute;
   const stats = { full: 0, less: 0, kinds: {} };
@@ -94,12 +99,15 @@ export function applyDay(s, dec, lock) {
   return s;
 }
 
+const hungerOf = p => p.hunger ?? 0;
+const sideP = p => p.stakes.find(x => x.faction)?.p ?? 0;
 const RESTRAINT = {
-  "위험": (p) => p.traits && p.traits.과감 <= 3,
-  "의리": (p, r) => p.traits && p.traits.연대 >= 4 && r.for,
+  // A08.2: 굶주림이 깊어질수록 위험을 이유로 덜 할 수 있는 문턱이 낮아진다. 굶주림 3 이상이면 의리·체면도 이유가 되지 못한다.
+  "위험": (p) => p.traits && p.traits.과감 <= 3 - Math.max(0, hungerOf(p) - 1),
+  "의리": (p, r, s, id) => p.traits && p.traits.연대 >= 4 && r.for && hungerOf(p) < 3 && !(sideP(p) >= 8 && [].concat(r.for).some(f => (f.length === 1 ? f : f[0]) !== id[0])),
   "비용": (p, r) => typeof r.cost === "number" && r.cost > p.purse,
   "정보": (p, r, s, id) => r.unknown && !(s.knowledge[r.unknown] || []).includes(id),
-  "체면": (p) => p.traits && p.traits.체면 <= 2
+  "체면": (p) => p.traits && p.traits.체면 <= 2 && hungerOf(p) < 3
 };
 
 function applyScene(s, sc, lock, dayStart, stats) {
@@ -118,6 +126,13 @@ function applyScene(s, sc, lock, dayStart, stats) {
     need(ch.choice && ch.reason && ch.reason.length >= 8, `${sc.id}: ${ch.who}의 선택에 이유가 없다`);
     need(ch.full && ch.full.length >= 4, `${sc.id}: ${ch.who}의 욕망이 끝까지 원하는 행동(full)이 없다`);
     need(["full", "less"].includes(ch.level), `${sc.id}: ${ch.who}의 level은 full 또는 less`);
+    if (s.patch2 && s.day >= s.patch2.fromDay && p.traits) {
+      // A08.2: full은 그 사람의 가장 무거운 걸린 것(2 이내)에서 나와야 한다. 편의 무게와 굶주림도 걸린 것이다.
+      const top = Math.max(...p.stakes.map(x => x.p));
+      const st = p.stakes.find(x => x.id === ch.basis);
+      need(st, `${sc.id}: ${ch.who}의 선택 근거(basis) 걸린 것이 없다 (가진 것: ${p.stakes.map(x => x.id + ":" + x.p).join(", ")})`);
+      need(st.p >= top - 2, `${sc.id}: ${ch.who}의 basis '${ch.basis}'(${st.p})는 가장 무거운 걸린 것(${top})보다 2 넘게 가볍다`);
+    }
     if (ch.level === "less") {
       const r = ch.restraint; need(r && RESTRAINT[r.kind], `${sc.id}: ${ch.who}가 덜 한 이유(restraint)의 종류가 없다`);
       need(RESTRAINT[r.kind](p, r, s, ch.who), `${sc.id}: ${ch.who}의 절제 '${r.kind}'가 기질·지갑·지식과 맞지 않는다 (기질 ${JSON.stringify(p.traits)}, 지갑 ${p.purse})`);
@@ -138,7 +153,7 @@ function applyScene(s, sc, lock, dayStart, stats) {
     need(ck.what, `${sc.id}: 판정 대상(what)`);
     if (ck.kind === "ability" || (ck.kind === "fight" && ck.ability)) need(ck.ability >= 1 && ck.ability <= p.known, `${sc.id}: ${ck.who}는 능력 ${ck.ability}를 발견하지 않았다`);
     if (ck.kind === "discover") { need(ck.ability === p.known + 1, `${sc.id}: 발견은 순서대로`); need(ck.condition, `${sc.id}: 발견 조건`); }
-    const injMod = p.injury >= 2 && ["skill", "fight"].includes(ck.kind) ? -2 : 0;
+    const injMod = (p.injury >= 2 && ["skill", "fight"].includes(ck.kind) ? -2 : 0) + (hungerOf(p) >= 3 && ["skill", "fight"].includes(ck.kind) ? -1 : 0);
     const d = roll2(s), n = d.n + mod + injMod, pass = ck.bands ? null : n >= ck.dc;
     const r = { id: ck.id, who: ck.who, kind: ck.kind, ability: ck.ability ?? null, what: ck.what, dice: [d.a, d.b], mod: mod + injMod, total: n, dc: ck.dc, pass };
     if (ck.kind === "discover" && pass) {
@@ -175,7 +190,8 @@ function spreadPublic(s, sc, lock) {
   for (const [path] of (sc._objects || [])) flagStakes(s, path.split(".")[0], ids, sc.id);
   for (const h of sc._harm || []) propagateHarm(s, h, ids, 1, sc.id);
   for (const t of sc._threat || []) propagateThreat(s, t, ids.filter(id => !sc.actors.includes(id)), 1, sc.id);
-  s.pendingRumors.push({ scene: sc.id, day: s.day, objects: (sc._objects || []).map(o => o[0]), harm: sc._harm || [], threat: sc._threat || [] });
+  for (const g of sc._gain || []) applyGain(s, g[0], g[1], ids.filter(id => !sc.actors.includes(id)), g[2], sc.id);
+  s.pendingRumors.push({ scene: sc.id, day: s.day, objects: (sc._objects || []).map(o => o[0]), harm: sc._harm || [], threat: sc._threat || [], ...(sc._gain ? { gain: sc._gain } : {}) });
 }
 
 function propagateHarm(s, h, ids, mult, cause) {
@@ -219,6 +235,15 @@ function propagateThreat(s, t, ids, mult, cause) {
   }
 }
 
+function applyGain(s, side, amount, ids, text, cause) {
+  const other = side === "H" ? "S" : "H";
+  for (const id of ids) {
+    const p = s.people[id]; if (!p?.traits) continue;
+    const st = p.stakes.find(x => x.faction); if (!st) continue;
+    st.p = round(clamp(st.p + (sideOf(id) === side ? -amount * 0.5 : amount * 0.5), 0, 10));
+  }
+}
+
 function account(s, k) {
   if (k === "fundH" || k === "fundS") return { get: () => s.funds[k[4]], set: v => (s.funds[k[4]] = v) };
   if (k === "kitchen") return { get: () => s.objects.kitchen.fund, set: v => (s.objects.kitchen.fund = v) };
@@ -254,6 +279,14 @@ function applyEffects(s, e, sc, rec, got, lock) {
     (sc._threat ??= []).push([from, to, g, text]); (rec.threat ??= []).push([from, to, g, text]);
     propagateThreat(s, [from, to, g, text], sc.actors.filter(id => sideOf(id) === to), 1, sc.id);
   }
+  for (const [side, amount, text] of e.gain || []) {
+    // A08.2: 편의 득실. 얻은 편 사람(알게 된 사람)의 편 무게는 풀리고, 잃은 편은 조인다.
+    need(["H", "S"].includes(side) && amount > 0 && text, `${sc.id}: gain [얻은 편, 크기, 문장]`);
+    (sc._gain ??= []).push([side, amount, text]); (rec.gain ??= []).push([side, amount, text]);
+    applyGain(s, side, amount, sc.actors, text, sc.id);
+  }
+  for (const [n, why] of e.portions || []) { s.objects.kitchen.portions = round((s.objects.kitchen.portions ?? 0) + n); need(s.objects.kitchen.portions >= 0 && why, `${sc.id}: portions`); (rec.portions ??= []).push([n, why]); }
+  for (const [id, n, why] of e.eat || []) { const p = s.people[id]; p.hunger = Math.max(0, (p.hunger ?? 0) - n); (p.fedDay = s.day); (rec.eat ??= []).push([id, n, why]); }
   for (const [id, stakeId, delta, why] of e.pressure || []) {
     const st = s.people[id].stakes.find(x => x.id === stakeId); need(st && typeof delta === "number" && why, `${sc.id}: pressure ${id}.${stakeId}`);
     st.p = round(clamp(st.p + delta, 0, 10)); (rec.pressure ??= []).push([id, stakeId, delta, why]);
@@ -268,6 +301,7 @@ function applyEffects(s, e, sc, rec, got, lock) {
     p.injury = Math.max(p.injury, level); if (level >= 4) { p.status = "사망"; p.zone = "R"; }
     (rec.injuries ??= []).push([id, level, text]);
   }
+  for (const [id, level, text] of e.setInjury || []) { const p = s.people[id]; need(level >= 0 && level < 4 && text, `${sc.id}: setInjury`); p.injury = level; (rec.injuries ??= []).push([id, level, text]); }
   for (const [id, stakeId, patch] of e.stake || []) {
     const st = s.people[id].stakes.find(x => x.id === stakeId); need(st, `${sc.id}: 걸린 것 ${id}.${stakeId}`);
     Object.assign(st, clone(patch)); st.touched = s.day; (rec.stakeChanges ??= []).push([id, stakeId, patch]);
@@ -284,6 +318,36 @@ function applyEffects(s, e, sc, rec, got, lock) {
   for (const [id, status] of e.status || []) s.people[id].status = status;
 }
 
+// ---- A08.2 끼니: 생활권(U·V)에서 밤을 나는 사람은 집에서 먹는다. 역에서 밤을 나는 사람은 부엌 몫이나 자기 돈으로 먹는다.
+// 부엌 몫은 dec.kitchen.order(누에가 정한 순서)대로, 없으면 돈이 모자란 사람부터 나간다. 돈으로 사 먹는 값은 생활권 마을로 나간다(외부).
+function feed(s, lock, dec) {
+  const price = s.objects.snow ? round(1 / 3) : round(1 / 6);
+  const k = s.objects.kitchen; k.portions ??= 0;
+  const log = { price, kitchen: [], bought: [], hungry: [], home: 0 };
+  const station = Object.entries(s.people).filter(([id, p]) => p.zone !== "R" && p.traits && !["U", "V", "Y", "Z"].includes(p.zone));
+  for (const [id, p] of Object.entries(s.people)) if (p.zone !== "R" && p.traits && ["U", "V"].includes(p.zone)) { if (p.fedDay !== s.day) p.hunger = Math.max(0, (p.hunger ?? 0) - 1); log.home++; }
+  const policy = dec.kitchen || {};
+  const excluded = id => policy.exclude && [].concat(policy.exclude).includes(id[0]);
+  const order = [...(policy.order || []), ...station.map(([id]) => id).sort((a, b) => s.people[a].purse - s.people[b].purse)].filter((v, i, a) => a.indexOf(v) === i);
+  const fed = new Set(Object.entries(s.people).filter(([, p]) => p.fedDay === s.day).map(([id]) => id));
+  for (const id of order) {
+    const p = s.people[id]; if (!p || fed.has(id) || p.zone === "R" || ["U", "V", "Y", "Z"].includes(p.zone) || !p.traits) continue;
+    if ((policy.blockade || []).includes(id)) { p.hunger = (p.hunger ?? 0) + 1; log.hungry.push(id + ":" + p.hunger + "(포위)"); continue; }
+    if (k.portions >= 1 && !excluded(id) && (policy.order?.includes(id) || p.purse < price)) { k.portions = round(k.portions - 1); p.hunger = Math.max(0, (p.hunger ?? 0) - 1); fed.add(id); log.kitchen.push(id); continue; }
+    if (p.purse + 1e-9 >= price) { p.purse = round(p.purse - price); s.external.out = round(s.external.out + price); p.hunger = Math.max(0, (p.hunger ?? 0) - 1); fed.add(id); log.bought.push(id); continue; }
+    if (k.portions >= 1 && !excluded(id)) { k.portions = round(k.portions - 1); p.hunger = Math.max(0, (p.hunger ?? 0) - 1); fed.add(id); log.kitchen.push(id); continue; }
+    p.hunger = (p.hunger ?? 0) + 1; log.hungry.push(id + ":" + p.hunger);
+  }
+  // 굶주림 2부터는 먹는 것이 걸린 것이 된다.
+  for (const [, p] of Object.entries(s.people)) {
+    if (!p.traits || p.zone === "R") continue;
+    const st = p.stakes.find(x => x.id === "food");
+    if ((p.hunger ?? 0) >= 2) { const v = Math.min(10, 3 * p.hunger); if (st) st.p = v; else p.stakes.push({ id: "food", want: "먹는다", gap: "역에서 밤을 나는데 돈도 부엌 몫도 없다.", p: v, rate: 0, objects: ["kitchen", "stored"], talents: [], touched: -1, hungerStake: true }); }
+    else if (st) p.stakes = p.stakes.filter(x => x.id !== "food");
+  }
+  return log;
+}
+
 // ---- 하루의 끝 ----
 function endOfDay(s, lock, dec) {
   const C = lock.clock;
@@ -298,16 +362,24 @@ function endOfDay(s, lock, dec) {
     p.grudges = p.grudges.filter(g => g.g > 0.05);
     const towardOther = p.grudges.filter(g => { const t = g.against.length === 1 ? g.against : sideOf(g.against); return t !== sideOf(Object.keys(s.people).find(k => s.people[k] === p)); }).reduce((a, g) => a + g.g, 0);
     for (const st of p.stakes) {
-      if (st.touched === s.day) continue;
+      if (st.touched === s.day || st.hungerStake) continue;
       let add = st.rate;
       for (const o of st.objects) if (C.snow.touchDaily[o] && !s.objects.snow) { add += C.snow.touchDaily[o]; break; }
       if (st.faction) add += round(towardOther * 0.2);
       st.p = round(clamp(st.p + add, 0, 10));
     }
   }
+  if (s.patch2 && s.day >= s.patch2.fromDay) {
+    const night = dec.night || {};
+    for (const [id, p] of Object.entries(s.people)) {
+      if (!p.traits || ["R", "Y", "Z"].includes(p.zone)) continue;
+      if (night[id]) { need(lock.zones.includes(night[id]), "night 구역"); p.zone = night[id]; } else if (lock.patch2.home[id]) p.zone = lock.patch2.home[id];
+    }
+  }
+  const meals = s.patch2 && s.day >= s.patch2.fromDay ? feed(s, lock, dec) : null;
   const dcF = C.frost.dc.find(([a, b]) => s.day >= a && s.day <= b)[2];
   const f = roll2(s), frost = f.n >= dcF;
-  const night = { day: s.day, frost: { dice: [f.a, f.b], dc: dcF, frost } };
+  const night = { day: s.day, frost: { dice: [f.a, f.b], dc: dcF, frost } }; if (meals) night.meals = meals;
   s.daily.push({ day: s.day, night, scenes: dec.scenes.length, money: total(s), extIn: s.external.in, extOut: s.external.out,
     present: Object.values(s.people).filter(p => p.zone !== "R").length });
   s.day += 1; s.minute += 1440;
@@ -321,6 +393,7 @@ function endOfDay(s, lock, dec) {
       for (const h of r.harm) propagateHarm(s, h, rumorIds, mult, "소문:" + r.scene);
       for (const t of r.threat || []) propagateThreat(s, t, rumorIds, mult, "소문:" + r.scene);
     }
+    for (const g of r.gain || []) applyGain(s, g[0], g[1], rumorIds, g[2], "소문:" + r.scene);
   }
   s.flags = s.flags.filter(f => f.day >= s.day);
   if (s.day === s.secret.snowDay) {
