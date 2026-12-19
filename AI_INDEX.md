@@ -455,6 +455,9 @@
 - **[두등 공동역 분쟁 — 둘째 날 오전 8시 30분부터 오후 2시](wiki/double-ridge-s08.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +1560분 · 정본 미채택
   - 둘째 날 개인 운반 계약, 공용 공구 대여, 에란의 일거리 기록 및 외곽 이동.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s08/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s08.md)
+- **[두등 공동역 분쟁 — 둘째 날 오후 2시부터 셋째 날 새벽 6시](wiki/double-ridge-s09.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +2520분 · 정본 미채택
+  - 둘째 날 유리 개봉·공구 대여 및 반환·야간 교대·셋째 날 아침.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s09/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s09.md)
 
 ## 대국 기록
 
