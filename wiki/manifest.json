@@ -4824,7 +4824,10 @@
         "double-ridge-s14",
         "double-ridge-s15",
         "double-ridge-s16",
-        "double-ridge-review-01"
+        "double-ridge-review-01",
+        "double-ridge-recast-01",
+        "double-ridge-recast-02",
+        "double-ridge-parallel-engine"
       ],
       "aliases": [
         "두등 공동역 분쟁"
@@ -5081,7 +5084,7 @@
       "id": "double-ridge-resume",
       "title": "두등 공동역 분쟁 — 최신 재개 장부",
       "category": "롤플레잉",
-      "status": "진행자용 · 최신 체크포인트",
+      "status": "진행자용 · 활성 재실험 A02",
       "updated": "2026-12-19",
       "summary": "다른 세션에서 재개할 최신 실행 함수와 60인 상태.",
       "tags": [
@@ -5105,7 +5108,10 @@
         "double-ridge-s14",
         "double-ridge-s15",
         "double-ridge-s16",
-        "double-ridge-review-01"
+        "double-ridge-review-01",
+        "double-ridge-recast-01",
+        "double-ridge-recast-02",
+        "double-ridge-parallel-engine"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5227,7 +5233,7 @@
       "id": "double-ridge-s10",
       "title": "두등 공동역 분쟁 — 셋째 날 오전 6시부터 넷째 날 새벽 6시",
       "category": "롤플레잉",
-      "status": "진행 중 · 정오 +3960분 · 정본 미채택",
+      "status": "종전 비교 분기 · 비활성 · 정본 미채택",
       "updated": "2026-12-19",
       "summary": "셋째 날 문턱 재설계 실패·공구 대여 중지·창고 협의 결렬과 바깥에 알리겠다는 말·일당 미지급·유리 잔금 절반 종결.",
       "tags": [
@@ -5243,7 +5249,8 @@
         "double-ridge-engine",
         "double-ridge-resume",
         "double-ridge-s11",
-        "double-ridge-review-01"
+        "double-ridge-review-01",
+        "double-ridge-recast-02"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5256,7 +5263,7 @@
       "id": "double-ridge-s11",
       "title": "두등 공동역 분쟁 — 넷째 날 오전 6시부터 다섯째 날 새벽 6시",
       "category": "롤플레잉",
-      "status": "진행 중 · 정오 +5400분 · 정본 미채택",
+      "status": "종전 비교 분기 · 비활성 · 정본 미채택",
       "updated": "2026-12-19",
       "summary": "넷째 날 양측이 바깥에 사람을 부르고 평의원 고델·짐꾼 투암·마을 창고 조합장 리세가 합류, 창고 문 앞 첫 몸싸움, 일당 평의회 몫만 전달.",
       "tags": [
@@ -5272,7 +5279,8 @@
         "double-ridge-engine",
         "double-ridge-resume",
         "double-ridge-roster",
-        "double-ridge-s12"
+        "double-ridge-s12",
+        "double-ridge-recast-02"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5285,7 +5293,7 @@
       "id": "double-ridge-s12",
       "title": "두등 공동역 분쟁 — 다섯째 날 오전 6시부터 여섯째 날 새벽 6시",
       "category": "롤플레잉",
-      "status": "진행 중 · 정오 +6840분 · 정본 미채택",
+      "status": "종전 비교 분기 · 비활성 · 정본 미채택",
       "updated": "2026-12-19",
       "summary": "다섯째 날 몸싸움 뒤 출입 원칙 합의, 투암 귀가, 고델은 원본 서명을 받은 적 없음, 리세가 일당 차액 원인을 짚음, 하문 첫불, 두 벌 장부 하루 시험.",
       "tags": [
@@ -5301,7 +5309,8 @@
         "double-ridge-engine",
         "double-ridge-resume",
         "double-ridge-s13",
-        "double-ridge-review-01"
+        "double-ridge-review-01",
+        "double-ridge-recast-02"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5314,7 +5323,7 @@
       "id": "double-ridge-s13",
       "title": "두등 공동역 분쟁 — 여섯째 날 오전 6시부터 일곱째 날 새벽 6시",
       "category": "롤플레잉",
-      "status": "진행 중 · 정오 +8280분 · 정본 미채택",
+      "status": "종전 비교 분기 · 비활성 · 정본 미채택",
       "updated": "2026-12-19",
       "summary": "여섯째 날 새 목재 승인과 우회 지지 부분 설치, 고델 평의회 보고차 귀환, 마을이 창고 문제를 이유로 새역 몫 거절, 두 벌 장부 이틀째 시험.",
       "tags": [
@@ -5329,7 +5338,8 @@
         "double-ridge-s12",
         "double-ridge-engine",
         "double-ridge-resume",
-        "double-ridge-s14"
+        "double-ridge-s14",
+        "double-ridge-recast-02"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5342,7 +5352,7 @@
       "id": "double-ridge-s14",
       "title": "두등 공동역 분쟁 — 일곱째 날 오전 6시부터 여덟째 날 새벽 6시",
       "category": "롤플레잉",
-      "status": "진행 중 · 정오 +9720분 · 정본 미채택",
+      "status": "종전 비교 분기 · 비활성 · 정본 미채택",
       "updated": "2026-12-19",
       "summary": "일곱째 날 두 벌 장부 이 철 채택, 평의회가 하렌의 단독 동원을 견책하는 편지, 바깥 인물 명부 잠금.",
       "tags": [
@@ -5357,7 +5367,8 @@
         "double-ridge-s13",
         "double-ridge-engine",
         "double-ridge-resume",
-        "double-ridge-s15"
+        "double-ridge-s15",
+        "double-ridge-recast-02"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5370,7 +5381,7 @@
       "id": "double-ridge-s15",
       "title": "두등 공동역 분쟁 — 여덟째 날 오전 6시부터 아홉째 날 새벽 6시",
       "category": "롤플레잉",
-      "status": "진행 중 · 정오 +11160분 · 정본 미채택",
+      "status": "종전 비교 분기 · 비활성 · 정본 미채택",
       "updated": "2026-12-19",
       "summary": "여덟째 날 마을이 다툼 없는 새역 몫을 내 첫날 일당 대부분 지급, 공구 대여는 계속 막힘.",
       "tags": [
@@ -5385,7 +5396,8 @@
         "double-ridge-s14",
         "double-ridge-engine",
         "double-ridge-resume",
-        "double-ridge-s16"
+        "double-ridge-s16",
+        "double-ridge-recast-02"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5398,7 +5410,7 @@
       "id": "double-ridge-s16",
       "title": "두등 공동역 분쟁 — 아홉째 날 오전 6시부터 열째 날 새벽 6시",
       "category": "롤플레잉",
-      "status": "진행 중 · 정오 +12600분 · 정본 미채택",
+      "status": "종전 비교 분기 · 비활성 · 정본 미채택",
       "updated": "2026-12-19",
       "summary": "아홉째 날 중복분 상계안은 평의회 문의로 넘어가고 공용 공구 관리 명의는 다시 갈림.",
       "tags": [
@@ -5412,7 +5424,8 @@
         "double-ridge-s00",
         "double-ridge-s15",
         "double-ridge-engine",
-        "double-ridge-resume"
+        "double-ridge-resume",
+        "double-ridge-recast-02"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5442,6 +5455,82 @@
         "double-ridge-s12",
         "double-ridge-s16",
         "three-gifts"
+      ],
+      "aliases": [],
+      "review_state": "unassessed",
+      "last_enriched_on": "2026-12-19"
+    },
+    {
+      "path": "wiki/double-ridge-recast-01.md",
+      "publish": true,
+      "order": 153,
+      "id": "double-ridge-recast-01",
+      "title": "두등 공동역 분쟁 — 병렬 생활 재실험 A01",
+      "category": "롤플레잉",
+      "status": "종전 비교 분기 · 비활성 · 정본 미채택",
+      "updated": "2026-12-19",
+      "summary": "전원 일정 실행의 첫 모형 및 한계.",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "source": "",
+      "related": [
+        "double-ridge-recast-02",
+        "double-ridge-parallel-engine",
+        "double-ridge-s09"
+      ],
+      "aliases": [],
+      "review_state": "unassessed",
+      "last_enriched_on": "2026-12-19"
+    },
+    {
+      "path": "wiki/double-ridge-recast-02.md",
+      "publish": true,
+      "order": 154,
+      "id": "double-ridge-recast-02",
+      "title": "두등 공동역 분쟁 — 병렬 생활 재실험 A02",
+      "category": "롤플레잉",
+      "status": "활성 재실험 A02 · 정본 미채택",
+      "updated": "2026-12-19",
+      "summary": "인물별 선택과 제한 수요·식량·접근 갈등을 반영한 셋째 날부터 열째 날까지의 재실행.",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "source": "",
+      "related": [
+        "double-ridge-recast-01",
+        "double-ridge-parallel-engine",
+        "double-ridge-resume",
+        "double-ridge-review-01"
+      ],
+      "aliases": [],
+      "review_state": "unassessed",
+      "last_enriched_on": "2026-12-19"
+    },
+    {
+      "path": "wiki/double-ridge-parallel-engine.md",
+      "publish": true,
+      "order": 155,
+      "id": "double-ridge-parallel-engine",
+      "title": "두등 공동역 — 병렬 생활 실행 함수",
+      "category": "롤플레잉",
+      "status": "진행자용 · A02 실행 함수",
+      "updated": "2026-12-19",
+      "summary": "고정 시드와 초기 상태, 독립 행동 후보·거래·식량·갈등 및 재현 실행.",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "source": "",
+      "related": [
+        "double-ridge-recast-02",
+        "double-ridge-resume",
+        "double-ridge-roster"
       ],
       "aliases": [],
       "review_state": "unassessed",

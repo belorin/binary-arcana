@@ -6,7 +6,7 @@
 - 요약: 셋째 날 문턱 재설계 실패·공구 대여 중지·창고 협의 결렬과 바깥에 알리겠다는 말·일당 미지급·유리 잔금 절반 종결.
 - 태그: 두등, 시뮬레이션, 정치, 생활
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s00`, `double-ridge-s09`, `double-ridge-engine`, `double-ridge-resume`, `double-ridge-s11`, `double-ridge-review-01`
+- 관련 문서: `double-ridge-s00`, `double-ridge-s09`, `double-ridge-engine`, `double-ridge-resume`, `double-ridge-s11`, `double-ridge-review-01`, `double-ridge-recast-02`
 
 ## 절 목차
 

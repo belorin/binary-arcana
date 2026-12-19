@@ -1,0 +1,28 @@
+{
+  "id": "ing-20261219-double-ridge-recast-02",
+  "processed_on": "2026-12-19",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "concept",
+      "title": "두등 병렬 생활 재실행과 구조적 한계 수정",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-recast-02",
+          "section": "실제 변화 사건"
+        },
+        {
+          "doc_id": "double-ridge-parallel-engine",
+          "section": "실행 함수"
+        },
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "최신 종료 상태"
+        }
+      ]
+    }
+  ]
+}

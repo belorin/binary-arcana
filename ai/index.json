@@ -7,7 +7,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 164,
+  "document_count": 167,
   "documents": [
     {
       "id": "welcome",
@@ -4845,7 +4845,10 @@
         "double-ridge-s14",
         "double-ridge-s15",
         "double-ridge-s16",
-        "double-ridge-review-01"
+        "double-ridge-review-01",
+        "double-ridge-recast-01",
+        "double-ridge-recast-02",
+        "double-ridge-parallel-engine"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s00.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s00.md",
@@ -5106,7 +5109,7 @@
       ],
       "summary": "다른 세션에서 재개할 최신 실행 함수와 60인 상태.",
       "review_state": "unassessed",
-      "review_label": "진행자용 · 최신 체크포인트",
+      "review_label": "진행자용 · 활성 재실험 A02",
       "last_updated_on": "2026-12-19",
       "last_enriched_on": "2026-12-19",
       "related_ids": [
@@ -5124,7 +5127,10 @@
         "double-ridge-s14",
         "double-ridge-s15",
         "double-ridge-s16",
-        "double-ridge-review-01"
+        "double-ridge-review-01",
+        "double-ridge-recast-01",
+        "double-ridge-recast-02",
+        "double-ridge-parallel-engine"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-resume.md",
@@ -5253,7 +5259,7 @@
       ],
       "summary": "셋째 날 문턱 재설계 실패·공구 대여 중지·창고 협의 결렬과 바깥에 알리겠다는 말·일당 미지급·유리 잔금 절반 종결.",
       "review_state": "unassessed",
-      "review_label": "진행 중 · 정오 +3960분 · 정본 미채택",
+      "review_label": "종전 비교 분기 · 비활성 · 정본 미채택",
       "last_updated_on": "2026-12-19",
       "last_enriched_on": "2026-12-19",
       "related_ids": [
@@ -5262,7 +5268,8 @@
         "double-ridge-engine",
         "double-ridge-resume",
         "double-ridge-s11",
-        "double-ridge-review-01"
+        "double-ridge-review-01",
+        "double-ridge-recast-02"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s10.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s10.md",
@@ -5282,7 +5289,7 @@
       ],
       "summary": "넷째 날 양측이 바깥에 사람을 부르고 평의원 고델·짐꾼 투암·마을 창고 조합장 리세가 합류, 창고 문 앞 첫 몸싸움, 일당 평의회 몫만 전달.",
       "review_state": "unassessed",
-      "review_label": "진행 중 · 정오 +5400분 · 정본 미채택",
+      "review_label": "종전 비교 분기 · 비활성 · 정본 미채택",
       "last_updated_on": "2026-12-19",
       "last_enriched_on": "2026-12-19",
       "related_ids": [
@@ -5291,7 +5298,8 @@
         "double-ridge-engine",
         "double-ridge-resume",
         "double-ridge-roster",
-        "double-ridge-s12"
+        "double-ridge-s12",
+        "double-ridge-recast-02"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s11.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s11.md",
@@ -5311,7 +5319,7 @@
       ],
       "summary": "다섯째 날 몸싸움 뒤 출입 원칙 합의, 투암 귀가, 고델은 원본 서명을 받은 적 없음, 리세가 일당 차액 원인을 짚음, 하문 첫불, 두 벌 장부 하루 시험.",
       "review_state": "unassessed",
-      "review_label": "진행 중 · 정오 +6840분 · 정본 미채택",
+      "review_label": "종전 비교 분기 · 비활성 · 정본 미채택",
       "last_updated_on": "2026-12-19",
       "last_enriched_on": "2026-12-19",
       "related_ids": [
@@ -5320,7 +5328,8 @@
         "double-ridge-engine",
         "double-ridge-resume",
         "double-ridge-s13",
-        "double-ridge-review-01"
+        "double-ridge-review-01",
+        "double-ridge-recast-02"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s12.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s12.md",
@@ -5340,7 +5349,7 @@
       ],
       "summary": "여섯째 날 새 목재 승인과 우회 지지 부분 설치, 고델 평의회 보고차 귀환, 마을이 창고 문제를 이유로 새역 몫 거절, 두 벌 장부 이틀째 시험.",
       "review_state": "unassessed",
-      "review_label": "진행 중 · 정오 +8280분 · 정본 미채택",
+      "review_label": "종전 비교 분기 · 비활성 · 정본 미채택",
       "last_updated_on": "2026-12-19",
       "last_enriched_on": "2026-12-19",
       "related_ids": [
@@ -5348,7 +5357,8 @@
         "double-ridge-s12",
         "double-ridge-engine",
         "double-ridge-resume",
-        "double-ridge-s14"
+        "double-ridge-s14",
+        "double-ridge-recast-02"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s13.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s13.md",
@@ -5368,7 +5378,7 @@
       ],
       "summary": "일곱째 날 두 벌 장부 이 철 채택, 평의회가 하렌의 단독 동원을 견책하는 편지, 바깥 인물 명부 잠금.",
       "review_state": "unassessed",
-      "review_label": "진행 중 · 정오 +9720분 · 정본 미채택",
+      "review_label": "종전 비교 분기 · 비활성 · 정본 미채택",
       "last_updated_on": "2026-12-19",
       "last_enriched_on": "2026-12-19",
       "related_ids": [
@@ -5376,7 +5386,8 @@
         "double-ridge-s13",
         "double-ridge-engine",
         "double-ridge-resume",
-        "double-ridge-s15"
+        "double-ridge-s15",
+        "double-ridge-recast-02"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s14.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s14.md",
@@ -5396,7 +5407,7 @@
       ],
       "summary": "여덟째 날 마을이 다툼 없는 새역 몫을 내 첫날 일당 대부분 지급, 공구 대여는 계속 막힘.",
       "review_state": "unassessed",
-      "review_label": "진행 중 · 정오 +11160분 · 정본 미채택",
+      "review_label": "종전 비교 분기 · 비활성 · 정본 미채택",
       "last_updated_on": "2026-12-19",
       "last_enriched_on": "2026-12-19",
       "related_ids": [
@@ -5404,7 +5415,8 @@
         "double-ridge-s14",
         "double-ridge-engine",
         "double-ridge-resume",
-        "double-ridge-s16"
+        "double-ridge-s16",
+        "double-ridge-recast-02"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s15.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s15.md",
@@ -5424,14 +5436,15 @@
       ],
       "summary": "아홉째 날 중복분 상계안은 평의회 문의로 넘어가고 공용 공구 관리 명의는 다시 갈림.",
       "review_state": "unassessed",
-      "review_label": "진행 중 · 정오 +12600분 · 정본 미채택",
+      "review_label": "종전 비교 분기 · 비활성 · 정본 미채택",
       "last_updated_on": "2026-12-19",
       "last_enriched_on": "2026-12-19",
       "related_ids": [
         "double-ridge-s00",
         "double-ridge-s15",
         "double-ridge-engine",
-        "double-ridge-resume"
+        "double-ridge-resume",
+        "double-ridge-recast-02"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s16.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s16.md",
@@ -5466,6 +5479,82 @@
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-review-01.md",
       "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-review-01/",
       "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-review-01"
+    },
+    {
+      "id": "double-ridge-recast-01",
+      "title": "두등 공동역 분쟁 — 병렬 생활 재실험 A01",
+      "aliases": [],
+      "category": "롤플레잉",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "summary": "전원 일정 실행의 첫 모형 및 한계.",
+      "review_state": "unassessed",
+      "review_label": "종전 비교 분기 · 비활성 · 정본 미채택",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
+      "related_ids": [
+        "double-ridge-recast-02",
+        "double-ridge-parallel-engine",
+        "double-ridge-s09"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-01.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-recast-01.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-recast-01/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-recast-01"
+    },
+    {
+      "id": "double-ridge-recast-02",
+      "title": "두등 공동역 분쟁 — 병렬 생활 재실험 A02",
+      "aliases": [],
+      "category": "롤플레잉",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "summary": "인물별 선택과 제한 수요·식량·접근 갈등을 반영한 셋째 날부터 열째 날까지의 재실행.",
+      "review_state": "unassessed",
+      "review_label": "활성 재실험 A02 · 정본 미채택",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
+      "related_ids": [
+        "double-ridge-recast-01",
+        "double-ridge-parallel-engine",
+        "double-ridge-resume",
+        "double-ridge-review-01"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-02.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-recast-02.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-recast-02/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-recast-02"
+    },
+    {
+      "id": "double-ridge-parallel-engine",
+      "title": "두등 공동역 — 병렬 생활 실행 함수",
+      "aliases": [],
+      "category": "롤플레잉",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "병렬 생활"
+      ],
+      "summary": "고정 시드와 초기 상태, 독립 행동 후보·거래·식량·갈등 및 재현 실행.",
+      "review_state": "unassessed",
+      "review_label": "진행자용 · A02 실행 함수",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
+      "related_ids": [
+        "double-ridge-recast-02",
+        "double-ridge-resume",
+        "double-ridge-roster"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-engine.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-parallel-engine.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-engine/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-parallel-engine"
     }
   ]
 }

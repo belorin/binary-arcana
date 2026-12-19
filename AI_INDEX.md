@@ -443,7 +443,7 @@
 - **[두등 공동역 분쟁 — 오후 2시 20분부터 3시 40분](wiki/double-ridge-s05.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +220분 · 정본 미채택
   - 확인서 명의, 창고 권한, 수선 자재와 외곽 생활권 도착.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s05/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s05.md)
-- **[두등 공동역 분쟁 — 최신 재개 장부](wiki/double-ridge-resume.md)** · 수정: 2026-12-19 · 상태: 진행자용 · 최신 체크포인트
+- **[두등 공동역 분쟁 — 최신 재개 장부](wiki/double-ridge-resume.md)** · 수정: 2026-12-19 · 상태: 진행자용 · 활성 재실험 A02
   - 다른 세션에서 재개할 최신 실행 함수와 60인 상태.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-resume/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md)
 - **[두등 공동역 분쟁 — 오후 3시 40분부터 5시 40분](wiki/double-ridge-s06.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +340분 · 정본 미채택
@@ -458,30 +458,39 @@
 - **[두등 공동역 분쟁 — 둘째 날 오후 2시부터 셋째 날 새벽 6시](wiki/double-ridge-s09.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +2520분 · 정본 미채택
   - 둘째 날 유리 개봉·공구 대여 및 반환·야간 교대·셋째 날 아침.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s09/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s09.md)
-- **[두등 공동역 분쟁 — 셋째 날 오전 6시부터 넷째 날 새벽 6시](wiki/double-ridge-s10.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +3960분 · 정본 미채택
+- **[두등 공동역 분쟁 — 셋째 날 오전 6시부터 넷째 날 새벽 6시](wiki/double-ridge-s10.md)** · 수정: 2026-12-19 · 상태: 종전 비교 분기 · 비활성 · 정본 미채택
   - 셋째 날 문턱 재설계 실패·공구 대여 중지·창고 협의 결렬과 바깥에 알리겠다는 말·일당 미지급·유리 잔금 절반 종결.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s10/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s10.md)
-- **[두등 공동역 분쟁 — 넷째 날 오전 6시부터 다섯째 날 새벽 6시](wiki/double-ridge-s11.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +5400분 · 정본 미채택
+- **[두등 공동역 분쟁 — 넷째 날 오전 6시부터 다섯째 날 새벽 6시](wiki/double-ridge-s11.md)** · 수정: 2026-12-19 · 상태: 종전 비교 분기 · 비활성 · 정본 미채택
   - 넷째 날 양측이 바깥에 사람을 부르고 평의원 고델·짐꾼 투암·마을 창고 조합장 리세가 합류, 창고 문 앞 첫 몸싸움, 일당 평의회 몫만 전달.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s11/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s11.md)
-- **[두등 공동역 분쟁 — 다섯째 날 오전 6시부터 여섯째 날 새벽 6시](wiki/double-ridge-s12.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +6840분 · 정본 미채택
+- **[두등 공동역 분쟁 — 다섯째 날 오전 6시부터 여섯째 날 새벽 6시](wiki/double-ridge-s12.md)** · 수정: 2026-12-19 · 상태: 종전 비교 분기 · 비활성 · 정본 미채택
   - 다섯째 날 몸싸움 뒤 출입 원칙 합의, 투암 귀가, 고델은 원본 서명을 받은 적 없음, 리세가 일당 차액 원인을 짚음, 하문 첫불, 두 벌 장부 하루 시험.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s12/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s12.md)
-- **[두등 공동역 분쟁 — 여섯째 날 오전 6시부터 일곱째 날 새벽 6시](wiki/double-ridge-s13.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +8280분 · 정본 미채택
+- **[두등 공동역 분쟁 — 여섯째 날 오전 6시부터 일곱째 날 새벽 6시](wiki/double-ridge-s13.md)** · 수정: 2026-12-19 · 상태: 종전 비교 분기 · 비활성 · 정본 미채택
   - 여섯째 날 새 목재 승인과 우회 지지 부분 설치, 고델 평의회 보고차 귀환, 마을이 창고 문제를 이유로 새역 몫 거절, 두 벌 장부 이틀째 시험.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s13/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s13.md)
-- **[두등 공동역 분쟁 — 일곱째 날 오전 6시부터 여덟째 날 새벽 6시](wiki/double-ridge-s14.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +9720분 · 정본 미채택
+- **[두등 공동역 분쟁 — 일곱째 날 오전 6시부터 여덟째 날 새벽 6시](wiki/double-ridge-s14.md)** · 수정: 2026-12-19 · 상태: 종전 비교 분기 · 비활성 · 정본 미채택
   - 일곱째 날 두 벌 장부 이 철 채택, 평의회가 하렌의 단독 동원을 견책하는 편지, 바깥 인물 명부 잠금.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s14/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s14.md)
-- **[두등 공동역 분쟁 — 여덟째 날 오전 6시부터 아홉째 날 새벽 6시](wiki/double-ridge-s15.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +11160분 · 정본 미채택
+- **[두등 공동역 분쟁 — 여덟째 날 오전 6시부터 아홉째 날 새벽 6시](wiki/double-ridge-s15.md)** · 수정: 2026-12-19 · 상태: 종전 비교 분기 · 비활성 · 정본 미채택
   - 여덟째 날 마을이 다툼 없는 새역 몫을 내 첫날 일당 대부분 지급, 공구 대여는 계속 막힘.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s15/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s15.md)
-- **[두등 공동역 분쟁 — 아홉째 날 오전 6시부터 열째 날 새벽 6시](wiki/double-ridge-s16.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +12600분 · 정본 미채택
+- **[두등 공동역 분쟁 — 아홉째 날 오전 6시부터 열째 날 새벽 6시](wiki/double-ridge-s16.md)** · 수정: 2026-12-19 · 상태: 종전 비교 분기 · 비활성 · 정본 미채택
   - 아홉째 날 중복분 상계안은 평의회 문의로 넘어가고 공용 공구 관리 명의는 다시 갈림.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s16/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s16.md)
 - **[두등 공동역 — 열째 날 운영 검토와 개작](wiki/double-ridge-review-01.md)** · 수정: 2026-12-19 · 상태: 진행자용 · 운영 개작 · 정본 미채택
   - S10~S16 재현 검사, 능력 해석 정정과 열째 날부터의 생활·현안·사이 운영 개선.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-review-01/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-review-01.md)
+- **[두등 공동역 분쟁 — 병렬 생활 재실험 A01](wiki/double-ridge-recast-01.md)** · 수정: 2026-12-19 · 상태: 종전 비교 분기 · 비활성 · 정본 미채택
+  - 전원 일정 실행의 첫 모형 및 한계.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-01/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-01.md)
+- **[두등 공동역 분쟁 — 병렬 생활 재실험 A02](wiki/double-ridge-recast-02.md)** · 수정: 2026-12-19 · 상태: 활성 재실험 A02 · 정본 미채택
+  - 인물별 선택과 제한 수요·식량·접근 갈등을 반영한 셋째 날부터 열째 날까지의 재실행.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-02/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-02.md)
+- **[두등 공동역 — 병렬 생활 실행 함수](wiki/double-ridge-parallel-engine.md)** · 수정: 2026-12-19 · 상태: 진행자용 · A02 실행 함수
+  - 고정 시드와 초기 상태, 독립 행동 후보·거래·식량·갈등 및 재현 실행.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-engine/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-engine.md)
 
 ## 대국 기록
 

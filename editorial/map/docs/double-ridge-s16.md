@@ -6,7 +6,7 @@
 - 요약: 아홉째 날 중복분 상계안은 평의회 문의로 넘어가고 공용 공구 관리 명의는 다시 갈림.
 - 태그: 두등, 시뮬레이션, 정치, 생활
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s00`, `double-ridge-s15`, `double-ridge-engine`, `double-ridge-resume`
+- 관련 문서: `double-ridge-s00`, `double-ridge-s15`, `double-ridge-engine`, `double-ridge-resume`, `double-ridge-recast-02`
 
 ## 절 목차
 

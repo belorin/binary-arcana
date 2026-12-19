@@ -6,7 +6,7 @@
 - 요약: 일곱째 날 두 벌 장부 이 철 채택, 평의회가 하렌의 단독 동원을 견책하는 편지, 바깥 인물 명부 잠금.
 - 태그: 두등, 시뮬레이션, 정치, 생활
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s00`, `double-ridge-s13`, `double-ridge-engine`, `double-ridge-resume`, `double-ridge-s15`
+- 관련 문서: `double-ridge-s00`, `double-ridge-s13`, `double-ridge-engine`, `double-ridge-resume`, `double-ridge-s15`, `double-ridge-recast-02`
 
 ## 절 목차
 

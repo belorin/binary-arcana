@@ -90,3 +90,7 @@ S00의 상태에는 개개인의 작용과 발견 상태, 처음 공유된 정�
 ## 열째 날 운영 검토
 
 [검토 및 개작](./double-ridge-review-01.md)에서 S10~S16의 실행 재현성과 실제 장면을 확인했다. 열째 날 오전 6시의 판정과 상태는 유지하며 [최신 재개 장부](./double-ridge-resume.md)의 개작 함수로 이어간다.
+
+## 활성 재실험 A02 — 셋째 날부터
+
+[셋째 날 시작 상태](./double-ridge-s09.md)에서 [A01](./double-ridge-recast-01.md)과 [A02](./double-ridge-recast-02.md)를 재실행했다. A02를 현재 진행 기준으로 삼는다. S10~S16과 A01은 비활성 비교 분기이며 원래 난수와 기록을 보존한다. [최신 재개 장부](./double-ridge-resume.md)를 따른다.

@@ -6,7 +6,7 @@
 - 요약: 여덟째 날 마을이 다툼 없는 새역 몫을 내 첫날 일당 대부분 지급, 공구 대여는 계속 막힘.
 - 태그: 두등, 시뮬레이션, 정치, 생활
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s00`, `double-ridge-s14`, `double-ridge-engine`, `double-ridge-resume`, `double-ridge-s16`
+- 관련 문서: `double-ridge-s00`, `double-ridge-s14`, `double-ridge-engine`, `double-ridge-resume`, `double-ridge-s16`, `double-ridge-recast-02`
 
 ## 절 목차
 

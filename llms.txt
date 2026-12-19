@@ -214,6 +214,9 @@
 - [두등 공동역 분쟁 — 여덟째 날 오전 6시부터 아홉째 날 새벽 6시](https://belorin.github.io/binary-arcana/notes/double-ridge-s15/): 여덟째 날 마을이 다툼 없는 새역 몫을 내 첫날 일당 대부분 지급, 공구 대여는 계속 막힘.
 - [두등 공동역 분쟁 — 아홉째 날 오전 6시부터 열째 날 새벽 6시](https://belorin.github.io/binary-arcana/notes/double-ridge-s16/): 아홉째 날 중복분 상계안은 평의회 문의로 넘어가고 공용 공구 관리 명의는 다시 갈림.
 - [두등 공동역 — 열째 날 운영 검토와 개작](https://belorin.github.io/binary-arcana/notes/double-ridge-review-01/): S10~S16 재현 검사, 능력 해석 정정과 열째 날부터의 생활·현안·사이 운영 개선.
+- [두등 공동역 분쟁 — 병렬 생활 재실험 A01](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-01/): 전원 일정 실행의 첫 모형 및 한계.
+- [두등 공동역 분쟁 — 병렬 생활 재실험 A02](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-02/): 인물별 선택과 제한 수요·식량·접근 갈등을 반영한 셋째 날부터 열째 날까지의 재실행.
+- [두등 공동역 — 병렬 생활 실행 함수](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-engine/): 고정 시드와 초기 상태, 독립 행동 후보·거래·식량·갈등 및 재현 실행.
 
 ### 대국 기록
 
