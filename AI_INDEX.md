@@ -428,6 +428,12 @@
 - **[두등 공동역 분쟁 — S01, 정오부터 여섯 분](wiki/double-ridge-s01.md)** · 별칭: 두등 첫 여섯 분 · 수정: 2026-12-19 · 상태: 진행 중 · S01~S03 · 정본 미채택
   - 두등 공동역 60인 공간 배치와 정오부터 6분간의 상호작용, 이동·정보·우발 발현 기록.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s01/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s01.md)
+- **[두등 공동역 분쟁 — 정오 8분부터 24분](wiki/double-ridge-s02.md)** · 수정: 2026-12-19 · 상태: 진행 중 · S04~S12 · 정본 미채택
+  - 60인의 정오 8~24분 공간·행동·수선 비용 문제 및 자동 판정 기록.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s02/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s02.md)
+- **[두등 공동역 분쟁 — 시간 누적 계산 장부](wiki/double-ridge-engine.md)** · 수정: 2026-12-19 · 상태: 진행자용 · 계산 원형 및 체크포인트
+  - 실행한 JS 상태 갱신 함수, 행동 선언, 난수, 60인 종료 상태.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-engine/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-engine.md)
 
 ## 대국 기록
 

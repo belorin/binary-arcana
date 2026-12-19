@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-s00` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-s00.md](../../../wiki/double-ridge-s00.md) · 1,874자 · 절 4개
+- id: `double-ridge-s00` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-s00.md](../../../wiki/double-ridge-s00.md) · 2,026자 · 절 5개
 - 별칭: 두등 공동역 분쟁
 - 요약: 흰턱 전쟁 12년 뒤 두등 공동역 분쟁 후보. 60명 전원의 능력 잠금, 조직·개인 목적과 진행 전제.
 - 태그: 건너별, 시뮬레이션, 전쟁, 능력
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `white-ledge-war`, `double-ridge-roster`, `ability-functions-and-meta`, `causal-roleplay`, `double-ridge-s01`
+- 관련 문서: `white-ledge-war`, `double-ridge-roster`, `ability-functions-and-meta`, `causal-roleplay`, `double-ridge-s01`, `double-ridge-s02`, `double-ridge-engine`
 
 ## 절 목차
 
@@ -18,6 +18,7 @@
 - 진행자용 — 인물들은 모름 · L14–18 · 454자 · `825f2c5d` — 참가자 명부는 60인의 능력 장부다.
 - 진행의 잠금과 절차 · L20–24 · 420자 · `7185f1fe` — S00의 상태에는 개개인의 작용과 발견 상태, 처음 공유된 정보, 생업과 개인 목적이 포함된다.
 - 진행 기록 — 첫 여섯 분 · L26–28 · 143자 · `cbcc1276` — 정오부터 여섯 분에 60인 전원의 최초 배치와 실제 이동, 발견·정보·상호작용의 변화 및 판정을 기록했다.
+- 진행 기록 — 정오 24분 · L30–32 · 131자 · `356bdb72` — 8분부터 24분의 아홉 틱을 계산과 서술을 분리해 실행했다.
 
 ## 장부에 기록된 반영 지식
 

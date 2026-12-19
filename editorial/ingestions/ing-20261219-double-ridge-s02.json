@@ -1,0 +1,44 @@
+{
+  "id": "ing-20261219-double-ridge-s02",
+  "processed_on": "2026-12-19",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "concept",
+      "title": "상태 계산과 서술 판단의 분리",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-s02",
+          "section": "계산과 서술의 분리"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "fact",
+      "title": "두등 8~24분의 시간 누적",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-s02",
+          "section": "사건과 판정의 실행 기록"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "fact",
+      "title": "실행 함수 및 재생 가능한 체크포인트",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-engine",
+          "section": "정오 24분 체크포인트"
+        }
+      ]
+    }
+  ]
+}

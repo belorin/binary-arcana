@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 288개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 291개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (16)
 
@@ -96,6 +96,39 @@
 - 기존 위해체 목록의 비대표성과 새 계통·역사에 대한 개방 → `hostile-beings` § 이 목록이 세계를 채우지는 않는다; `regional-threats` § 이어서 정할 것 · `ing-20261105-regional-life`
 - 비인간 독립 생활의 서술 → `nonhuman-histories` § 누가 자신의 역사를 갖는가 · `ing-20261218-other-histories`
 
+## 롤플레잉 (28)
+
+분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
+
+- 아렌의 초기 역량과 지식의 한계, 생업과 마법 → `aren-sheet` § 확인된 역량; `aren-sheet` § 인식 장부 · `ing-20261103-low-cape-observer-session`
+- 아렌 첫 시범 서사의 전면 개편에 따라 구조 선택과 샘 손실로 대체된 첫날 → `aren-session-01` § 진행 기록 — 소턴; `aren-session-01` § 세계의 다른 움직임 · `ing-20261103-low-cape-observer-session`
+- 두 해안 붕괴와 세 생존자의 갈등으로 시작하는 새 첫 장 → `aren-session-01` § 소설 — 닫아야 하는 바다 · `ing-20261103-aren-story-rewrite`
+- 자율적인 구조 시도가 남긴 개인의 부상과 마을의 물 손실 → `aren-session-01` § 진행 기록 — 소턴; `aren-sheet` § 성장 기록 · `ing-20261103-aren-story-rewrite`
+- 서로 독립적으로 판단하는 여러 행위자와 제한된 인식 → `aren-session-01` § 세계의 다른 움직임; `aren-sheet` § 인식 장부 · `ing-20261103-aren-story-rewrite`
+- 적은 인구 때문에 큰 다툼을 대리인의 겨룸과 맹약으로 좁히는 관습 → `scenario-great-crossing` § 왜 이 세계에서는 결투로 다투는가 · `ing-20261103-great-crossing-scenario`
+- 맞섬: 관계의 힘으로 겨루며 장소·날·건 것이 승패를 가름 → `scenario-great-crossing` § 맞섬의 방식 · `ing-20261103-great-crossing-scenario`
+- 큰 건넘: 두 태양이 가장 가까워지는 철에만 넓게 열리는 행성 간 길 → `scenario-great-crossing` § 무대: 열두 여울과 큰 건넘 · `ing-20261103-great-crossing-scenario`
+- 길의 지기가 평생의 관계를 대를 이어 물려줌 → `scenario-great-crossing` § 무대: 열두 여울과 큰 건넘 · `ing-20261103-great-crossing-scenario`
+- 악재와 호재가 만나는 네 복합 시나리오 → `route-era-compound-scenarios` § 진행자용 — 인물들은 모름 · `ing-20261106-compound-scenarios`
+- 악재 둘이 만나는 세 복합 시나리오 → `route-era-compound-scenarios` § 진행자용 — 인물들은 모름 · `ing-20261106-compound-scenarios`
+- 복합 사건에서 대세션과 소세션의 독립적 파생 → `route-era-compound-scenarios` § 샘플에서 실제 세션을 열기 전 · `ing-20261106-compound-scenarios`
+- 소엘 세션 방식으로 진행하는 인물 중심 용사물 → `first-crowns-play` § 누가 무엇을 움직이는가; `first-crowns-era` § 캠페인의 범위와 진행의 약속 · `ing-20261108-first-crowns-campaign`
+- 연결되지만 강제 순서가 없는 네 초기 모험 → `first-crowns-missions` § 1. 서쪽 지킴돌이 비었을 때; `first-crowns-missions` § 4. 숲이 돌려주지 않은 칼 · `ing-20261108-first-crowns-campaign`
+- 진행자 비밀과 제3세력의 자율적 시계 및 발견 경로 → `first-crowns-fronts` § S0의 시점과 시작하기 전에 이미 일어난 일; `first-crowns-fronts` § 독립 세력의 목적·지식·행동 시계 · `ing-20261108-first-crowns-campaign`
+- 아렌의 확인된 역량과 미확인 능력 분리 → `aren-sheet` § 고유 능력의 발견 상태 (개고) · `ing-20261218-later-agency`
+- 마왕 대턴의 주민 독립 행위 → `demon-epoch-framework` § 마왕만이 시대를 만드는 것은 아니다 · `ing-20261218-other-histories`
+- 문턱골 판정 규칙 개정 → `first-crowns-play` § 판정과 비용 — 원본에서 지키는 것 · `ing-20261218-other-histories`
+- 열두 여울의 국소적 맞섬 → `scenario-great-crossing` § 왜 이 세계에서는 결투로 다투는가 · `ing-20261218-other-histories`
+- 개별 능력과 발견 및 정보 상태의 사전 잠금 → `double-ridge-roster` § 읽는 법 · `ing-20261219-white-ledge-double-ridge`
+- 참가자 60명 전원의 180개 능력과 개인 목적 → `double-ridge-roster` § 옛길 평의회 측 — 34명; `double-ridge-roster` § 새역 공동체 측 — 26명 · `ing-20261219-white-ledge-double-ridge`
+- 두등 분쟁의 개전 전 상태 → `double-ridge-s00` § 시기와 상황 · `ing-20261219-white-ledge-double-ridge`
+- 공간과 인물 상태를 먼저 잠그고 시간·상호작용을 누적하는 진행 → `double-ridge-s01` § 시간과 공간의 운영 · `ing-20261219-double-ridge-s01`
+- 두등 60인 전원 배치와 첫 여섯 분의 상태 → `double-ridge-s01` § 전원 위치 장부 · `ing-20261219-double-ridge-s01`
+- 미발견 능력의 우발적 발현과 재현의 구별 → `double-ridge-s01` § S01 — 정오 +2분; `double-ridge-s01` § S02 — 정오 +4분 · `ing-20261219-double-ridge-s01`
+- 상태 계산과 서술 판단의 분리 → `double-ridge-s02` § 계산과 서술의 분리 · `ing-20261219-double-ridge-s02`
+- 두등 8~24분의 시간 누적 → `double-ridge-s02` § 사건과 판정의 실행 기록 · `ing-20261219-double-ridge-s02`
+- 실행 함수 및 재생 가능한 체크포인트 → `double-ridge-engine` § 정오 24분 체크포인트 · `ing-20261219-double-ridge-s02`
+
 ## 사건 (28)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
@@ -161,36 +194,6 @@
 - 사이트가 그리지 못하는 상대 경로·절 링크를 빌드 검사로 막자는 제안 → `rival-gc-retrospective` § 사이트가 그리지 못하는 링크가 되풀이된다 · `ing-20261103-rival-gc-retrospective-claude`
 - 성공과 인간의 행위능력을 인정하는 진행 → `causal-roleplay` § 개인의 힘과 세계의 공정성 · `ing-20261218-later-agency`
 - 비대칭 능력의 군사 조직 및 교육 원칙 → `asymmetric-military-history` § 사람이 같지 않다는 조건 · `ing-20261218-later-agency`
-
-## 롤플레잉 (25)
-
-분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
-
-- 아렌의 초기 역량과 지식의 한계, 생업과 마법 → `aren-sheet` § 확인된 역량; `aren-sheet` § 인식 장부 · `ing-20261103-low-cape-observer-session`
-- 아렌 첫 시범 서사의 전면 개편에 따라 구조 선택과 샘 손실로 대체된 첫날 → `aren-session-01` § 진행 기록 — 소턴; `aren-session-01` § 세계의 다른 움직임 · `ing-20261103-low-cape-observer-session`
-- 두 해안 붕괴와 세 생존자의 갈등으로 시작하는 새 첫 장 → `aren-session-01` § 소설 — 닫아야 하는 바다 · `ing-20261103-aren-story-rewrite`
-- 자율적인 구조 시도가 남긴 개인의 부상과 마을의 물 손실 → `aren-session-01` § 진행 기록 — 소턴; `aren-sheet` § 성장 기록 · `ing-20261103-aren-story-rewrite`
-- 서로 독립적으로 판단하는 여러 행위자와 제한된 인식 → `aren-session-01` § 세계의 다른 움직임; `aren-sheet` § 인식 장부 · `ing-20261103-aren-story-rewrite`
-- 적은 인구 때문에 큰 다툼을 대리인의 겨룸과 맹약으로 좁히는 관습 → `scenario-great-crossing` § 왜 이 세계에서는 결투로 다투는가 · `ing-20261103-great-crossing-scenario`
-- 맞섬: 관계의 힘으로 겨루며 장소·날·건 것이 승패를 가름 → `scenario-great-crossing` § 맞섬의 방식 · `ing-20261103-great-crossing-scenario`
-- 큰 건넘: 두 태양이 가장 가까워지는 철에만 넓게 열리는 행성 간 길 → `scenario-great-crossing` § 무대: 열두 여울과 큰 건넘 · `ing-20261103-great-crossing-scenario`
-- 길의 지기가 평생의 관계를 대를 이어 물려줌 → `scenario-great-crossing` § 무대: 열두 여울과 큰 건넘 · `ing-20261103-great-crossing-scenario`
-- 악재와 호재가 만나는 네 복합 시나리오 → `route-era-compound-scenarios` § 진행자용 — 인물들은 모름 · `ing-20261106-compound-scenarios`
-- 악재 둘이 만나는 세 복합 시나리오 → `route-era-compound-scenarios` § 진행자용 — 인물들은 모름 · `ing-20261106-compound-scenarios`
-- 복합 사건에서 대세션과 소세션의 독립적 파생 → `route-era-compound-scenarios` § 샘플에서 실제 세션을 열기 전 · `ing-20261106-compound-scenarios`
-- 소엘 세션 방식으로 진행하는 인물 중심 용사물 → `first-crowns-play` § 누가 무엇을 움직이는가; `first-crowns-era` § 캠페인의 범위와 진행의 약속 · `ing-20261108-first-crowns-campaign`
-- 연결되지만 강제 순서가 없는 네 초기 모험 → `first-crowns-missions` § 1. 서쪽 지킴돌이 비었을 때; `first-crowns-missions` § 4. 숲이 돌려주지 않은 칼 · `ing-20261108-first-crowns-campaign`
-- 진행자 비밀과 제3세력의 자율적 시계 및 발견 경로 → `first-crowns-fronts` § S0의 시점과 시작하기 전에 이미 일어난 일; `first-crowns-fronts` § 독립 세력의 목적·지식·행동 시계 · `ing-20261108-first-crowns-campaign`
-- 아렌의 확인된 역량과 미확인 능력 분리 → `aren-sheet` § 고유 능력의 발견 상태 (개고) · `ing-20261218-later-agency`
-- 마왕 대턴의 주민 독립 행위 → `demon-epoch-framework` § 마왕만이 시대를 만드는 것은 아니다 · `ing-20261218-other-histories`
-- 문턱골 판정 규칙 개정 → `first-crowns-play` § 판정과 비용 — 원본에서 지키는 것 · `ing-20261218-other-histories`
-- 열두 여울의 국소적 맞섬 → `scenario-great-crossing` § 왜 이 세계에서는 결투로 다투는가 · `ing-20261218-other-histories`
-- 개별 능력과 발견 및 정보 상태의 사전 잠금 → `double-ridge-roster` § 읽는 법 · `ing-20261219-white-ledge-double-ridge`
-- 참가자 60명 전원의 180개 능력과 개인 목적 → `double-ridge-roster` § 옛길 평의회 측 — 34명; `double-ridge-roster` § 새역 공동체 측 — 26명 · `ing-20261219-white-ledge-double-ridge`
-- 두등 분쟁의 개전 전 상태 → `double-ridge-s00` § 시기와 상황 · `ing-20261219-white-ledge-double-ridge`
-- 공간과 인물 상태를 먼저 잠그고 시간·상호작용을 누적하는 진행 → `double-ridge-s01` § 시간과 공간의 운영 · `ing-20261219-double-ridge-s01`
-- 두등 60인 전원 배치와 첫 여섯 분의 상태 → `double-ridge-s01` § 전원 위치 장부 · `ing-20261219-double-ridge-s01`
-- 미발견 능력의 우발적 발현과 재현의 구별 → `double-ridge-s01` § S01 — 정오 +2분; `double-ridge-s01` § S02 — 정오 +4분 · `ing-20261219-double-ridge-s01`
 
 ## 탐사대 (23)
 

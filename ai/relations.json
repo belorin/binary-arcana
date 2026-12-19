@@ -11,7 +11,7 @@
     "challenges": "반론 제기",
     "supports": "논거 제공"
   },
-  "edge_count": 1089,
+  "edge_count": 1098,
   "edges": [
     {
       "from": "welcome",
@@ -6308,6 +6308,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-s00",
+      "to": "double-ridge-s02",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s00",
+      "to": "double-ridge-engine",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-roster",
       "to": "double-ridge-s00",
       "type": "related_to",
@@ -6369,6 +6381,48 @@
     },
     {
       "from": "double-ridge-s01",
+      "to": "causal-roleplay",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s02",
+      "to": "double-ridge-s00",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s02",
+      "to": "double-ridge-s01",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s02",
+      "to": "double-ridge-roster",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s02",
+      "to": "double-ridge-engine",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-engine",
+      "to": "double-ridge-s02",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-engine",
+      "to": "double-ridge-roster",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-engine",
       "to": "causal-roleplay",
       "type": "related_to",
       "basis": "manifest.related"
