@@ -28,7 +28,14 @@ function scheduleA06(state,events,roster){
   queue.push({id,score:score+tie,mine});
  }
  const room=Math.max(0,Math.min(2,6-q.plans.filter(x=>x.status==="planned").length));
- q.offers=queue.sort((a,b)=>b.score-a.score).slice(0,room).map(x=>({id:"focus-"+day+"-"+x.id,focus:x.id,day,score:Math.floor(x.score),reason:x.mine.length?"실제 행동에서 이어지는 선택 기회":"장기간 소외된 목적·생활을 살필 기회",events:x.mine.slice(-4).map(e=>({t:e.t,kind:e.kind,actors:e.actors,detail:e.detail}))}));
+ const ranked=queue.sort((a,b)=>b.score-a.score),chosen=[];
+ for(const x of ranked){
+  if(chosen.length>=room)break;
+  const last=x.mine.at(-1);
+  if(last&&chosen.some(y=>{const z=y.mine.at(-1);return z&&z.t===last.t&&z.kind===last.kind&&z.actors.join(":")===last.actors.join(":");}))continue;
+  chosen.push(x);
+ }
+ q.offers=chosen.map(x=>({id:"focus-"+day+"-"+x.id,focus:x.id,day,score:Math.floor(x.score),reason:x.mine.length?"실제 행동에서 이어지는 선택 기회":"장기간 소외된 목적·생활을 살필 기회",events:x.mine.slice(-4).map(e=>({t:e.t,kind:e.kind,actors:e.actors,detail:e.detail}))}));
 }
 function submitA06(state,decisions){
  const m=state.parallel,q=m.extra.a06;if(!q)throw Error("A06 not started");
@@ -282,7 +289,7 @@ function simulate(state,roster,cfg,days=cfg.days){
  }
  if(where("S20")==="E"&&!busy.has("S20")&&m.stocks.E<30){
   // Local voluntary contributions, one donor per day, actually present. No automatic levy.
-  const donor=shuffle(ids.filter(id=>id!=="S20"&&where(id)==="E"&&!busy.has(id)&&m.purse[id]>=3&&lg.donations.every(x=>x.id!==id||x.day!==day)))[0];
+  const donor=shuffle(ids.filter(id=>id!=="S20"&&where(id)==="E"&&!busy.has(id)&&m.purse[id]>=3&&(v6.people[id].withholdUntil??0)<=day&&lg.donations.every(x=>x.id!==id||x.day!==day)))[0];
   if(donor&&rng()<.65){money(donor,"S20",.5,"공동 부엌 운반비 자발적 분담");v4.foodReserve+=.5;lg.donations.push({day,id:donor,n:.5});use([donor],"E","공동 식량 운반비 분담",`${roster[donor].name}은 운반비 0.5 모형 단위를 누에에게 맡긴다. 식량 우선권을 사는 것은 아니다.`,{recipient:"S20"});}
   const carrier=shuffle(Object.keys(cfg.foodCarry).filter(id=>where(id)==="E"&&!busy.has(id)&&(!lg.orders[id]||lg.orders[id].status==="done")&&!(v5.stay?.members?.[id]&&day>=v5.stay.members[id].start&&day<v5.stay.members[id].end)))[0];
   if(carrier&&m.purse.S20>=1){
@@ -306,7 +313,7 @@ function simulate(state,roster,cfg,days=cfg.days){
  
 // A separate approach to feeding the station: the contributor can choose a capped repeat commitment.
  if(where("S20")==="E"&&!busy.has("S20")&&v4.foodReserve<2){
-  const d=shuffle(ids.filter(id=>id!=="S20"&&where(id)==="E"&&!busy.has(id)&&m.purse[id]>=4&&lg.donations.some(x=>x.id===id)&&!v4.pledges[id]))[0];
+  const d=shuffle(ids.filter(id=>id!=="S20"&&where(id)==="E"&&!busy.has(id)&&m.purse[id]>=4&&(v6.people[id].withholdUntil??0)<=day&&lg.donations.some(x=>x.id===id)&&!v4.pledges[id]))[0];
   if(d){
    const yes=rng()<.6;
    use(["S20",d],"E","운반비 약속의 선택",yes?`${roster[d].name}은 누에 혼자 운반비를 지지 않도록 한 번 더 1단위를 맡기기로 한다. 그 이상이나 공동역 소유권은 약속하지 않는다.`:`${roster[d].name}은 자기 돈이 필요하다며 정기적 분담을 거절한다.`,{accepted:yes});
@@ -468,6 +475,23 @@ function simulate(state,roster,cfg,days=cfg.days){
  function a06FoodDialogue(slot,day){
   // A shared firsthand experience can become a relationship, an open claim or a disagreement.
   const qs=v6.people;
+  // A claim does not disappear merely because its originator ate today. Actual replies persist.
+  for(const claim of v6.claims.filter(x=>x.status==="open"&&state.minute-x.t>=1440&&x.zone==="E")){
+   const {from:id,to:target}=claim,z=where(id);
+   if(!target||!same([id,target],z)||!free([id,target])||!["E","D","A"].includes(z)||claim.lastReplyDay===day)continue;
+   if(rng()>=.65)continue;
+   claim.lastReplyDay=day;
+   const answer=rng(),type=answer<.35?"answered":answer<.65?"deferred":"refused";
+   const detail=roster[id].name+"은 앞서 제기했던 배분 방식 검토 요청의 답을 "+roster[target].name+"에게 다시 묻는다. "+({answered:"상대는 자기가 아는 배분 절차와 한계를 설명한다. 요청을 답변 완료로 기록하되 실제 규칙은 바뀌지 않는다.",deferred:"상대는 지금은 답을 내놓지 못한다고 말한다. 요청은 열린 상태로 남는다.",refused:"상대는 현재 방식의 변경을 검토할 의사가 없다고 답한다. 당사자 사이에 실제 이견이 남는다."})[type];
+   if(use([id,target],z,"미결 배분 요청의 답변",detail,{type,claim:claim.id})){
+    claim.replies??=[];claim.replies.push({t:state.minute,type});
+    if(type!=="deferred")claim.status=type;
+    v6.issueLinks.push({t:state.minute,from:id,to:target,issue:claim.id,type});
+    if(type==="refused"&&lg.donations.some(x=>x.id===id)&&rng()<.55){
+     qs[id].withholdUntil=day+3;record("운반비 분담 보류",[id],"자신의 배분 요청이 거절되어 당분간 추가 운반비 분담을 하지 않기로 했다.",{until:day+3});}
+    return;
+   }
+  }
   const candidates=shuffle(ids.filter(id=>!busy.has(id)&&qs[id].failStreak>=1&&qs[id].observed.some(x=>x.day>=day-3)&&day-(qs[id].lastTalk??-99)>=3));
   for(const id of candidates){
    const z=where(id),q=qs[id],own=q.observed.filter(x=>x.day>=day-3).at(-1);
@@ -486,6 +510,12 @@ function simulate(state,roster,cfg,days=cfg.days){
     q.lastTalk=day;qs[target].lastTalk=day;const entry={key,t:state.minute,day,from:id,to:target,zone:own.zone,type};v6.foodTalks.push(entry);
     if(type==="request_open")v6.claims.push({id:"food-"+state.minute+"-"+id,from:id,to:target,issue:"배분 방식 검토",zone:own.zone,status:"open",t:state.minute});
     if(type==="compare"||type==="request_open"||type==="disagree")v6.issueLinks.push({t:state.minute,from:id,to:target,issue:"배분:"+own.zone,type});
+    if(type==="compare"){
+     const learned=qs[target].lastMeal;if(["U","V"].includes(learned)&&qs[target].visited.includes(learned)&&!q.visited.includes(learned)){
+      // Heard of a route, not firsthand visit; new access requires an actual walk.
+      q.heardRoutes??=[];if(!q.heardRoutes.includes(learned))q.heardRoutes.push(learned);
+     }
+    }
     fact([id,target],"a06_food_experience_"+state.minute+"_"+id);
     break;
    }
@@ -500,6 +530,7 @@ function simulate(state,roster,cfg,days=cfg.days){
   }
   for(const q of v6.plans.filter(x=>x.status==="planned"&&x.day<=day&&x.expires>=day)){
    if(!same(q.actors,q.zone)||!free(q.actors)||q.actors.some(inOrder))continue;
+   if(q.actors.some(id=>v4.trial.status==="agreed"&&v4.trial.consent.includes(id)&&day>=v4.trial.due||v4.trial.status==="invited"&&v4.trial.invited.includes(id)&&slot===0||v5.trip?.status==="agreed"&&v5.trip.due===day&&["H09","H16"].includes(id)||v5.trip?.status==="walking"&&["H09","H16"].includes(id)||m.loan.holder===id&&slot===1&&where(id)==="W"||id==="S18"&&m.needs[id].rest>=2&&slot===1))continue;
    if(q.slot!==null&&slot!==q.slot)continue;
    if(q.requires.some(x=>!knows(x.actor,x.fact)))continue;
    if(q.minPurse.some(x=>m.purse[x.actor]<x.n))continue;
@@ -554,9 +585,10 @@ function simulate(state,roster,cfg,days=cfg.days){
    const t=dayStart+[180,420,720][slot],dt=t-state.minute;state.minute=t;busy=new Set();
    for(const id of shuffle(ids)){const to=destination(id,slot,day),from=where(id);if(to!==from){assert(distance(from,to)<=dt,"travel "+id);p[id].zone=to;p[id].activity="이동";record("이동",[id],from+"→"+to,{from,to});if(["U","V"].includes(to)&&!v6.people[id].visited.includes(to))v6.people[id].visited.push(to);}}
    // A valid focus proposal competes for a real available encounter, after existing commitments.
+   // A spotlight can replace routine practice, but not a hard existing obligation.
+   a06Scenes(slot,day);
    doProjects(slot,day);
    lifeChoices(slot,day);
-   a06Scenes(slot,day);
    a06FoodDialogue(slot,day);
    for(const id of ids){if(!busy.has(id)&&m.needs[id].hunger>=3&&slot===2&&cfg.profiles[id][2]!=="food"&&rng()<.35){use([id],where(id),"배분 경로 확인","추적 배분에 실패한 경험 때문에 이번 시간에는 다른 식사 방법을 알아본다. 실제 식량 확보는 아직 미확정.",{routine:true});}else mundane(id,slot,day);}
    assert(busy.size===ids.length,"unhandled actor");
@@ -564,7 +596,7 @@ function simulate(state,roster,cfg,days=cfg.days){
   }
   // A06: tracked allocation, not physiology. One actual portion at most; one optional alternate known site.
   const mealSeen={E:[],U:[],V:[]},unfed=[];
-  const access=(id,z)=>z==="E"||v6.people[id].visited.includes(z);
+  const access=(id,z)=>z==="E"||v6.people[id].visited.includes(z)||v6.people[id].heardRoutes?.includes(z);
   function noteVisit(id,z){const q=v6.people[id];if(["U","V"].includes(z)&&!q.visited.includes(z))q.visited.push(z);}
   function mealMove(id,to){const from=where(id);if(from!==to){assert(distance(from,to)<=60,"meal trip");p[id].zone=to;record("식사 자리 이동",[id],from+"→"+to,{from,to,routine:true});}noteVisit(id,to);}
   function mealTry(id,z){const q=v6.people[id];mealMove(id,z);mealSeen[z].push(id);
