@@ -1,0 +1,36 @@
+{
+  "id": "ing-20261219-double-ridge-s03",
+  "processed_on": "2026-12-19",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "concept",
+      "title": "능력에 한정하지 않는 일상과 정치의 시간 누적",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-s03",
+          "section": "진행의 범위"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "fact",
+      "title": "두등 26~60분 사건과 상태",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-s03",
+          "section": "사건과 판정"
+        },
+        {
+          "doc_id": "double-ridge-engine",
+          "section": "정오 60분 체크포인트"
+        }
+      ]
+    }
+  ]
+}

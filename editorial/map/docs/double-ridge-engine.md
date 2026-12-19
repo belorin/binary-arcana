@@ -2,11 +2,11 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-engine` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-engine.md](../../../wiki/double-ridge-engine.md) · 23,031자 · 절 5개
+- id: `double-ridge-engine` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-engine.md](../../../wiki/double-ridge-engine.md) · 45,196자 · 절 10개
 - 요약: 실행한 JS 상태 갱신 함수, 행동 선언, 난수, 60인 종료 상태.
 - 태그: 두등, 시뮬레이션, 계산
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s02`, `double-ridge-roster`, `causal-roleplay`
+- 관련 문서: `double-ridge-s02`, `double-ridge-roster`, `causal-roleplay`, `double-ridge-s03`
 
 ## 절 목차
 
@@ -18,8 +18,15 @@
 - 실행 행동 선언 · L45–49 · 9,808자 · `ba5f37f4` — [{"t":8,"m":[["H19","C","임시 합의 전달"],["S17","D","임시 합의 전달"],["H10","G","옛 기록 탐색"],["H33","E…
 - 판정 난수 기록 · L51–57 · 103자 · `11e731ed` — 같은 선언을 재생할 때 아래 주사위 눈 순서를 사용한다.
 - 정오 24분 체크포인트 · L59–63 · 5,729자 · `914003ca` — {"minute":24,"people":{"H01":{"zone":"A","known":2,"status":"정상","activity":"원본 검토 지속","fa…
+- 정오 60분 체크포인트 · L65–67 · 90자 · `13ceee4e` — 26~60분 기록의 실행 원형은 기존 함수에 통로 BX를 추가한 것이다.
+  - 실행 함수 — 외곽 경계 추가 · L69–99 · 2,228자 · `c0302feb` — function advance(state,roster,plan,rng=Math.random){
+  - 행동 선언 · L101–105 · 12,878자 · `08f2d3a4` — [{"t":26,"m":[["H04","B","잠시 휴식"],["H11","B","운반 대금 확인"],["S25","B","운반 대금 확인"],["H08","G"…
+  - 주사위 눈 · L107–111 · 25자 · `d663a45a` — [5,6,4,4,6,3]
+  - 종료 상태 · L113–117 · 6,862자 · `175f7d9d` — {"minute":60,"people":{"H01":{"zone":"A","known":2,"status":"정상","activity":"다시 모이는 사람","f…
 
 ## 장부에 기록된 반영 지식
 
 - **정오 24분 체크포인트**
   - 실행 함수 및 재생 가능한 체크포인트 · `ing-20261219-double-ridge-s02`
+- **정오 60분 체크포인트**
+  - 두등 26~60분 사건과 상태 · `ing-20261219-double-ridge-s03`

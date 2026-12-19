@@ -198,6 +198,7 @@
 - [두등 공동역 분쟁 — S01, 정오부터 여섯 분](https://belorin.github.io/binary-arcana/notes/double-ridge-s01/): 두등 공동역 60인 공간 배치와 정오부터 6분간의 상호작용, 이동·정보·우발 발현 기록.
 - [두등 공동역 분쟁 — 정오 8분부터 24분](https://belorin.github.io/binary-arcana/notes/double-ridge-s02/): 60인의 정오 8~24분 공간·행동·수선 비용 문제 및 자동 판정 기록.
 - [두등 공동역 분쟁 — 시간 누적 계산 장부](https://belorin.github.io/binary-arcana/notes/double-ridge-engine/): 실행한 JS 상태 갱신 함수, 행동 선언, 난수, 60인 종료 상태.
+- [두등 공동역 분쟁 — 정오 26분부터 60분](https://belorin.github.io/binary-arcana/notes/double-ridge-s03/): 정오 26~60분 60인 일상·노동·공방·발언 절차와 외곽 이동, 상태 계산.
 
 ### 대국 기록
 

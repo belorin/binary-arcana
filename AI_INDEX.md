@@ -434,6 +434,9 @@
 - **[두등 공동역 분쟁 — 시간 누적 계산 장부](wiki/double-ridge-engine.md)** · 수정: 2026-12-19 · 상태: 진행자용 · 계산 원형 및 체크포인트
   - 실행한 JS 상태 갱신 함수, 행동 선언, 난수, 60인 종료 상태.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-engine/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-engine.md)
+- **[두등 공동역 분쟁 — 정오 26분부터 60분](wiki/double-ridge-s03.md)** · 수정: 2026-12-19 · 상태: 진행 중 · S13~S30 · 정본 미채택
+  - 정오 26~60분 60인 일상·노동·공방·발언 절차와 외곽 이동, 상태 계산.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s03/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s03.md)
 
 ## 대국 기록
 
