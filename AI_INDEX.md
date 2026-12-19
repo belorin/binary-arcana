@@ -467,6 +467,9 @@
 - **[두등 공동역 분쟁 — 다섯째 날 오전 6시부터 여섯째 날 새벽 6시](wiki/double-ridge-s12.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +6840분 · 정본 미채택
   - 다섯째 날 몸싸움 뒤 출입 원칙 합의, 투암 귀가, 고델은 원본 서명을 받은 적 없음, 리세가 일당 차액 원인을 짚음, 하문 첫불, 두 벌 장부 하루 시험.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s12/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s12.md)
+- **[두등 공동역 분쟁 — 여섯째 날 오전 6시부터 일곱째 날 새벽 6시](wiki/double-ridge-s13.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +8280분 · 정본 미채택
+  - 여섯째 날 새 목재 승인과 우회 지지 부분 설치, 고델 평의회 보고차 귀환, 마을이 창고 문제를 이유로 새역 몫 거절, 두 벌 장부 이틀째 시험.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s13/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s13.md)
 
 ## 대국 기록
 
