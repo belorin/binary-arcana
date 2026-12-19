@@ -4814,7 +4814,8 @@
         "double-ridge-s05",
         "double-ridge-resume",
         "double-ridge-s06",
-        "double-ridge-s07"
+        "double-ridge-s07",
+        "double-ridge-s08"
       ],
       "aliases": [
         "두등 공동역 분쟁"
@@ -4963,7 +4964,8 @@
         "double-ridge-s05",
         "double-ridge-resume",
         "double-ridge-s06",
-        "double-ridge-s07"
+        "double-ridge-s07",
+        "double-ridge-s08"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5073,7 +5075,8 @@
         "double-ridge-engine",
         "double-ridge-roster",
         "double-ridge-s06",
-        "double-ridge-s07"
+        "double-ridge-s07",
+        "double-ridge-s08"
       ],
       "aliases": [],
       "review_state": "unassessed",
@@ -5126,6 +5129,33 @@
       "related": [
         "double-ridge-s00",
         "double-ridge-s06",
+        "double-ridge-engine",
+        "double-ridge-resume"
+      ],
+      "aliases": [],
+      "review_state": "unassessed",
+      "last_enriched_on": "2026-12-19"
+    },
+    {
+      "path": "wiki/double-ridge-s08.md",
+      "publish": true,
+      "order": 143,
+      "id": "double-ridge-s08",
+      "title": "두등 공동역 분쟁 — 둘째 날 오전 8시 30분부터 오후 2시",
+      "category": "롤플레잉",
+      "status": "진행 중 · 정오 +1560분 · 정본 미채택",
+      "updated": "2026-12-19",
+      "summary": "둘째 날 개인 운반 계약, 공용 공구 대여, 에란의 일거리 기록 및 외곽 이동.",
+      "tags": [
+        "두등",
+        "시뮬레이션",
+        "정치",
+        "생활"
+      ],
+      "source": "",
+      "related": [
+        "double-ridge-s00",
+        "double-ridge-s07",
         "double-ridge-engine",
         "double-ridge-resume"
       ],

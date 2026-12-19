@@ -4,14 +4,14 @@
 
 마지막 정비: **M003** (2026-11-06) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 154개 · 변경 문서 116 · 고립 0 · 한쪽 연결 434 · 보류 16 · 열린 교차 제안 0
+원고 155개 · 변경 문서 117 · 고립 0 · 한쪽 연결 435 · 보류 16 · 열린 교차 제안 0
 
-## 1. 지난 정비 이후 변경된 문서 (116)
+## 1. 지난 정비 이후 변경된 문서 (117)
 
 manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
 - **시대의 흐름** (27): `route-era-long-arcs`, `arc-seven-gates`, `arc-empty-shifts`, `arc-grey-promises`, `arc-drifting-routes`, `arc-quiet-harvest`, `route-era-outside-pressures`, `outside-nine-sails`, `outside-no-return-gate`, `outside-black-ice`, `outside-walking-sea`, `outside-returning-stone`, `route-era-seven-fractures`, `fracture-harmony`, `fracture-oath`, `fracture-resonance`, `fracture-shedding`, `fracture-branching`, `fracture-hospitality`, `fracture-dream`, `route-era-bright-turns`, `bright-maren`, `bright-craft-revolution`, `bright-hero`, `bright-open-knowledge`, `bright-many-neighbors`, `bright-living-harvest`
-- **롤플레잉** (18): `aren-sheet`, `scenario-great-crossing`, `demon-epoch-framework`, `route-era-compound-scenarios`, `first-crowns-play`, `first-crowns-missions`, `first-crowns-fronts`, `double-ridge-s00`, `double-ridge-roster`, `double-ridge-s01`, `double-ridge-s02`, `double-ridge-engine`, `double-ridge-s03`, `double-ridge-s04`, `double-ridge-s05`, `double-ridge-resume`, `double-ridge-s06`, `double-ridge-s07`
+- **롤플레잉** (19): `aren-sheet`, `scenario-great-crossing`, `demon-epoch-framework`, `route-era-compound-scenarios`, `first-crowns-play`, `first-crowns-missions`, `first-crowns-fronts`, `double-ridge-s00`, `double-ridge-roster`, `double-ridge-s01`, `double-ridge-s02`, `double-ridge-engine`, `double-ridge-s03`, `double-ridge-s04`, `double-ridge-s05`, `double-ridge-resume`, `double-ridge-s06`, `double-ridge-s07`, `double-ridge-s08`
 - **소설** (18): `rival-gc-finale-fiction`, `demon-epoch-fiction-pillars`, `mulsae-archivist`, `mulsae-archivist-01`, `mulsae-archivist-02`, `mulsae-archivist-03`, `mulsae-archivist-04`, `mulsae-archivist-05`, `mulsae-archivist-06`, `mulsae-archivist-07`, `mulsae-archivist-08`, `mulsae-archivist-09`, `mulsae-archivist-10`, `mulsae-archivist-11`, `mulsae-archivist-12`, `mulsae-archivist-13`, `mulsae-archivist-14`, `mulsae-archivist-15`
 - **인물** (13): `demon-epoch-harmony`, `demon-epoch-oath`, `demon-epoch-resonance`, `demon-epoch-shedding`, `demon-epoch-branching`, `demon-epoch-hospitality`, `demon-epoch-dream`, `archmage-maren`, `lian`, `doha`, `kai`, `baram-end-people`, `first-crowns-people`
 - **탐사대** (11): `mission-lost-freighter`, `route-era-life`, `soel-sheet`, `mission-salt-plain`, `soel-session-03`, `mulsae-crew`, `soel-session-04`, `soel-session-05`, `sion-session-01`, `sion-sheet`, `soel-session-06`
@@ -30,7 +30,7 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 다른 문서의 관련 문서·본문 링크·확인된 관계 어디에도 등장하지 않는다. 직접 관련 문서가 있는지 본문을 읽고 확인한다.
 
 
-## 3. 한쪽에서만 건 관련 문서 (434)
+## 3. 한쪽에서만 건 관련 문서 (435)
 
 `A → B`는 A의 관련 문서에 B가 있으나 B에는 A가 없다는 뜻이다. 반대 방향도 직접 관련일 때만 맞춘다.
 
@@ -468,6 +468,7 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - `double-ridge-resume` → `double-ridge-roster`
 - `double-ridge-s06` → `double-ridge-s05`
 - `double-ridge-s07` → `double-ridge-s06`
+- `double-ridge-s08` → `double-ridge-s07`
 
 ## 4. 관련 문서가 없는 문서 (0)
 
@@ -520,10 +521,10 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 
 분량만으로 나누거나 합치지 않는다. 내용상 이유가 있을 때만 보고서에 제안한다. 기준: 10,000자 초과 / 1,500자 미만.
 
-- 긴 문서 (25): `double-ridge-engine` 140,780자, `rival-gc-t09-world` 19,396자, `double-ridge-s07` 17,241자, `rulebook` 16,619자, `double-ridge-resume` 15,761자, `rival-gc-t06-world` 15,310자, `double-ridge-s03` 14,468자, `double-ridge-s04` 14,447자, `mulsae-archivist-08` 14,033자, `hostile-beings` 13,492자, `rival-gc-finale-fiction` 13,282자, `double-ridge-s06` 13,127자, `rival-gc-retrospective` 13,071자, `archmage-maren` 12,910자, `double-ridge-roster` 12,731자, `double-ridge-s05` 12,542자, `rival-play` 12,302자, `mulsae-archivist-10` 12,274자, `regional-life` 11,531자, `mulsae-archivist-01` 11,206자, `mulsae-archivist-13` 10,751자, `rival-gc-t03-world` 10,529자, `open-routes-era` 10,450자, `demon-epoch-chronicle` 10,280자, `magic-senses` 10,079자
+- 긴 문서 (26): `double-ridge-engine` 162,621자, `rival-gc-t09-world` 19,396자, `double-ridge-s07` 17,241자, `double-ridge-resume` 16,762자, `rulebook` 16,619자, `double-ridge-s08` 15,880자, `rival-gc-t06-world` 15,310자, `double-ridge-s03` 14,468자, `double-ridge-s04` 14,447자, `mulsae-archivist-08` 14,033자, `hostile-beings` 13,492자, `rival-gc-finale-fiction` 13,282자, `double-ridge-s06` 13,127자, `rival-gc-retrospective` 13,071자, `archmage-maren` 12,910자, `double-ridge-roster` 12,731자, `double-ridge-s05` 12,542자, `rival-play` 12,302자, `mulsae-archivist-10` 12,274자, `regional-life` 11,531자, `mulsae-archivist-01` 11,206자, `mulsae-archivist-13` 10,751자, `rival-gc-t03-world` 10,529자, `open-routes-era` 10,450자, `demon-epoch-chronicle` 10,280자, `magic-senses` 10,079자
 - 짧은 문서 (12): `editing-guide` 763자, `fracture-resonance` 1,107자, `fracture-branching` 1,130자, `fracture-shedding` 1,133자, `fracture-harmony` 1,215자, `fracture-hospitality` 1,233자, `fracture-dream` 1,240자, `fracture-oath` 1,276자, `bright-open-knowledge` 1,391자, `bright-living-harvest` 1,410자, `bright-many-neighbors` 1,447자, `bright-hero` 1,467자
 
 ## 9. 분류 참고
 
-분류 17개: 시대의 흐름 27, 롤플레잉 22, 소설 20, 탐사대 16, 인물 13, 대국 기록 10, 운영 원칙 7, 사건 7, 마법 6, 사물·개념 6, 세력 4, 시작하기 3, 개요 3, 장소 3, 천체 3, 안내 2, 마법 공예·항행 2
+분류 17개: 시대의 흐름 27, 롤플레잉 23, 소설 20, 탐사대 16, 인물 13, 대국 기록 10, 운영 원칙 7, 사건 7, 마법 6, 사물·개념 6, 세력 4, 시작하기 3, 개요 3, 장소 3, 천체 3, 안내 2, 마법 공예·항행 2
 문서가 하나뿐인 분류 0개. 분류 체계 변경은 제안만 한다.
