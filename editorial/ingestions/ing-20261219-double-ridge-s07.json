@@ -1,0 +1,24 @@
+{
+  "id": "ing-20261219-double-ridge-s07",
+  "processed_on": "2026-12-19",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "첫날 밤과 둘째 날 오전 사건 및 상태",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-s07",
+          "section": "사건과 판정"
+        },
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "최신 종료 상태"
+        }
+      ]
+    }
+  ]
+}

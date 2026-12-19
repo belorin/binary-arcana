@@ -449,6 +449,9 @@
 - **[두등 공동역 분쟁 — 오후 3시 40분부터 5시 40분](wiki/double-ridge-s06.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +340분 · 정본 미채택
   - 오후 3시40분~5시40분 창고 열쇠·목재 지급·임시 안전 작업·회의 종료.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s06/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s06.md)
+- **[두등 공동역 분쟁 — 첫날 밤과 둘째 날 오전 8시 30분](wiki/double-ridge-s07.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +1230분 · 정본 미채택
+  - 첫날 밤의 교대·숙박, 둘째 날 열쇠 임시 보관·공동 입회·운반 대금 지급 판정.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s07/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s07.md)
 
 ## 대국 기록
 

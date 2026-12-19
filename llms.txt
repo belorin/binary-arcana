@@ -203,6 +203,7 @@
 - [두등 공동역 분쟁 — 오후 2시 20분부터 3시 40분](https://belorin.github.io/binary-arcana/notes/double-ridge-s05/): 확인서 명의, 창고 권한, 수선 자재와 외곽 생활권 도착.
 - [두등 공동역 분쟁 — 최신 재개 장부](https://belorin.github.io/binary-arcana/notes/double-ridge-resume/): 다른 세션에서 재개할 최신 실행 함수와 60인 상태.
 - [두등 공동역 분쟁 — 오후 3시 40분부터 5시 40분](https://belorin.github.io/binary-arcana/notes/double-ridge-s06/): 오후 3시40분~5시40분 창고 열쇠·목재 지급·임시 안전 작업·회의 종료.
+- [두등 공동역 분쟁 — 첫날 밤과 둘째 날 오전 8시 30분](https://belorin.github.io/binary-arcana/notes/double-ridge-s07/): 첫날 밤의 교대·숙박, 둘째 날 열쇠 임시 보관·공동 입회·운반 대금 지급 판정.
 
 ### 대국 기록
 

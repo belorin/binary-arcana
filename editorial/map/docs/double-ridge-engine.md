@@ -2,11 +2,11 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-engine` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-engine.md](../../../wiki/double-ridge-engine.md) · 115,039자 · 절 24개
+- id: `double-ridge-engine` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-engine.md](../../../wiki/double-ridge-engine.md) · 140,780자 · 절 29개
 - 요약: 실행한 JS 상태 갱신 함수, 행동 선언, 난수, 60인 종료 상태.
 - 태그: 두등, 시뮬레이션, 계산
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s02`, `double-ridge-roster`, `causal-roleplay`, `double-ridge-s03`, `double-ridge-s04`, `double-ridge-s05`, `double-ridge-resume`, `double-ridge-s06`
+- 관련 문서: `double-ridge-s02`, `double-ridge-roster`, `causal-roleplay`, `double-ridge-s03`, `double-ridge-s04`, `double-ridge-s05`, `double-ridge-resume`, `double-ridge-s06`, `double-ridge-s07`
 
 ## 절 목차
 
@@ -37,6 +37,11 @@
   - 행동 선언 · L298–302 · 9,270자 · `da53d16a` — [{"t":230,"m":[["H05","C","목재 인도"],["S11","C","검수"],["H15","C","수선 준비"],["H28","C","대금 지급"…
   - 실제 주사위 눈 · L304–308 · 25자 · `97cfd359` — [2,5,4,1,6,4]
   - 종료 상태 · L310–314 · 10,669자 · `15f58395` — {"minute":340,"people":{"H01":{"zone":"A","known":2,"status":"정상","activity":"당일 회의 종료","f…
+- 정오 1230분 체크포인트 · L316–322 · 218자 · `243b2090` — 둘째 날 오전 8시 30분 기록.
+  - 실행 함수 · L324–365 · 3,662자 · `51d7a659` — function advance(state,roster,plan,rng=Math.random){
+  - 행동 선언 · L367–371 · 10,252자 · `a6231979` — [{"t":360,"m":[["H24","C","표지 위치 확인"],["H12","C","표지 위치 확인"],["S09","C","표지 위치 확인"],["H25"…
+  - 실제 주사위 눈 · L373–377 · 21자 · `f48e2718` — [5,1,3,3]
+  - 종료 상태 · L379–383 · 11,512자 · `4bbea604` — {"minute":1230,"people":{"H01":{"zone":"A","known":2,"status":"정상","activity":"공용 공구의 문제",…
 
 ## 장부에 기록된 반영 지식
 

@@ -2,25 +2,26 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-resume` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-resume.md](../../../wiki/double-ridge-resume.md) · 14,843자 · 절 3개
+- id: `double-ridge-resume` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-resume.md](../../../wiki/double-ridge-resume.md) · 15,761자 · 절 3개
 - 요약: 다른 세션에서 재개할 최신 실행 함수와 60인 상태.
 - 태그: 두등, 시뮬레이션, 체크포인트
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s05`, `double-ridge-engine`, `double-ridge-roster`, `double-ridge-s06`
+- 관련 문서: `double-ridge-s05`, `double-ridge-engine`, `double-ridge-roster`, `double-ridge-s06`, `double-ridge-s07`
 
 ## 절 목차
 
 들여쓰기가 소제목 경로(상위 절 아래의 하위 절)다. `L시작–끝`은 원고 파일에서 그 절 고유 부분(하위 절 제외)의 줄 범위, 글자 수는 그 본문 분량, 8자리 해시는 그 줄들의 내용 지문으로 원고가 바뀌면 달라진다. 첫 문장은 위치 확인용이며 절의 내용을 대표하지 않는다.
 
-- (도입부) · L2–3 · 177자 · `2cb8b47b` — 진행자용 · 정본 미채택 · 정오 +340분(오후 5시 40분).
-- 재개 원칙 · L5–7 · 279자 · `922c872e` — 60인·180개 능력 유지, 발견 100개(H29만 원래 명부 대비 변경).
-- 최신 실행 함수 · L9–50 · 3,652자 · `6d0f950b` — function advance(state,roster,plan,rng=Math.random){
-- 최신 종료 상태 · L52–56 · 10,669자 · `9cec15cb` — {"minute":340,"people":{"H01":{"zone":"A","known":2,"status":"정상","activity":"당일 회의 종료","f…
+- (도입부) · L2–3 · 180자 · `41319670` — 진행자용 · 정본 미채택 · 정오 +1230분(둘째 날 오전 8시 30분).
+- 재개 원칙 · L5–7 · 341자 · `f257316c` — 60인·180개 능력 유지, 발견 100개(H29만 원래 명부 대비 변경).
+- 최신 실행 함수 · L9–50 · 3,662자 · `8a3afca6` — function advance(state,roster,plan,rng=Math.random){
+- 최신 종료 상태 · L52–56 · 11,512자 · `ae4ac535` — {"minute":1230,"people":{"H01":{"zone":"A","known":2,"status":"정상","activity":"공용 공구의 문제",…
 
 ## 장부에 기록된 반영 지식
 
 - **최신 종료 상태**
   - 두등 +150~220분 사건과 상태 · `ing-20261219-double-ridge-s05`
   - 두등 +230~340분 실행과 종료 상태 · `ing-20261219-double-ridge-s06`
+  - 첫날 밤과 둘째 날 오전 사건 및 상태 · `ing-20261219-double-ridge-s07`
 - **재개 원칙**
   - 다른 세션에서 재개 가능한 최신 체크포인트 · `ing-20261219-double-ridge-s05`
