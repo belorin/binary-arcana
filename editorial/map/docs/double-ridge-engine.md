@@ -2,11 +2,11 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-engine` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-engine.md](../../../wiki/double-ridge-engine.md) · 45,196자 · 절 10개
+- id: `double-ridge-engine` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-engine.md](../../../wiki/double-ridge-engine.md) · 69,901자 · 절 15개
 - 요약: 실행한 JS 상태 갱신 함수, 행동 선언, 난수, 60인 종료 상태.
 - 태그: 두등, 시뮬레이션, 계산
 - 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s02`, `double-ridge-roster`, `causal-roleplay`, `double-ridge-s03`
+- 관련 문서: `double-ridge-s02`, `double-ridge-roster`, `causal-roleplay`, `double-ridge-s03`, `double-ridge-s04`
 
 ## 절 목차
 
@@ -23,6 +23,11 @@
   - 행동 선언 · L101–105 · 12,878자 · `08f2d3a4` — [{"t":26,"m":[["H04","B","잠시 휴식"],["H11","B","운반 대금 확인"],["S25","B","운반 대금 확인"],["H08","G"…
   - 주사위 눈 · L107–111 · 25자 · `d663a45a` — [5,6,4,4,6,3]
   - 종료 상태 · L113–117 · 6,862자 · `175f7d9d` — {"minute":60,"people":{"H01":{"zone":"A","known":2,"status":"정상","activity":"다시 모이는 사람","f…
+- 정오 140분 체크포인트 · L119–121 · 106자 · `0546fcf2` — 오후 1시부터 2시 20분의 실행 상태.
+  - 실행 함수 · L123–164 · 3,557자 · `e21aac40` — function advance(state,roster,plan,rng=Math.random){
+  - 행동 선언 · L166–170 · 12,147자 · `f81db711` — [{"t":62,"m":[["S05","Y","가축 돌봄 마을 방향"],["S12","Y","가축 돌봄 마을 방향"],["H11","Z","친구와 귀환하는 길"]…
+  - 주사위 눈 · L172–176 · 21자 · `17ca6b65` — [2,5,6,6]
+  - 종료 상태 · L178–182 · 8,802자 · `0f043975` — {"minute":140,"people":{"H01":{"zone":"A","known":2,"status":"정상","activity":"정치 문제 유보","f…
 
 ## 장부에 기록된 반영 지식
 
@@ -30,3 +35,5 @@
   - 실행 함수 및 재생 가능한 체크포인트 · `ing-20261219-double-ridge-s02`
 - **정오 60분 체크포인트**
   - 두등 26~60분 사건과 상태 · `ing-20261219-double-ridge-s03`
+- **정오 140분 체크포인트**
+  - 두등 62~140분의 실행 기록과 체크포인트 · `ing-20261219-double-ridge-s04`

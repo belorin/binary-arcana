@@ -1,0 +1,36 @@
+{
+  "id": "ing-20261219-double-ridge-s04",
+  "processed_on": "2026-12-19",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "concept",
+      "title": "가변 시간과 지속 작업·외곽 경계의 상태 관리",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-s04",
+          "section": "가변 시간과 지속 작업"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "fact",
+      "title": "두등 62~140분의 실행 기록과 체크포인트",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-s04",
+          "section": "사건과 판정"
+        },
+        {
+          "doc_id": "double-ridge-engine",
+          "section": "정오 140분 체크포인트"
+        }
+      ]
+    }
+  ]
+}

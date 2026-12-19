@@ -437,6 +437,9 @@
 - **[두등 공동역 분쟁 — 정오 26분부터 60분](wiki/double-ridge-s03.md)** · 수정: 2026-12-19 · 상태: 진행 중 · S13~S30 · 정본 미채택
   - 정오 26~60분 60인 일상·노동·공방·발언 절차와 외곽 이동, 상태 계산.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s03/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s03.md)
+- **[두등 공동역 분쟁 — 오후 1시부터 2시 20분](wiki/double-ridge-s04.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +140분 · 정본 미채택
+  - 두등 공동역 오후 1시~2시20분 가변 시간, 지속 작업, 외곽 경로, 기온 변화와 협상.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s04/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s04.md)
 
 ## 대국 기록
 
