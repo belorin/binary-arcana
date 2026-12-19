@@ -443,8 +443,8 @@
 - **[두등 공동역 분쟁 — 오후 2시 20분부터 3시 40분](wiki/double-ridge-s05.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +220분 · 정본 미채택
   - 확인서 명의, 창고 권한, 수선 자재와 외곽 생활권 도착.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s05/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s05.md)
-- **[두등 공동역 분쟁 — 최신 재개 장부](wiki/double-ridge-resume.md)** · 수정: 2026-12-20 · 상태: 활성 A05 · 정본 미채택
-  - 다른 세션에서 재개할 최신 실행 함수와 60인 상태.
+- **[두등 공동역 분쟁 — 최신 재개 장부](wiki/double-ridge-resume.md)** · 수정: 2026-12-20 · 상태: 활성 A06 · 정본 미채택
+  - 최신 시점·기계 체크포인트·다음 인물별 스포트라이트 안내.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-resume/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-resume.md)
 - **[두등 공동역 분쟁 — 오후 3시 40분부터 5시 40분](wiki/double-ridge-s06.md)** · 수정: 2026-12-19 · 상태: 진행 중 · 정오 +340분 · 정본 미채택
   - 오후 3시40분~5시40분 창고 열쇠·목재 지급·임시 안전 작업·회의 종료.
@@ -509,12 +509,18 @@
 - **[두등 공동역 — 시뮬레이션 핵심 도식](wiki/double-ridge-diagrams.md)** · 수정: 2026-12-20 · 상태: 진행자용 · 정본 미채택
   - 공통 초기 역사와 A03·A04의 핵심 SVG 일곱 점.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-diagrams/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-diagrams.md)
-- **[두등 공동역 — 열일곱째 날부터 스물다섯째 날 새벽 A05](wiki/double-ridge-recast-05.md)** · 수정: 2026-12-20 · 상태: 활성 계보 · A05 · 정본 미채택
+- **[두등 공동역 — 열일곱째 날부터 스물다섯째 날 새벽 A05](wiki/double-ridge-recast-05.md)** · 수정: 2026-12-20 · 상태: 활성 계보 · A05 이력 · 정본 미채택
   - 열일곱째~스물넷째 날의 실제 생활 선택과 운반·계약.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-05/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-05.md)
-- **[두등 공동역 — A05 실행 장부](wiki/double-ridge-parallel-a05.md)** · 수정: 2026-12-20 · 상태: 활성 계보 · A05 · 정본 미채택
+- **[두등 공동역 — A05 실행 장부](wiki/double-ridge-parallel-a05.md)** · 수정: 2026-12-20 · 상태: 활성 계보 · A05 이력 · 정본 미채택
   - A05 연속 실행 함수, 설정, 시작·종료 상태 및 판정.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a05/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-a05.md)
+- **[두등 공동역 — 스물다섯째 날부터 스물여덟째 날 새벽 A06](wiki/double-ridge-recast-06.md)** · 수정: 2026-12-20 · 상태: 활성 계보 · A06 · 정본 미채택
+  - 스물다섯~스물일곱째 날의 실제 사회적 반응과 합주.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-recast-06/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-recast-06.md)
+- **[두등 공동역 — A06 실행 장부와 스포트라이트](wiki/double-ridge-parallel-a06.md)** · 수정: 2026-12-20 · 상태: 활성 계보 · A06 · 정본 미채택
+  - 별도 실행 모듈, 기계 상태 및 개인별 서사 스포트라이트.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-parallel-a06/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-parallel-a06.md)
 
 ## 대국 기록
 

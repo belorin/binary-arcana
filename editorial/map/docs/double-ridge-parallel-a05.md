@@ -6,7 +6,7 @@
 - 요약: A05 연속 실행 함수, 설정, 시작·종료 상태 및 판정.
 - 태그: 두등, 시뮬레이션, 병렬 생활
 - 수정일: 2026-12-20 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `double-ridge-parallel-a04`, `double-ridge-recast-05`, `double-ridge-resume`
+- 관련 문서: `double-ridge-parallel-a04`, `double-ridge-recast-05`, `double-ridge-resume`, `double-ridge-parallel-a06`
 
 ## 절 목차
 

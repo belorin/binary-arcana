@@ -11,7 +11,7 @@
     "challenges": "반론 제기",
     "supports": "논거 제공"
   },
-  "edge_count": 1291,
+  "edge_count": 1305,
   "edges": [
     {
       "from": "welcome",
@@ -6914,6 +6914,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-resume",
+      "to": "double-ridge-recast-06",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-resume",
+      "to": "double-ridge-parallel-a06",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-s06",
       "to": "double-ridge-s00",
       "type": "related_to",
@@ -7514,6 +7526,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-why-and-handoff",
+      "to": "double-ridge-recast-06",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-why-and-handoff",
+      "to": "double-ridge-parallel-a06",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-diagrams",
       "to": "double-ridge-why-and-handoff",
       "type": "related_to",
@@ -7544,6 +7568,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-diagrams",
+      "to": "double-ridge-recast-06",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-recast-05",
       "to": "double-ridge-recast-04",
       "type": "related_to",
@@ -7568,6 +7598,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-ridge-recast-05",
+      "to": "double-ridge-recast-06",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "double-ridge-parallel-a05",
       "to": "double-ridge-parallel-a04",
       "type": "related_to",
@@ -7581,6 +7617,54 @@
     },
     {
       "from": "double-ridge-parallel-a05",
+      "to": "double-ridge-resume",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-parallel-a05",
+      "to": "double-ridge-parallel-a06",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-recast-06",
+      "to": "double-ridge-recast-05",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-recast-06",
+      "to": "double-ridge-parallel-a06",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-recast-06",
+      "to": "double-ridge-resume",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-recast-06",
+      "to": "double-ridge-diagrams",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-parallel-a06",
+      "to": "double-ridge-parallel-a05",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-parallel-a06",
+      "to": "double-ridge-recast-06",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-parallel-a06",
       "to": "double-ridge-resume",
       "type": "related_to",
       "basis": "manifest.related"

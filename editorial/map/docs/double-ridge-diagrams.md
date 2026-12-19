@@ -2,11 +2,11 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-diagrams` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-diagrams.md](../../../wiki/double-ridge-diagrams.md) · 1,362자 · 절 4개
+- id: `double-ridge-diagrams` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-diagrams.md](../../../wiki/double-ridge-diagrams.md) · 1,484자 · 절 5개
 - 요약: 공통 초기 역사와 A03·A04의 핵심 SVG 일곱 점.
 - 태그: 두등, 시뮬레이션, 인수
 - 수정일: 2026-12-20 · 실제 증보일: 2026-12-20 · 검토: unassessed
-- 관련 문서: `double-ridge-why-and-handoff`, `double-ridge-s09`, `double-ridge-recast-03`, `double-ridge-recast-04`, `double-ridge-recast-05`
+- 관련 문서: `double-ridge-why-and-handoff`, `double-ridge-s09`, `double-ridge-recast-03`, `double-ridge-recast-04`, `double-ridge-recast-05`, `double-ridge-recast-06`
 
 ## 절 목차
 
@@ -17,6 +17,7 @@
 - A03 — 운반과 첫불 · L13–19 · 249자 · `59536710` — 열두째 날 종료 시점 24인분 인도.
 - A04 — 새 관계와 기예 · L21–29 · 352자 · `d7c812af` — 에란의 실제 소개 세 건.
 - A05 — 생활 선택과 부엌 · L31–39 · 224자 · `471d8af7` — A05 실제 선택의 시간축
+- A06 — 개인별 서사 스포트라이트 · L41–45 · 96자 · `02e0f700` — 한 박자 늦게 만나는 음
 
 ## 장부에 기록된 반영 지식
 

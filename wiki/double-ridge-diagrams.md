@@ -37,3 +37,9 @@
 [진행 기록](./double-ridge-recast-05.md).
 
 ![A05 세 장면 — 독립적 체류 결정, 잠든 재, 미실행 하역](./images/double-ridge-a05-scenes.svg)
+
+## A06 — 개인별 서사 스포트라이트
+
+![한 박자 늦게 만나는 음](./images/double-ridge-a06-music.svg)
+
+[A06 실제 진행](./double-ridge-recast-06.md).

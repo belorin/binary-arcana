@@ -1,0 +1,28 @@
+{
+  "id": "ing-20261220-double-ridge-recast-06",
+  "processed_on": "2026-12-20",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "concept",
+      "title": "A06 사회적 인과 및 개인별 AI 서사 스포트라이트",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-recast-06",
+          "section": "실제 변화 사건"
+        },
+        {
+          "doc_id": "double-ridge-parallel-a06",
+          "section": "실행 함수"
+        },
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "최신 종료 상태"
+        }
+      ]
+    }
+  ]
+}

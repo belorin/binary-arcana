@@ -6,7 +6,7 @@
 - 요약: 열일곱째~스물넷째 날의 실제 생활 선택과 운반·계약.
 - 태그: 두등, 시뮬레이션, 병렬 생활
 - 수정일: 2026-12-20 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `double-ridge-recast-04`, `double-ridge-parallel-a05`, `double-ridge-resume`, `double-ridge-diagrams`
+- 관련 문서: `double-ridge-recast-04`, `double-ridge-parallel-a05`, `double-ridge-resume`, `double-ridge-diagrams`, `double-ridge-recast-06`
 
 ## 절 목차
 
