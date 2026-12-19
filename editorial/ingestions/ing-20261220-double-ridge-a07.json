@@ -1,0 +1,68 @@
+{
+  "id": "ing-20261220-double-ridge-a07",
+  "processed_on": "2026-12-20",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "A07 헌법과 실행 구조: 걸린 것, 흔적, 이유 있는 의지, 세계의 시계",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-a07-design",
+          "section": "헌법"
+        },
+        {
+          "doc_id": "double-ridge-a07-design",
+          "section": "실행 구조"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "fact",
+      "title": "A07 31~36일 진행: 문턱돌 복원, 공동금 소진, 첫 외지인 맡김 계약, 떠남과 남음",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-recast-07",
+          "section": "엿새의 줄기"
+        },
+        {
+          "doc_id": "double-ridge-recast-07",
+          "section": "서른일곱째 날 아침에 넘기는 것"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "fact",
+      "title": "37일 아침 재개 상태와 다음 실행 절차",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "최신 종료 상태"
+        },
+        {
+          "doc_id": "double-ridge-resume",
+          "section": "다음 실행"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "fact",
+      "title": "동쪽 상단 고람·유나의 능력 잠금",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-roster",
+          "section": "바깥 인물 명부"
+        }
+      ]
+    }
+  ]
+}

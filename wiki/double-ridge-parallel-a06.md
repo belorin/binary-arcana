@@ -43,6 +43,8 @@ node scripts/double-ridge/a06/run.mjs --decisions /tmp/focus.json --out /tmp/nex
 
 최신 상태는 [재개 장부](./double-ridge-resume.md)의 포인터와 실제 파일을 확인한다. 현재 +42840, day 31, seed 3606469390. 새 후보는 비엔·모엔이다. A06의 한계: 임시 확률과 세 블록 시간 모형, 가계·영양·정치 제도의 미모형화, AI 자연어 효과의 의미 검증은 사람/진행자가 담당. 서사 기억은 실제로 저장되지만 새 장면의 장기적 결과를 자동 추론하는 일반 모델은 아니다. 새로운 인과가 필요하면 모듈 확장.
 
+A06은 31일 아침에 끝나고 [A07](./double-ridge-a07-design.md)로 이어진다. A06의 함수와 상태는 그 역사의 재현에만 쓴다.
+
 ## 28~30일 연속 진행의 재현
 
 [28일 아침의 고정 입력](https://github.com/belorin/binary-arcana/blob/85a9ce48694a89c0943cae283b59f60b4dda51c7/scripts/double-ridge/a06/checkpoint.json), [고정 실행 코드·설정](https://github.com/belorin/binary-arcana/tree/351d56c6ce38ad18f3e6f06a603bca376b0a2164/scripts/double-ridge/a06), [실제 제안과 판정](https://github.com/belorin/binary-arcana/blob/main/scripts/double-ridge/a06/batch-28-30.json). 기존 25~27일을 다시 굴리지 않았다. 새 후속 조건 두 가지는 [실행 주석](https://github.com/belorin/binary-arcana/blob/main/scripts/double-ridge/a06/FOLLOWUPS.md)에 있다. 예전 시험에서 AI 후보를 건너뛴 비교 결과와, 매일 후보를 실제 검토한 이번 활성 정본을 섞지 않는다.

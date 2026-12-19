@@ -2,11 +2,11 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-parallel-a06` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-parallel-a06.md](../../../wiki/double-ridge-parallel-a06.md) · 4,730자 · 절 6개
+- id: `double-ridge-parallel-a06` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-parallel-a06.md](../../../wiki/double-ridge-parallel-a06.md) · 4,819자 · 절 6개
 - 요약: 별도 실행 모듈, 기계 상태 및 개인별 서사 스포트라이트.
 - 태그: 두등, 시뮬레이션, 서사 스포트라이트
 - 수정일: 2026-12-20 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `double-ridge-parallel-a05`, `double-ridge-recast-06`, `double-ridge-resume`, `double-ridge-recast-06-days-28-30`
+- 관련 문서: `double-ridge-parallel-a05`, `double-ridge-recast-06`, `double-ridge-resume`, `double-ridge-recast-06-days-28-30`, `double-ridge-a07-design`
 
 ## 절 목차
 
@@ -17,8 +17,8 @@
 - A06 운영 원칙 — 사회적 인과와 서사 스포트라이트 · L13–22 · 1,528자 · `8b419e7d` — 계산기는 사람의 장소·시간·물자·돈·기존 약속·실제 동의를 계속 계산한다.
 - 실행 명령 · L24–36 · 812자 · `cec270d4` — 저장소 루트에서 실행한다.
 - 고정 시작과 재현 · L38–40 · 737자 · `30072b14` — A05 종료의 기계 시작 상태, 25~27일의 실제 제안·판정 장부.
-- 종료 상태 · L42–44 · 258자 · `433caadd` — 최신 상태는 재개 장부의 포인터와 실제 파일을 확인한다.
-- 28~30일 연속 진행의 재현 · L46–48 · 579자 · `bf30195b` — 28일 아침의 고정 입력, 고정 실행 코드·설정, 실제 제안과 판정.
+- 종료 상태 · L42–46 · 347자 · `64941417` — 최신 상태는 재개 장부의 포인터와 실제 파일을 확인한다.
+- 28~30일 연속 진행의 재현 · L48–50 · 579자 · `bf30195b` — 28일 아침의 고정 입력, 고정 실행 코드·설정, 실제 제안과 판정.
 
 ## 장부에 기록된 반영 지식
 

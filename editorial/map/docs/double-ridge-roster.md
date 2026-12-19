@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `double-ridge-roster` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-roster.md](../../../wiki/double-ridge-roster.md) · 14,632자 · 절 6개
+- id: `double-ridge-roster` · 분류: 롤플레잉 · 공개 · 원고: [wiki/double-ridge-roster.md](../../../wiki/double-ridge-roster.md) · 15,257자 · 절 6개
 - 별칭: 두등 60인 명부
 - 요약: 참가자 60명, 고유 능력 180개, 개인 목적과 발견·공유 상태, 기능 태그가 포함된 출발 장부.
 - 태그: 능력, 인물, 시뮬레이션, 메타 능력
-- 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
-- 관련 문서: `double-ridge-s00`, `three-gifts`, `ability-functions-and-meta`, `double-ridge-s11`, `double-ridge-s13`, `double-ridge-s14`
+- 수정일: 2026-12-20 · 실제 증보일: 2026-12-19 · 검토: unassessed
+- 관련 문서: `double-ridge-s00`, `three-gifts`, `ability-functions-and-meta`, `double-ridge-s11`, `double-ridge-s13`, `double-ridge-s14`, `double-ridge-a07-design`
 
 ## 절 목차
 
@@ -19,7 +19,7 @@
 - 새역 공동체 측 — 26명 · L52–81 · 5,094자 · `cf461ef5` — (표)
 - 최초 발견 분포와 기능 관찰 · L83–109 · 614자 · `955d46f1` — (표)
 - 넷째 날 합류 인물 · L111–121 · 953자 · `e3edc98d` — 넷째 날 기록에서 양측이 바깥에 사람을 부르는 판정이 나올 경우에만 투입하도록 판정 전에 잠근 세 사람이다.
-- 바깥 인물 명부 · L123–132 · 916자 · `f2ab969c` — 일곱째 날 진행 전에 잠갔다.
+- 바깥 인물 명부 · L123–139 · 1,541자 · `b01c8e6a` — 일곱째 날 진행 전에 잠갔다.
 
 ## 장부에 기록된 반영 지식
 
@@ -33,3 +33,4 @@
   - 넷째 날 오전 6시부터 다섯째 날 오전 6시까지 · `ing-20261219-double-ridge-s11`
 - **바깥 인물 명부**
   - 일곱째 날 오전 6시부터 여덟째 날 오전 6시까지 · `ing-20261219-double-ridge-s14`
+  - 동쪽 상단 고람·유나의 능력 잠금 · `ing-20261220-double-ridge-a07`
