@@ -1,0 +1,2 @@
+2026-12-19
+scripts/validate-editorial.mjs: ing-20261219-double-ridge-review-01.k02: expected exactly one heading '열째 날 개작 — 우선 적용' in wiki/double-ridge-resume.md, found 0
