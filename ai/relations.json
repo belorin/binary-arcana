@@ -11,7 +11,7 @@
     "challenges": "반론 제기",
     "supports": "논거 제공"
   },
-  "edge_count": 1063,
+  "edge_count": 1084,
   "edges": [
     {
       "from": "welcome",
@@ -6128,6 +6128,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "three-gifts",
+      "to": "ability-functions-and-meta",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "three-gifts",
+      "to": "double-ridge-roster",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "closure-century-people",
       "to": "reshaping",
       "type": "related_to",
@@ -6142,6 +6154,12 @@
     {
       "from": "closure-century-people",
       "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "closure-century-people",
+      "to": "white-ledge-war",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6166,6 +6184,24 @@
     {
       "from": "asymmetric-military-history",
       "to": "rival-gc-finale-fiction",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "asymmetric-military-history",
+      "to": "white-ledge-war",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "asymmetric-military-history",
+      "to": "double-ridge-s00",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "asymmetric-military-history",
+      "to": "ability-functions-and-meta",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6214,6 +6250,96 @@
     {
       "from": "nonhuman-histories",
       "to": "demon-lords-other-histories",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "white-ledge-war",
+      "to": "closure-century-people",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "white-ledge-war",
+      "to": "asymmetric-military-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "white-ledge-war",
+      "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "white-ledge-war",
+      "to": "double-ridge-s00",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s00",
+      "to": "white-ledge-war",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s00",
+      "to": "double-ridge-roster",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s00",
+      "to": "ability-functions-and-meta",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-s00",
+      "to": "causal-roleplay",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-roster",
+      "to": "double-ridge-s00",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-roster",
+      "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "double-ridge-roster",
+      "to": "ability-functions-and-meta",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ability-functions-and-meta",
+      "to": "three-gifts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ability-functions-and-meta",
+      "to": "asymmetric-military-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ability-functions-and-meta",
+      "to": "double-ridge-s00",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ability-functions-and-meta",
+      "to": "double-ridge-roster",
       "type": "related_to",
       "basis": "manifest.related"
     },

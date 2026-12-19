@@ -1,0 +1,112 @@
+{
+  "id": "ing-20261219-white-ledge-double-ridge",
+  "processed_on": "2026-12-19",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "흰턱 전쟁 정본 채택",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "white-ledge-war",
+          "section": "여섯 날의 전쟁"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "fact",
+      "title": "흰턱 전쟁 인명 장부",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "white-ledge-war",
+          "section": "인명과 동원 장부"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "concept",
+      "title": "효용에 따른 고유 능력의 기능 분류",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "ability-functions-and-meta",
+          "section": "능력의 본질과 쓰임을 구별한다"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "argument",
+      "title": "개인 고유 능력과 한 세대 왕조의 가능성",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "ability-functions-and-meta",
+          "section": "한 사람의 시대와 왕조"
+        }
+      ]
+    },
+    {
+      "id": "k05",
+      "kind": "concept",
+      "title": "개별 능력과 발견 및 정보 상태의 사전 잠금",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-roster",
+          "section": "읽는 법"
+        }
+      ]
+    },
+    {
+      "id": "k06",
+      "kind": "curation",
+      "title": "참가자 60명 전원의 180개 능력과 개인 목적",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-roster",
+          "section": "옛길 평의회 측 — 34명"
+        },
+        {
+          "doc_id": "double-ridge-roster",
+          "section": "새역 공동체 측 — 26명"
+        }
+      ]
+    },
+    {
+      "id": "k07",
+      "kind": "concept",
+      "title": "두등 분쟁의 개전 전 상태",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "double-ridge-s00",
+          "section": "시기와 상황"
+        }
+      ]
+    },
+    {
+      "id": "k08",
+      "kind": "question",
+      "title": "미발견 능력을 알아보는 메타 능력의 정본 채택 여부",
+      "status": "pending",
+      "targets": [],
+      "reason": "실험에만 가정했으며 기존 자기 발견 원칙과의 관계를 검토할 필요가 있음"
+    },
+    {
+      "id": "k09",
+      "kind": "question",
+      "title": "두등 분쟁의 실제 전개와 역사 채택",
+      "status": "pending",
+      "targets": [],
+      "reason": "S00의 인물 장부까지 잠갔고 행동과 판정은 미진행"
+    }
+  ]
+}

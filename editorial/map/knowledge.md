@@ -3,9 +3,9 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 275개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 284개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
-## 보류 항목 (13)
+## 보류 항목 (15)
 
 - 오래된 사물이 새 자리를 먼저 알아봄 → 반영 위치 없음 · `ing-20261104-reshaping` · pending — Claude의 제안. 사용자 승인 전 정본 제외
 - 타는 건넘·고리의 그늘 전승 해석 → 반영 위치 없음 · `ing-20261104-reshaping` · pending — Claude의 제안. 사용자 승인 전 정본 제외
@@ -20,6 +20,8 @@
 - 직전 재편의 구체적 역사와 마렌의 시간 성취 및 세 번째 능력 → 반영 위치 없음 · `ing-20261218-later-agency` · pending — 기존 대의문과 미정 사항을 보존하며 추가 설정의 확정 근거가 없음
 - 새 역사 장면의 정본 채택 → 반영 위치 없음 · `ing-20261218-other-histories` · pending — 본문에 가안으로 구분했으며 연대·장소·결과는 미정
 - 비인간의 능력 원리 → 반영 위치 없음 · `ing-20261218-other-histories` · pending — 인간 설정을 확대할 근거가 없어 미정
+- 미발견 능력을 알아보는 메타 능력의 정본 채택 여부 → 반영 위치 없음 · `ing-20261219-white-ledge-double-ridge` · pending — 실험에만 가정했으며 기존 자기 발견 원칙과의 관계를 검토할 필요가 있음
+- 두등 분쟁의 실제 전개와 역사 채택 → 반영 위치 없음 · `ing-20261219-white-ledge-double-ridge` · pending — S00의 인물 장부까지 잠갔고 행동과 판정은 미진행
 
 ## 사물·개념 (67)
 
@@ -93,6 +95,39 @@
 - 기존 위해체 목록의 비대표성과 새 계통·역사에 대한 개방 → `hostile-beings` § 이 목록이 세계를 채우지는 않는다; `regional-threats` § 이어서 정할 것 · `ing-20261105-regional-life`
 - 비인간 독립 생활의 서술 → `nonhuman-histories` § 누가 자신의 역사를 갖는가 · `ing-20261218-other-histories`
 
+## 사건 (28)
+
+분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
+
+- 이야기의 기본 시대는 길이 줄어드는 가운데 새 길을 여는 시대 → `reshaping` § 이야기의 기본 시대 · `ing-20261104-reshaping`
+- 규칙 자체가 한 방향으로 서서히 변함 → `reshaping` § 진행자용 — 인물들은 모름 · `ing-20261104-reshaping`
+- 일상의 마법까지 변화가 미침 → `reshaping` § 세계 안에서 보이는 것 · `ing-20261104-reshaping`
+- 옛 자리가 닫히고 새 자리가 열림 → `reshaping` § 진행자용 — 인물들은 모름 · `ing-20261104-reshaping`
+- 다른 생명과 사물에게 새 자리가 먼저 열림 → `reshaping` § 진행자용 — 인물들은 모름 · `ing-20261104-reshaping`
+- 전체를 아는 인물은 없음 → `reshaping` § 진행자용 — 인물들은 모름 · `ing-20261104-reshaping`
+- P6는 옛 자리가 돌아오는 중 → `reshaping` § 진행자용 — 인물들은 모름 · `ing-20261104-reshaping`
+- 직전 재편은 수백 해 전 → `reshaping` § 연대의 골격 · `ing-20261104-reshaping`
+- 마왕들은 직전 재편을 겪음 → `reshaping` § 진행자용 — 인물들은 모름 · `ing-20261104-reshaping`
+- 낮은곶은 T0보다 몇 해 앞 → `reshaping` § 연대의 골격 · `ing-20261104-reshaping`
+- 큰 건넘 축소는 재편의 사례 → `reshaping` § 진행자용 — 인물들은 모름 · `ing-20261104-reshaping`
+- 틈살이: 일곱 질서가 맞닿는 틈에서 사람이 겨우 살아남은 시대. 이 시대의 공포의 성격 → `demon-epoch-chronicle` § 이 시대의 공포 · `ing-20261104-demon-epoch-chronicle`
+- 틈살이가 부른 일곱 질서의 이름: 둘레·기둥·떼울음·허물·갈림·문그늘·나그네 → `demon-epoch-chronicle` § 일곱 질서 — 틈살이가 부른 이름 · `ing-20261104-demon-epoch-chronicle`
+- 사람 아닌 이웃: 겹살이, 결을 지키는 이들, 함께 숨쉬는 이들 → `demon-epoch-chronicle` § 사람 아닌 이웃들 · `ing-20261104-demon-epoch-chronicle`
+- 사람의 세 무리와 문 너머로 간 이들 → `demon-epoch-chronicle` § 사람의 무리들 · `ing-20261104-demon-epoch-chronicle`
+- 세대 순 연대기: 흩어진 세대에서 틈이 굳는 세대까지 → `demon-epoch-chronicle` § 연대기 — 세대로 센다 · `ing-20261104-demon-epoch-chronicle`
+- 값줄: 피로 산 규칙과 T0 무렵 남은 관습. 틀린 규칙도 지우지 않음 → `demon-epoch-chronicle` § 값줄 — 피로 산 규칙 · `ing-20261104-demon-epoch-chronicle`
+- 진행자용 진상: 기둥과 맹약을 지키는 이들, 잠든 둘레, 겹살이, 샛별의 후손, 틈이 굳은 까닭 → `demon-epoch-chronicle` § 진행자용 — 인물들은 모름 · `ing-20261104-demon-epoch-chronicle`
+- 대마법사 활동기의 시간적 배치를 재편의 별도 원인으로 만들지 않음 → `reshaping` § 검토 대기 제안 — 정본 아님; `exceptional-generations` § 예외적인 개인의 구체적 구상 — 마렌 · `ing-20261105-archmage-maren`
+- 소규모 왕국과 후대 마왕 호칭의 역사적 구분 → `first-crowns-era` § 마왕이라는 호칭은 누구의 말인가; `first-crowns-era` § 시대와 역사적 위치 · `ing-20261108-first-crowns-campaign`
+- 여섯 서사 포지션과 관념 마법의 비학파성 → `first-crowns-era` § 여섯 포지션 — 전투 학파가 아닌 일의 자리; `first-crowns-play` § 포지션의 특기 — 기존 여섯 직업의 대응 · `ing-20261108-first-crowns-campaign`
+- 고대의 인간 행위와 성공 가능성 회복 → `demon-epoch-chronicle` § 한 문장으로; `demon-epoch-chronicle` § 이 시대로 이야기하거나 놀 때 · `ing-20261218-past-agency`
+- 문턱골 출발 설정에서 능력과 숙련 구분 → `first-crowns-era` § 여러 관념과 서로 다른 행위자; `first-crowns-people` § 동료가 될 수도 있는 사람들 · `ing-20261218-past-agency`
+- 재편 사이의 인간사와 적극적 성취 → `reshaping` § 재편 사이의 인간사 · `ing-20261218-later-agency`
+- 닫힘의 세기와 초기 항로 시대 개고 가안 → `closure-century-people` § 닫힘의 세기의 건너별 · `ing-20261218-later-agency`
+- 기존 인간 행위가 남긴 마왕 역사 → `demon-lords-other-histories` § 이미 일어난 일 · `ing-20261218-other-histories`
+- 흰턱 전쟁 정본 채택 → `white-ledge-war` § 여섯 날의 전쟁 · `ing-20261219-white-ledge-double-ridge`
+- 흰턱 전쟁 인명 장부 → `white-ledge-war` § 인명과 동원 장부 · `ing-20261219-white-ledge-double-ridge`
+
 ## 운영 원칙 (28)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
@@ -126,37 +161,6 @@
 - 성공과 인간의 행위능력을 인정하는 진행 → `causal-roleplay` § 개인의 힘과 세계의 공정성 · `ing-20261218-later-agency`
 - 비대칭 능력의 군사 조직 및 교육 원칙 → `asymmetric-military-history` § 사람이 같지 않다는 조건 · `ing-20261218-later-agency`
 
-## 사건 (26)
-
-분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
-
-- 이야기의 기본 시대는 길이 줄어드는 가운데 새 길을 여는 시대 → `reshaping` § 이야기의 기본 시대 · `ing-20261104-reshaping`
-- 규칙 자체가 한 방향으로 서서히 변함 → `reshaping` § 진행자용 — 인물들은 모름 · `ing-20261104-reshaping`
-- 일상의 마법까지 변화가 미침 → `reshaping` § 세계 안에서 보이는 것 · `ing-20261104-reshaping`
-- 옛 자리가 닫히고 새 자리가 열림 → `reshaping` § 진행자용 — 인물들은 모름 · `ing-20261104-reshaping`
-- 다른 생명과 사물에게 새 자리가 먼저 열림 → `reshaping` § 진행자용 — 인물들은 모름 · `ing-20261104-reshaping`
-- 전체를 아는 인물은 없음 → `reshaping` § 진행자용 — 인물들은 모름 · `ing-20261104-reshaping`
-- P6는 옛 자리가 돌아오는 중 → `reshaping` § 진행자용 — 인물들은 모름 · `ing-20261104-reshaping`
-- 직전 재편은 수백 해 전 → `reshaping` § 연대의 골격 · `ing-20261104-reshaping`
-- 마왕들은 직전 재편을 겪음 → `reshaping` § 진행자용 — 인물들은 모름 · `ing-20261104-reshaping`
-- 낮은곶은 T0보다 몇 해 앞 → `reshaping` § 연대의 골격 · `ing-20261104-reshaping`
-- 큰 건넘 축소는 재편의 사례 → `reshaping` § 진행자용 — 인물들은 모름 · `ing-20261104-reshaping`
-- 틈살이: 일곱 질서가 맞닿는 틈에서 사람이 겨우 살아남은 시대. 이 시대의 공포의 성격 → `demon-epoch-chronicle` § 이 시대의 공포 · `ing-20261104-demon-epoch-chronicle`
-- 틈살이가 부른 일곱 질서의 이름: 둘레·기둥·떼울음·허물·갈림·문그늘·나그네 → `demon-epoch-chronicle` § 일곱 질서 — 틈살이가 부른 이름 · `ing-20261104-demon-epoch-chronicle`
-- 사람 아닌 이웃: 겹살이, 결을 지키는 이들, 함께 숨쉬는 이들 → `demon-epoch-chronicle` § 사람 아닌 이웃들 · `ing-20261104-demon-epoch-chronicle`
-- 사람의 세 무리와 문 너머로 간 이들 → `demon-epoch-chronicle` § 사람의 무리들 · `ing-20261104-demon-epoch-chronicle`
-- 세대 순 연대기: 흩어진 세대에서 틈이 굳는 세대까지 → `demon-epoch-chronicle` § 연대기 — 세대로 센다 · `ing-20261104-demon-epoch-chronicle`
-- 값줄: 피로 산 규칙과 T0 무렵 남은 관습. 틀린 규칙도 지우지 않음 → `demon-epoch-chronicle` § 값줄 — 피로 산 규칙 · `ing-20261104-demon-epoch-chronicle`
-- 진행자용 진상: 기둥과 맹약을 지키는 이들, 잠든 둘레, 겹살이, 샛별의 후손, 틈이 굳은 까닭 → `demon-epoch-chronicle` § 진행자용 — 인물들은 모름 · `ing-20261104-demon-epoch-chronicle`
-- 대마법사 활동기의 시간적 배치를 재편의 별도 원인으로 만들지 않음 → `reshaping` § 검토 대기 제안 — 정본 아님; `exceptional-generations` § 예외적인 개인의 구체적 구상 — 마렌 · `ing-20261105-archmage-maren`
-- 소규모 왕국과 후대 마왕 호칭의 역사적 구분 → `first-crowns-era` § 마왕이라는 호칭은 누구의 말인가; `first-crowns-era` § 시대와 역사적 위치 · `ing-20261108-first-crowns-campaign`
-- 여섯 서사 포지션과 관념 마법의 비학파성 → `first-crowns-era` § 여섯 포지션 — 전투 학파가 아닌 일의 자리; `first-crowns-play` § 포지션의 특기 — 기존 여섯 직업의 대응 · `ing-20261108-first-crowns-campaign`
-- 고대의 인간 행위와 성공 가능성 회복 → `demon-epoch-chronicle` § 한 문장으로; `demon-epoch-chronicle` § 이 시대로 이야기하거나 놀 때 · `ing-20261218-past-agency`
-- 문턱골 출발 설정에서 능력과 숙련 구분 → `first-crowns-era` § 여러 관념과 서로 다른 행위자; `first-crowns-people` § 동료가 될 수도 있는 사람들 · `ing-20261218-past-agency`
-- 재편 사이의 인간사와 적극적 성취 → `reshaping` § 재편 사이의 인간사 · `ing-20261218-later-agency`
-- 닫힘의 세기와 초기 항로 시대 개고 가안 → `closure-century-people` § 닫힘의 세기의 건너별 · `ing-20261218-later-agency`
-- 기존 인간 행위가 남긴 마왕 역사 → `demon-lords-other-histories` § 이미 일어난 일 · `ing-20261218-other-histories`
-
 ## 탐사대 (23)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
@@ -185,7 +189,7 @@
 - 소엘의 서고 생활과 배경 초안, 세션 이후의 서사를 덧붙이고 시작 수치와 최신 저장 상태를 보존한 시트 → `soel-sheet` § 서고 밖으로 나오기 전; `soel-sheet` § 배를 타고 읽은 것들 · `ing-20261108-character-narratives`
 - 네 사람의 출발 상태와 소엘 플레이에서 쌓인 관계를 연속된 팀 서사로 정리 → `mulsae-crew` § 떠나기 전의 네 사람; `mulsae-crew` § 배에서 함께 보낸 시간 · `ing-20261108-character-narratives`
 
-## 롤플레잉 (19)
+## 롤플레잉 (22)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -208,8 +212,11 @@
 - 마왕 대턴의 주민 독립 행위 → `demon-epoch-framework` § 마왕만이 시대를 만드는 것은 아니다 · `ing-20261218-other-histories`
 - 문턱골 판정 규칙 개정 → `first-crowns-play` § 판정과 비용 — 원본에서 지키는 것 · `ing-20261218-other-histories`
 - 열두 여울의 국소적 맞섬 → `scenario-great-crossing` § 왜 이 세계에서는 결투로 다투는가 · `ing-20261218-other-histories`
+- 개별 능력과 발견 및 정보 상태의 사전 잠금 → `double-ridge-roster` § 읽는 법 · `ing-20261219-white-ledge-double-ridge`
+- 참가자 60명 전원의 180개 능력과 개인 목적 → `double-ridge-roster` § 옛길 평의회 측 — 34명; `double-ridge-roster` § 새역 공동체 측 — 26명 · `ing-20261219-white-ledge-double-ridge`
+- 두등 분쟁의 개전 전 상태 → `double-ridge-s00` § 시기와 상황 · `ing-20261219-white-ledge-double-ridge`
 
-## 마법 (19)
+## 마법 (21)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -232,6 +239,8 @@
 - 인간과 비인간 능력 원리 구별 → `three-gifts` § 인간 아닌 존재와의 경계 · `ing-20261218-other-histories`
 - 옛 관념 관계 이론 개정 → `conceptual-relations` § 정의 · `ing-20261218-other-histories`
 - 받는 자리와 고유 능력의 구분 → `magic-senses` § 관념이라는 상대도 있다 · `ing-20261218-other-histories`
+- 효용에 따른 고유 능력의 기능 분류 → `ability-functions-and-meta` § 능력의 본질과 쓰임을 구별한다 · `ing-20261219-white-ledge-double-ridge`
+- 개인 고유 능력과 한 세대 왕조의 가능성 → `ability-functions-and-meta` § 한 사람의 시대와 왕조 · `ing-20261219-white-ledge-double-ridge`
 
 ## 시작하기 (17)
 

@@ -4,9 +4,9 @@
 
 마지막 정비: **M003** (2026-11-06) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 141개 · 변경 문서 103 · 고립 0 · 한쪽 연결 414 · 보류 13 · 열린 교차 제안 0
+원고 145개 · 변경 문서 107 · 고립 0 · 한쪽 연결 417 · 보류 15 · 열린 교차 제안 0
 
-## 1. 지난 정비 이후 변경된 문서 (103)
+## 1. 지난 정비 이후 변경된 문서 (107)
 
 manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
@@ -14,9 +14,9 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - **소설** (18): `rival-gc-finale-fiction`, `demon-epoch-fiction-pillars`, `mulsae-archivist`, `mulsae-archivist-01`, `mulsae-archivist-02`, `mulsae-archivist-03`, `mulsae-archivist-04`, `mulsae-archivist-05`, `mulsae-archivist-06`, `mulsae-archivist-07`, `mulsae-archivist-08`, `mulsae-archivist-09`, `mulsae-archivist-10`, `mulsae-archivist-11`, `mulsae-archivist-12`, `mulsae-archivist-13`, `mulsae-archivist-14`, `mulsae-archivist-15`
 - **인물** (13): `demon-epoch-harmony`, `demon-epoch-oath`, `demon-epoch-resonance`, `demon-epoch-shedding`, `demon-epoch-branching`, `demon-epoch-hospitality`, `demon-epoch-dream`, `archmage-maren`, `lian`, `doha`, `kai`, `baram-end-people`, `first-crowns-people`
 - **탐사대** (11): `mission-lost-freighter`, `route-era-life`, `soel-sheet`, `mission-salt-plain`, `soel-session-03`, `mulsae-crew`, `soel-session-04`, `soel-session-05`, `sion-session-01`, `sion-sheet`, `soel-session-06`
-- **롤플레잉** (7): `aren-sheet`, `scenario-great-crossing`, `demon-epoch-framework`, `route-era-compound-scenarios`, `first-crowns-play`, `first-crowns-missions`, `first-crowns-fronts`
-- **사건** (6): `demon-epoch-chronicle`, `demon-epoch-s00`, `reshaping`, `first-crowns-era`, `closure-century-people`, `demon-lords-other-histories`
-- **마법** (5): `magic-as-practice`, `magic-senses`, `conceptual-relations`, `promises-and-threads`, `three-gifts`
+- **롤플레잉** (9): `aren-sheet`, `scenario-great-crossing`, `demon-epoch-framework`, `route-era-compound-scenarios`, `first-crowns-play`, `first-crowns-missions`, `first-crowns-fronts`, `double-ridge-s00`, `double-ridge-roster`
+- **사건** (7): `demon-epoch-chronicle`, `demon-epoch-s00`, `reshaping`, `first-crowns-era`, `closure-century-people`, `demon-lords-other-histories`, `white-ledge-war`
+- **마법** (6): `magic-as-practice`, `magic-senses`, `conceptual-relations`, `promises-and-threads`, `three-gifts`, `ability-functions-and-meta`
 - **사물·개념** (4): `hostile-beings`, `regional-life`, `records-and-mediums`, `nonhuman-histories`
 - **세력** (4): `seven-demon-lords`, `route-era-organizations`, `gori-transport`, `kyeol-society-and-research`
 - **운영 원칙** (3): `causal-roleplay`, `exceptional-generations`, `asymmetric-military-history`
@@ -30,7 +30,7 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 다른 문서의 관련 문서·본문 링크·확인된 관계 어디에도 등장하지 않는다. 직접 관련 문서가 있는지 본문을 읽고 확인한다.
 
 
-## 3. 한쪽에서만 건 관련 문서 (414)
+## 3. 한쪽에서만 건 관련 문서 (417)
 
 `A → B`는 A의 관련 문서에 B가 있으나 B에는 A가 없다는 뜻이다. 반대 방향도 직접 관련일 때만 맞춘다.
 
@@ -446,8 +446,11 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - `three-gifts` → `nonhuman-histories`
 - `closure-century-people` → `three-gifts`
 - `asymmetric-military-history` → `first-crowns-era`
+- `asymmetric-military-history` → `double-ridge-s00`
 - `demon-lords-other-histories` → `demon-epoch-chronicle`
 - `demon-lords-other-histories` → `archmage-maren`
+- `white-ledge-war` → `three-gifts`
+- `double-ridge-s00` → `causal-roleplay`
 
 ## 4. 관련 문서가 없는 문서 (0)
 
@@ -472,7 +475,7 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - `demon-epoch-oath` ↔ `demon-epoch-shedding` · 0.94
 - `demon-epoch-resonance` ↔ `demon-epoch-branching` · 0.94
 
-## 6. 보류 항목 (13)
+## 6. 보류 항목 (15)
 
 - 오래된 사물이 새 자리를 먼저 알아봄 · `ing-20261104-reshaping` — Claude의 제안. 사용자 승인 전 정본 제외
 - 타는 건넘·고리의 그늘 전승 해석 · `ing-20261104-reshaping` — Claude의 제안. 사용자 승인 전 정본 제외
@@ -487,6 +490,8 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 - 직전 재편의 구체적 역사와 마렌의 시간 성취 및 세 번째 능력 · `ing-20261218-later-agency` — 기존 대의문과 미정 사항을 보존하며 추가 설정의 확정 근거가 없음
 - 새 역사 장면의 정본 채택 · `ing-20261218-other-histories` — 본문에 가안으로 구분했으며 연대·장소·결과는 미정
 - 비인간의 능력 원리 · `ing-20261218-other-histories` — 인간 설정을 확대할 근거가 없어 미정
+- 미발견 능력을 알아보는 메타 능력의 정본 채택 여부 · `ing-20261219-white-ledge-double-ridge` — 실험에만 가정했으며 기존 자기 발견 원칙과의 관계를 검토할 필요가 있음
+- 두등 분쟁의 실제 전개와 역사 채택 · `ing-20261219-white-ledge-double-ridge` — S00의 인물 장부까지 잠갔고 행동과 판정은 미진행
 
 ## 7. 열린 교차 편집 제안 (0)
 
@@ -497,10 +502,10 @@ manifest의 수정일이 2026-11-06 이후(당일 포함)이거나 수정일이 
 
 분량만으로 나누거나 합치지 않는다. 내용상 이유가 있을 때만 보고서에 제안한다. 기준: 10,000자 초과 / 1,500자 미만.
 
-- 긴 문서 (17): `rival-gc-t09-world` 19,396자, `rulebook` 16,619자, `rival-gc-t06-world` 15,310자, `mulsae-archivist-08` 14,033자, `hostile-beings` 13,492자, `rival-gc-finale-fiction` 13,282자, `rival-gc-retrospective` 13,071자, `archmage-maren` 12,910자, `rival-play` 12,302자, `mulsae-archivist-10` 12,274자, `regional-life` 11,531자, `mulsae-archivist-01` 11,206자, `mulsae-archivist-13` 10,751자, `rival-gc-t03-world` 10,529자, `open-routes-era` 10,450자, `demon-epoch-chronicle` 10,280자, `magic-senses` 10,079자
+- 긴 문서 (18): `rival-gc-t09-world` 19,396자, `rulebook` 16,619자, `rival-gc-t06-world` 15,310자, `mulsae-archivist-08` 14,033자, `hostile-beings` 13,492자, `rival-gc-finale-fiction` 13,282자, `rival-gc-retrospective` 13,071자, `archmage-maren` 12,910자, `double-ridge-roster` 12,731자, `rival-play` 12,302자, `mulsae-archivist-10` 12,274자, `regional-life` 11,531자, `mulsae-archivist-01` 11,206자, `mulsae-archivist-13` 10,751자, `rival-gc-t03-world` 10,529자, `open-routes-era` 10,450자, `demon-epoch-chronicle` 10,280자, `magic-senses` 10,079자
 - 짧은 문서 (12): `editing-guide` 763자, `fracture-resonance` 1,107자, `fracture-branching` 1,130자, `fracture-shedding` 1,133자, `fracture-harmony` 1,215자, `fracture-hospitality` 1,233자, `fracture-dream` 1,240자, `fracture-oath` 1,276자, `bright-open-knowledge` 1,391자, `bright-living-harvest` 1,410자, `bright-many-neighbors` 1,447자, `bright-hero` 1,467자
 
 ## 9. 분류 참고
 
-분류 17개: 시대의 흐름 27, 소설 20, 탐사대 16, 인물 13, 롤플레잉 11, 대국 기록 10, 운영 원칙 7, 사건 6, 사물·개념 6, 마법 5, 세력 4, 시작하기 3, 개요 3, 장소 3, 천체 3, 안내 2, 마법 공예·항행 2
+분류 17개: 시대의 흐름 27, 소설 20, 탐사대 16, 롤플레잉 13, 인물 13, 대국 기록 10, 운영 원칙 7, 사건 7, 마법 6, 사물·개념 6, 세력 4, 시작하기 3, 개요 3, 장소 3, 천체 3, 안내 2, 마법 공예·항행 2
 문서가 하나뿐인 분류 0개. 분류 체계 변경은 제안만 한다.

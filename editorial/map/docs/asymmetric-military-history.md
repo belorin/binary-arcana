@@ -2,11 +2,11 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `asymmetric-military-history` · 분류: 운영 원칙 · 공개 · 원고: [wiki/asymmetric-military-history.md](../../../wiki/asymmetric-military-history.md) · 1,692자 · 절 5개
+- id: `asymmetric-military-history` · 분류: 운영 원칙 · 공개 · 원고: [wiki/asymmetric-military-history.md](../../../wiki/asymmetric-military-history.md) · 1,950자 · 절 6개
 - 요약: 대체 불가능한 개인이 있는 세계의 다양한 무력 조직, 전승과 교육의 역사적 탐구.
 - 태그: 군사사, 능력, 조직, 교육
-- 수정일: 2026-12-18 · 실제 증보일: 2026-12-18 · 검토: unassessed
-- 관련 문서: `three-gifts`, `first-crowns-era`, `archmage-maren`, `rival-gc-finale-fiction`
+- 수정일: 2026-12-19 · 실제 증보일: 2026-12-19 · 검토: unassessed
+- 관련 문서: `three-gifts`, `first-crowns-era`, `archmage-maren`, `rival-gc-finale-fiction`, `white-ledge-war`, `double-ridge-s00`, `ability-functions-and-meta`
 
 ## 절 목차
 
@@ -18,6 +18,7 @@
 - 서로 다른 제도가 만나는 장면 (가안) · L21–25 · 334자 · `52655997` — 두 지역의 사절이 사람을 세는 방식부터 다르다.
 - 교육과 전승 · L27–29 · 171자 · `6e98bc2c` — 학교는 공통 기예, 기록, 역사, 계산과 서로 일하는 방식을 가르칠 수 있다.
 - 미정 · L31–33 · 143자 · `18bc43fd` — 각 시대와 지역의 실제 군제, 전쟁의 규모와 결말, 개인의 힘과 집단적 제도의 관계는 개별 역사에서 결정한다.
+- 실제 역사 사례와 다음 실험 · L35–37 · 236자 · `3362beff` — 흰턱 전쟁은 정본 역사 사례다.
 
 ## 장부에 기록된 반영 지식
 

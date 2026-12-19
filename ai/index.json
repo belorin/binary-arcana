@@ -7,7 +7,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 141,
+  "document_count": 145,
   "documents": [
     {
       "id": "welcome",
@@ -4644,8 +4644,8 @@
       "summary": "사이는 세계의 법칙, 능력은 사람마다 타고나는 것. 보통 셋, 낱말로 이름 붙지만 찾기 어렵고 같은 것이 거의 없으며 물려줄 수 없다. 빈손·첫불·반달·보름, 대신할 수 없는 사람들의 사회와 속담, 아직 아무도 모르는 섞어 쓰기.",
       "review_state": "unassessed",
       "review_label": "정본 · 2026-12-17 ORPG에서 정함",
-      "last_updated_on": "2026-12-18",
-      "last_enriched_on": "2026-12-18",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
       "related_ids": [
         "magic-as-practice",
         "conceptual-relations",
@@ -4655,7 +4655,9 @@
         "demon-epoch-chronicle",
         "first-crowns-era",
         "asymmetric-military-history",
-        "nonhuman-histories"
+        "nonhuman-histories",
+        "ability-functions-and-meta",
+        "double-ridge-roster"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/three-gifts.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/three-gifts.md",
@@ -4676,12 +4678,13 @@
       "summary": "닫힘의 세기와 초기 항로 시대 인간의 독립적 성취와 일상, 재접촉 역사 단면.",
       "review_state": "unassessed",
       "review_label": "역사 개고 가안",
-      "last_updated_on": "2026-12-18",
-      "last_enriched_on": "2026-12-18",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
       "related_ids": [
         "reshaping",
         "open-routes-era",
-        "three-gifts"
+        "three-gifts",
+        "white-ledge-war"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/closure-century-people.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/closure-century-people.md",
@@ -4702,13 +4705,16 @@
       "summary": "대체 불가능한 개인이 있는 세계의 다양한 무력 조직, 전승과 교육의 역사적 탐구.",
       "review_state": "unassessed",
       "review_label": "역사 집필 원칙 · 사례 가안",
-      "last_updated_on": "2026-12-18",
-      "last_enriched_on": "2026-12-18",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
       "related_ids": [
         "three-gifts",
         "first-crowns-era",
         "archmage-maren",
-        "rival-gc-finale-fiction"
+        "rival-gc-finale-fiction",
+        "white-ledge-war",
+        "double-ridge-s00",
+        "ability-functions-and-meta"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/asymmetric-military-history.md",
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/asymmetric-military-history.md",
@@ -4767,6 +4773,124 @@
       "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/nonhuman-histories.md",
       "page_url": "https://belorin.github.io/binary-arcana/notes/nonhuman-histories/",
       "app_url": "https://belorin.github.io/binary-arcana/#nonhuman-histories"
+    },
+    {
+      "id": "white-ledge-war",
+      "title": "흰턱 전쟁 — 바람고원의 여섯 날",
+      "aliases": [
+        "흰턱 전쟁"
+      ],
+      "category": "사건",
+      "tags": [
+        "건너별",
+        "닫힘의 세기",
+        "전쟁",
+        "군사사",
+        "흰턱"
+      ],
+      "summary": "고립 55년째 바람고원의 수조 관리권 전쟁, 회맹 258명과 연합 174명, 여섯 날의 전투와 휴전.",
+      "review_state": "unassessed",
+      "review_label": "정본 · 역사 시뮬레이션 제1회",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
+      "related_ids": [
+        "closure-century-people",
+        "asymmetric-military-history",
+        "three-gifts",
+        "double-ridge-s00"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/white-ledge-war.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/white-ledge-war.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/white-ledge-war/",
+      "app_url": "https://belorin.github.io/binary-arcana/#white-ledge-war"
+    },
+    {
+      "id": "double-ridge-s00",
+      "title": "두등 공동역 분쟁 — 개전 전 잠금 S00",
+      "aliases": [
+        "두등 공동역 분쟁"
+      ],
+      "category": "롤플레잉",
+      "tags": [
+        "건너별",
+        "시뮬레이션",
+        "전쟁",
+        "능력"
+      ],
+      "summary": "흰턱 전쟁 12년 뒤 두등 공동역 분쟁 후보. 60명 전원의 능력 잠금, 조직·개인 목적과 진행 전제.",
+      "review_state": "unassessed",
+      "review_label": "제2회 역사 시뮬레이션 · 개전 전 S00 가안",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
+      "related_ids": [
+        "white-ledge-war",
+        "double-ridge-roster",
+        "ability-functions-and-meta",
+        "causal-roleplay"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s00.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-s00.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-s00/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-s00"
+    },
+    {
+      "id": "double-ridge-roster",
+      "title": "두등 공동역 분쟁 — 60인의 능력 장부",
+      "aliases": [
+        "두등 60인 명부"
+      ],
+      "category": "롤플레잉",
+      "tags": [
+        "능력",
+        "인물",
+        "시뮬레이션",
+        "메타 능력"
+      ],
+      "summary": "참가자 60명, 고유 능력 180개, 개인 목적과 발견·공유 상태, 기능 태그가 포함된 출발 장부.",
+      "review_state": "unassessed",
+      "review_label": "진행자용 · S00 능력 잠금",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
+      "related_ids": [
+        "double-ridge-s00",
+        "three-gifts",
+        "ability-functions-and-meta"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-roster.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/double-ridge-roster.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/double-ridge-roster/",
+      "app_url": "https://belorin.github.io/binary-arcana/#double-ridge-roster"
+    },
+    {
+      "id": "ability-functions-and-meta",
+      "title": "능력의 쓰임과 메타 능력",
+      "aliases": [
+        "메타 능력",
+        "한 세대 왕조"
+      ],
+      "category": "마법",
+      "tags": [
+        "능력",
+        "분류",
+        "메타 능력",
+        "권력",
+        "부름"
+      ],
+      "summary": "능력의 효용에 따른 중복 분류, 자기 발견과 메타 능력의 관계, 한 세대 왕조의 가능성.",
+      "review_state": "unassessed",
+      "review_label": "기능 분류 관점 · 메타 능력 실험 가안",
+      "last_updated_on": "2026-12-19",
+      "last_enriched_on": "2026-12-19",
+      "related_ids": [
+        "three-gifts",
+        "asymmetric-military-history",
+        "double-ridge-s00",
+        "double-ridge-roster"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/ability-functions-and-meta.md",
+      "github_url": "https://github.com/belorin/binary-arcana/blob/main/wiki/ability-functions-and-meta.md",
+      "page_url": "https://belorin.github.io/binary-arcana/notes/ability-functions-and-meta/",
+      "app_url": "https://belorin.github.io/binary-arcana/#ability-functions-and-meta"
     }
   ]
 }

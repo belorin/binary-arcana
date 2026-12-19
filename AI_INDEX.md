@@ -191,9 +191,12 @@
 - **[약속의 결 — 이름의 매듭, 서면 계약, 회색 증인](wiki/promises-and-threads.md)** · 수정: 2026-11-07 · 상태: 확인 사례와 미정 구분
   - 일상의 약속과 배의 매듭, 서면 계약과 맹약소, 관념 맹약을 구별하는 사례 모음
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/promises-and-threads/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/promises-and-threads.md)
-- **[사람마다의 능력 셋 — 빈손·첫불·반달·보름](wiki/three-gifts.md)** · 별칭: 능력 셋, 빈손, 첫불, 반달, 보름 · 수정: 2026-12-18 · 상태: 정본 · 2026-12-17 ORPG에서 정함
+- **[사람마다의 능력 셋 — 빈손·첫불·반달·보름](wiki/three-gifts.md)** · 별칭: 능력 셋, 빈손, 첫불, 반달, 보름 · 수정: 2026-12-19 · 상태: 정본 · 2026-12-17 ORPG에서 정함
   - 사이는 세계의 법칙, 능력은 사람마다 타고나는 것. 보통 셋, 낱말로 이름 붙지만 찾기 어렵고 같은 것이 거의 없으며 물려줄 수 없다. 빈손·첫불·반달·보름, 대신할 수 없는 사람들의 사회와 속담, 아직 아무도 모르는 섞어 쓰기.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/three-gifts/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/three-gifts.md)
+- **[능력의 쓰임과 메타 능력](wiki/ability-functions-and-meta.md)** · 별칭: 메타 능력, 한 세대 왕조 · 수정: 2026-12-19 · 상태: 기능 분류 관점 · 메타 능력 실험 가안
+  - 능력의 효용에 따른 중복 분류, 자기 발견과 메타 능력의 관계, 한 세대 왕조의 가능성.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/ability-functions-and-meta/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/ability-functions-and-meta.md)
 
 ## 마법 공예·항행
 
@@ -287,12 +290,15 @@
 - **[작은 관들의 시절 — 문턱골의 마왕과 용사](wiki/first-crowns-era.md)** · 수정: 2026-12-18 · 상태: 캠페인 역사 단면 초안
   - 틈살이 이후, 재편 이전에 놓는 소규모 왕국·마왕 호칭·영웅담의 지역적 역사. 여섯 포지션을 직업이 아닌 역할로 정리한다.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/first-crowns-era/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/first-crowns-era.md)
-- **[닫힘의 세기와 다시 열린 길 — 역사 단면](wiki/closure-century-people.md)** · 수정: 2026-12-18 · 상태: 역사 개고 가안
+- **[닫힘의 세기와 다시 열린 길 — 역사 단면](wiki/closure-century-people.md)** · 수정: 2026-12-19 · 상태: 역사 개고 가안
   - 닫힘의 세기와 초기 항로 시대 인간의 독립적 성취와 일상, 재접촉 역사 단면.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/closure-century-people/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/closure-century-people.md)
 - **[마왕의 역사에 남은 타자들](wiki/demon-lords-other-histories.md)** · 수정: 2026-12-18 · 상태: 관계사 개고 가안
   - 기존 마왕 시대 사건과 인간·일족·비인간의 상호 역사, 후대 장면 후보.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/demon-lords-other-histories/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/demon-lords-other-histories.md)
+- **[흰턱 전쟁 — 바람고원의 여섯 날](wiki/white-ledge-war.md)** · 별칭: 흰턱 전쟁 · 수정: 2026-12-19 · 상태: 정본 · 역사 시뮬레이션 제1회
+  - 고립 55년째 바람고원의 수조 관리권 전쟁, 회맹 258명과 연합 174명, 여섯 날의 전투와 휴전.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/white-ledge-war/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/white-ledge-war.md)
 
 ## 사물·개념
 
@@ -413,6 +419,12 @@
 - **[문턱골 캠페인의 움직이는 세력과 진상](wiki/first-crowns-fronts.md)** · 수정: 2026-11-08 · 상태: 진행자 전용 · S0
   - 마왕 에른과 지역 행위자들의 숨은 사실, 시계, 독립 목적, 첫 장면과 정보 접근 경로.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/first-crowns-fronts/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/first-crowns-fronts.md)
+- **[두등 공동역 분쟁 — 개전 전 잠금 S00](wiki/double-ridge-s00.md)** · 별칭: 두등 공동역 분쟁 · 수정: 2026-12-19 · 상태: 제2회 역사 시뮬레이션 · 개전 전 S00 가안
+  - 흰턱 전쟁 12년 뒤 두등 공동역 분쟁 후보. 60명 전원의 능력 잠금, 조직·개인 목적과 진행 전제.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-s00/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-s00.md)
+- **[두등 공동역 분쟁 — 60인의 능력 장부](wiki/double-ridge-roster.md)** · 별칭: 두등 60인 명부 · 수정: 2026-12-19 · 상태: 진행자용 · S00 능력 잠금
+  - 참가자 60명, 고유 능력 180개, 개인 목적과 발견·공유 상태, 기능 태그가 포함된 출발 장부.
+  - [문서 페이지](https://belorin.github.io/binary-arcana/notes/double-ridge-roster/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/double-ridge-roster.md)
 
 ## 대국 기록
 
@@ -467,7 +479,7 @@
 - **[장면 소설 집필 원칙 — 판정문을 이야기로 바꾸는 법](wiki/scene-fiction-principles.md)** · 별칭: 장면 소설 서술 규칙, 소설 시각화 원칙 · 수정: 2026-11-03 · 상태: 확정 · 장면 서술
   - 다수 AI 판정과 별도로 읽는 장면 소설의 시각 앵커, 인물 외모·공간·감각·비유·시점, 정본 보존과 판정 대조 방법.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/scene-fiction-principles/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/scene-fiction-principles.md)
-- **[서로 대신할 수 없는 사람들의 무력과 조직](wiki/asymmetric-military-history.md)** · 수정: 2026-12-18 · 상태: 역사 집필 원칙 · 사례 가안
+- **[서로 대신할 수 없는 사람들의 무력과 조직](wiki/asymmetric-military-history.md)** · 수정: 2026-12-19 · 상태: 역사 집필 원칙 · 사례 가안
   - 대체 불가능한 개인이 있는 세계의 다양한 무력 조직, 전승과 교육의 역사적 탐구.
   - [문서 페이지](https://belorin.github.io/binary-arcana/notes/asymmetric-military-history/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/binary-arcana/main/wiki/asymmetric-military-history.md)
 

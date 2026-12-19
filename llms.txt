@@ -102,6 +102,7 @@
 - [관념과 개인 능력 — 옛 이론의 개정](https://belorin.github.io/binary-arcana/notes/conceptual-relations/): 옛 관념 관계 이론을 개정하고 고유 능력의 사례와 미해결 문제를 정리한다.
 - [약속의 결 — 이름의 매듭, 서면 계약, 회색 증인](https://belorin.github.io/binary-arcana/notes/promises-and-threads/): 일상의 약속과 배의 매듭, 서면 계약과 맹약소, 관념 맹약을 구별하는 사례 모음
 - [사람마다의 능력 셋 — 빈손·첫불·반달·보름](https://belorin.github.io/binary-arcana/notes/three-gifts/): 사이는 세계의 법칙, 능력은 사람마다 타고나는 것. 보통 셋, 낱말로 이름 붙지만 찾기 어렵고 같은 것이 거의 없으며 물려줄 수 없다. 빈손·첫불·반달·보름, 대신할 수 없는 사람들의 사회와 속담, 아직 아무도 모르는 섞어 쓰기.
+- [능력의 쓰임과 메타 능력](https://belorin.github.io/binary-arcana/notes/ability-functions-and-meta/): 능력의 효용에 따른 중복 분류, 자기 발견과 메타 능력의 관계, 한 세대 왕조의 가능성.
 
 ### 마법 공예·항행
 
@@ -145,6 +146,7 @@
 - [작은 관들의 시절 — 문턱골의 마왕과 용사](https://belorin.github.io/binary-arcana/notes/first-crowns-era/): 틈살이 이후, 재편 이전에 놓는 소규모 왕국·마왕 호칭·영웅담의 지역적 역사. 여섯 포지션을 직업이 아닌 역할로 정리한다.
 - [닫힘의 세기와 다시 열린 길 — 역사 단면](https://belorin.github.io/binary-arcana/notes/closure-century-people/): 닫힘의 세기와 초기 항로 시대 인간의 독립적 성취와 일상, 재접촉 역사 단면.
 - [마왕의 역사에 남은 타자들](https://belorin.github.io/binary-arcana/notes/demon-lords-other-histories/): 기존 마왕 시대 사건과 인간·일족·비인간의 상호 역사, 후대 장면 후보.
+- [흰턱 전쟁 — 바람고원의 여섯 날](https://belorin.github.io/binary-arcana/notes/white-ledge-war/): 고립 55년째 바람고원의 수조 관리권 전쟁, 회맹 258명과 연합 174명, 여섯 날의 전투와 휴전.
 
 ### 사물·개념
 
@@ -191,6 +193,8 @@
 - [작은 관들의 시절 — 용사물 플레이 시작 규칙](https://belorin.github.io/binary-arcana/notes/first-crowns-play/): 소엘의 단일 플레이어·자율 동료 방식을 옛 시대의 용사물에 적용. 2d6, 여섯 역할, 네 후보, 저장과 판정 기준.
 - [문턱골의 첫 의뢰들 — 용사가 되기 전 네 사건](https://belorin.github.io/binary-arcana/notes/first-crowns-missions/): 실종자와 문, 군량 회수대, 인질 가족, 숲과 칼의 네 시나리오. 장면·시계·진상·결말 갈래.
 - [문턱골 캠페인의 움직이는 세력과 진상](https://belorin.github.io/binary-arcana/notes/first-crowns-fronts/): 마왕 에른과 지역 행위자들의 숨은 사실, 시계, 독립 목적, 첫 장면과 정보 접근 경로.
+- [두등 공동역 분쟁 — 개전 전 잠금 S00](https://belorin.github.io/binary-arcana/notes/double-ridge-s00/): 흰턱 전쟁 12년 뒤 두등 공동역 분쟁 후보. 60명 전원의 능력 잠금, 조직·개인 목적과 진행 전제.
+- [두등 공동역 분쟁 — 60인의 능력 장부](https://belorin.github.io/binary-arcana/notes/double-ridge-roster/): 참가자 60명, 고유 능력 180개, 개인 목적과 발견·공유 상태, 기능 태그가 포함된 출발 장부.
 
 ### 대국 기록
 
